@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script>
+  // Old /blogs/... links now live at the root.
+  if (/^\/blogs(\/|$)/.test(location.pathname)) {
+    location.replace((location.pathname.slice(6) || "/") + location.search + location.hash);
+  }
+</script>
+<p>Page not found. <a href="/">Go to the blog</a>.</p>
