@@ -1,0 +1,32 @@
+{%- comment -%}
+  A short test in a pale room, before the first visit to the home page. It asks and answers by itself, and nobody fails it.
+  The chair is in the same place as in the landscapes, so the room fades around it.
+{%- endcomment -%}
+<div class="opening" aria-hidden="true" hidden>
+  <p class="ask">Where have you been?</p><p class="say">Here.</p>
+  <p class="ask">What do you remember?</p><p class="say">A song.</p>
+  <p class="ask">Did it happen?</p><p class="say">I kept it.</p>
+  <p class="ask">You may sit down.</p>
+  <p class="skip-note">Any key or tap skips this</p>
+</div>
+<script>
+  (() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash) return;
+    try {
+      if (sessionStorage.getItem('tested')) return;
+      sessionStorage.setItem('tested', '1');
+    } catch { return; }
+    const room = document.querySelector('.opening');
+    const events = ['keydown', 'pointerdown', 'wheel', 'touchmove'];
+    let timer;
+    const leave = () => {
+      clearTimeout(timer);
+      events.forEach((name) => removeEventListener(name, leave));
+      room.classList.add('leaving');
+      setTimeout(() => room.remove(), 1500);
+    };
+    room.hidden = false;
+    timer = setTimeout(leave, 6000);
+    events.forEach((name) => addEventListener(name, leave, { passive: true }));
+  })();
+</script>

@@ -1,0 +1,31 @@
+{%- comment -%}
+  Music from the film's soundtrack, from the label's own uploads. YouTube plays it, so the site holds no copy.
+  It is off until the visitor asks for it. Posts with their own video do not get it.
+{%- endcomment -%}
+{%- if layout.song == 'memory' -%}{%- assign video = 'uU7YPyQ9ldA' -%}{%- assign song = 'Memory' -%}{%- else -%}{%- assign video = '8h3SusINdAI' -%}{%- assign song = 'Mesa' -%}{%- endif -%}
+<div class="sound" data-video="{{ video }}">
+  <div class="sound-cover" hidden></div>
+  <button type="button" aria-pressed="false">Sound off</button>
+  <a href="https://www.youtube.com/watch?v={{ video }}" target="_blank" rel="noopener" title="From the Blade Runner 2049 soundtrack, on YouTube" hidden>{{ song }}</a>
+</div>
+<script>
+  (() => {
+    const box = document.querySelector('.sound');
+    const button = box.querySelector('button');
+    const cover = box.querySelector('.sound-cover');
+    const { video } = box.dataset;
+    const turn = (on) => {
+      button.setAttribute('aria-pressed', on);
+      button.textContent = on ? 'Sound on' : 'Sound off';
+      box.querySelector('a').hidden = cover.hidden = !on;
+      cover.innerHTML = on ? `<iframe title="Music player" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/${video}?autoplay=1&loop=1&playlist=${video}&controls=0&playsinline=1&rel=0"></iframe>` : '';
+    };
+    button.addEventListener('click', () => {
+      const on = button.getAttribute('aria-pressed') !== 'true';
+      turn(on);
+      try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch { /* The choice lasts for this page */ }
+    });
+    // The choice stays for the next page. If the browser stops the music there, a click on the small cover starts it.
+    try { if (localStorage.getItem('sound') === 'on') turn(true); } catch { /* No storage: start with no sound */ }
+  })();
+</script>

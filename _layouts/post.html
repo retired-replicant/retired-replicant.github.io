@@ -1,91 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title }} - Retired Replicant Blogs</title>
-  <link rel="stylesheet" href="{{ "/assets/css/styles.css" | relative_url }}">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-</head>
-<body class="dark-theme">
-  <header>
-    <div class="container">
-      <div class="header-content">
-        <h1><a href="{{ "/" | relative_url }}">Retired Replicant Blogs</a></h1>
-        <nav>
-          <ul>
-            <li><a href="{{ "/" | relative_url }}">Home</a></li>
-          </ul>
-        </nav>
-      </div>
+---
+layout: base
+song: memory
+---
+{%- comment -%} The next and previous links stay in the same group: memories, or daily logs {%- endcomment -%}
+{%- assign is_log = false -%}
+{%- if page.categories contains 'daily-logs' -%}{%- assign is_log = true -%}{%- endif -%}
+{%- assign newer = nil -%}{%- assign older = nil -%}{%- assign found = false -%}
+{%- for post in site.posts -%}
+  {%- assign other_is_log = false -%}
+  {%- if post.categories contains 'daily-logs' -%}{%- assign other_is_log = true -%}{%- endif -%}
+  {%- if other_is_log == is_log -%}
+    {%- if found -%}{%- assign older = post -%}{%- break -%}{%- endif -%}
+    {%- if post.url == page.url -%}{%- assign found = true -%}{%- else -%}{%- assign newer = post -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<article class="memory">
+  <header class="hero">
+    {% if page.title == site.data.kept.flower %}{% include flower.html %}{% endif %}
+    {% include place.html %}
+    <div class="heading">
+    {% include serial.html date=page.date %}
+    <h1>{{ page.title }}</h1>
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time>
     </div>
   </header>
 
-  <main>
-    <div class="container">
-      <article class="post">
-        <div class="post-header">
-          <h1>{{ page.title }}</h1>
-          <div class="post-meta">
-            <span class="date"><i class="far fa-calendar-alt"></i> {{ page.date | date: "%B %d, %Y" }}</span>
-            {% if page.author %}
-            <span class="author"><i class="far fa-user"></i> {{ page.author }}</span>
-            {% endif %}
-            {% if page.categories %}
-            <span class="categories"><i class="fas fa-tags"></i> 
-              {% for category in page.categories %}
-                <div >{{ category }}</div>{% unless forloop.last %}, {% endunless %}
-              {% endfor %}
-            </span>
-            {% endif %}
-          </div>
-        </div>
-        
-        <div class="post-content">
-          {{ content }}
-        </div>
-        
-      </article>
-      
-      <div class="post-navigation">
-        {% if page.previous.url %}
-        <a class="prev" href="{{ page.previous.url | relative_url }}">
-          <i class="fas fa-arrow-left"></i> {{ page.previous.title }}
-        </a>
-        {% endif %}
-        
-        {% if page.next.url %}
-        <a class="next" href="{{ page.next.url | relative_url }}">
-          {{ page.next.title }} <i class="fas fa-arrow-right"></i>
-        </a>
-        {% endif %}
-      </div>
-    </div>
-  </main>
-  
-  <footer>
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <h3>Retired Replicant Blogs</h3>
-          <p>Memories lost like tears in rain</p>
-          <p><a class="footer-email" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        </div>
-        <div class="footer-links">
-          <ul>
-            <li><a href="{{ "/" | relative_url }}">Home</a></li>
-            <li><a href="{{ "/about" | relative_url }}">About</a></li>
-            <li><a href="{{ "/archive" | relative_url }}">Archive</a></li>
-          </ul>
-        </div>
-             </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 Retired Replicant Blogs. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+  <div class="memory-text">
+    {% if page.image %}{% unless content contains page.image %}<img src="{{ page.image | relative_url }}" alt="">{% endunless %}{% endif %}
+    {% if page.youtube %}<p class="sound-of">The sound of this memory</p>{% endif %}
+    {% assign words = content | strip_html | number_of_words %}
+    {% if words < 2 %}<p class="lost">This record did not survive. Only its date is left.</p>{% else %}{{ content }}{% endif %}
+  </div>
+
+  <nav class="onward" aria-label="More {% if is_log %}logs{% else %}memories{% endif %}">
+    {% if older %}<a href="{{ older.url | relative_url }}"><span>Before this</span> {{ older.title }}</a>{% endif %}
+    {% if newer %}<a class="newer" href="{{ newer.url | relative_url }}"><span>After this</span> {{ newer.title }}</a>{% endif %}
+  </nav>
+</article>
+{% include snowfall.html %}

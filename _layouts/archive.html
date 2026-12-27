@@ -1,213 +1,85 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>{{ page.title }} - Retired Replicant Blogs</title>
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --accent: 255,255,255;
-      --muted: rgba(255,255,255,0.12);
-      --glass: rgba(255,255,255,0.04);
-      --active-bg: rgba(255,255,255,0.12);
-      --active-text: 17,24,39;
-      --radius: 8px;
-    }
-
-    .filters { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:20px; }
-    .category-filters { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
-    .filter-btn {
-      background: transparent;
-      border: 1px solid var(--muted);
-      color: rgb(var(--accent));
-      padding:8px 14px;
-      border-radius: var(--radius);
-      cursor:pointer;
-      font-weight:600;
-      font-family: inherit;
-      letter-spacing:0.2px;
-      transition: transform .12s ease, background .12s ease, box-shadow .12s ease, color .12s ease;
-      backdrop-filter: blur(6px);
-    }
-    .filter-btn:hover, .filter-btn:focus {
-      background: var(--active-bg);
-      outline: none;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.45);
-    }
-    .filter-btn.active {
-      background: rgb(var(--accent));
-      color: rgb(var(--active-text));
-      border-color: rgba(0,0,0,0.12);
-      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
-    }
-    #search-input {
-      padding:8px 12px;
-      border-radius:6px;
-      border:1px solid rgba(255,255,255,0.08);
-      min-width:220px;
-      background: transparent;
-      color: rgb(var(--accent));
-      caret-color: rgb(var(--accent));
-    }
-    #search-input::placeholder { color: rgba(255,255,255,0.6); }
-    .hidden { display:none !important; }
-    .category-badge {
-      font-size:12px;
-      padding:4px 8px;
-      border-radius:12px;
-      background: rgba(255,255,255,0.06);
-      color: #fff;
-      display:inline-block;
-      font-weight:600;
-    }
-
-    @media (max-width:640px){
-      #search-input { min-width: 140px; }
-      .filter-btn{ padding:6px 10px; font-size:14px; }
-    }
-  </style>
-</head>
-<body class="dark-theme">
-  <header>
-    <div class="container">
-      <div class="header-content">
-        <h1><a href="{{ '/' | relative_url }}">Retired Replicant Blogs</a></h1>
-        <nav>
-          <ul>
-            <li><a href="{{ '/' | relative_url }}">Home</a></li>
-            <li><a href="{{ '/about' | relative_url }}">About</a></li>
-            <li class="active"><a href="{{ '/archive' | relative_url }}">Archive</a></li>
-          </ul>
-        </nav>
-      </div>
+---
+layout: base
+---
+<section class="hero">
+  {% include place.html %}
+  <h1>Records</h1>
+  <form class="search" role="search">
+    <label for="search">Search {{ site.posts.size }} records</label>
+    <input id="search" type="search" placeholder="A word, a title or a date" autocomplete="off">
+    <div class="filters" role="group" aria-label="Show">
+      <button type="button" data-filter="" aria-pressed="true">All</button>
+      {% for category in site.categories %}
+      <button type="button" data-filter="{{ category[0] | slugify }}" aria-pressed="false">{{ category[0] | replace: "-", " " | capitalize }}</button>
+      {% endfor %}
     </div>
-  </header>
+  </form>
+</section>
 
-  <main>
-    <section class="archive">
-      <div class="container">
-        <h1 class="section-title">{{ page.title }}</h1>
+<section class="list" id="records" aria-label="Records">
+  <p id="found" role="status"></p>
+  {% assign kept = site.posts | where: "title", site.data.kept.flower | first %}
+  {% if kept %}
+  <p id="kept" hidden>Not all of it is real, but it is all mine.<br><a href="{{ kept.url | relative_url }}">{{ kept.title }}</a></p>
+  {% endif %}
+  {% assign months = site.posts | group_by_exp: "post", "post.date | date: '%B %Y'" %}
+  {% for month in months %}
+  <section>
+    <h2>{{ month.name }}</h2>
+    <ol>
+      {% for post in month.items %}
+      <li data-category="{{ post.categories | first | slugify }}" data-text="{{ post.title | append: ' ' | append: month.name | append: ' ' | append: post.content | strip_html | strip_newlines | downcase | escape }}">
+        <a href="{{ post.url | relative_url }}">
+          {% include serial.html date=post.date %}
+          {% assign words = post.content | strip_html | number_of_words %}
+          <span class="title">{{ post.title }}{% if post.title == site.data.kept.flower %} {% include flower.html %}{% endif %}{% if words < 2 %} <span class="lost">did not survive</span>{% endif %}</span>
+          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %b %Y" }}</time>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</section>
 
-        <div class="filters" aria-label="post filters">
-          <div class="category-filters" role="tablist" aria-label="Categories">
-            <button class="filter-btn active" data-filter="all" type="button">All</button>
-            {% for category in site.categories %}
-              <button class="filter-btn" data-filter="{{ category[0] | slugify }}" type="button">{{ category[0] }}</button>
-            {% endfor %}
-          </div>
+<script>
+  (() => {
+    const form = document.querySelector('.search');
+    const input = form.querySelector('input');
+    const found = document.getElementById('found');
+    const months = [...document.querySelectorAll('#records > section')];
+    const records = [...document.querySelectorAll('#records li')];
+    let category = '';
 
-          <div style="margin-left:auto">
-            <input id="search-input" type="search" placeholder="Search posts by title or excerpt">
-          </div>
-        </div>
-
-        <div class="blog-grid" id="blog-grid">
-          {% for post in site.posts %}
-          <a href="{{ post.url | relative_url }}"
-             class="blog-card"
-             data-title="{{ post.title | downcase }}"
-             data-excerpt="{{ post.content | strip_html | remove_first: "Watch on YouTube" | strip_newlines | truncatewords:30 | downcase }}"
-             data-categories="{{ post.categories | join: '|' }}">
-            <div class="card-image"
-                 style="background-image: url('{% if post.image %}{{ post.image | relative_url }}{% else %}{{ "/assets/images/default-blog.jpg" | relative_url }}{% endif %}');">
-              <div class="card-category">
-                <span class="category-badge">{{ post.categories[0] }}</span>
-              </div>
-            </div>
-            <div class="card-content">
-              <span class="card-date"><i class="far fa-calendar-alt"></i> {{ post.date | date: "%B %d, %Y" }}</span>
-              <h3 class="card-title">{{ post.title }}</h3>
-              <p class="card-excerpt">{{ post.content | strip_html | remove_first: "Watch on YouTube" | truncatewords:20 }}</p>
-              <span class="read-more">Read More <i class="fas fa-arrow-right"></i></span>
-            </div>
-          </a>
-          {% endfor %}
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <h3>Retired Replicant Blogs</h3>
-          <p>Memories lost like tears in rain</p>
-          <p><a class="footer-email" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        </div>
-        <div class="footer-links">
-          <ul>
-            <li><a href="{{ '/' | relative_url }}">Home</a></li>
-            <li><a href="{{ '/about' | relative_url }}">About</a></li>
-            <li><a href="{{ '/archive' | relative_url }}">Archive</a></li>
-          </ul>
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; 2025 Retired Replicant Blogs. All rights reserved.</p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    function slugify(s) {
-      return String(s).toLowerCase().trim()
-        .replace(/&/g,'-and-')
-        .replace(/[\s\W-]+/g,'-')
-        .replace(/^-+|-+$/g,'');
-    }
-
-    function postCategoriesFromDataAttr(attr) {
-      if (!attr) return [];
-      return attr.split('|').map(function(c){ return slugify(c); });
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-      var grid = document.getElementById('blog-grid');
-      var posts = Array.prototype.slice.call(grid.querySelectorAll('.blog-card'));
-      var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
-      var searchInput = document.getElementById('search-input');
-      var activeCategory = 'all';
-      var searchTerm = '';
-
-      function applyFilters() {
-        var st = searchTerm.trim().toLowerCase();
-        posts.forEach(function(post){
-          var title = (post.getAttribute('data-title') || '').toLowerCase();
-          var excerpt = (post.getAttribute('data-excerpt') || '').toLowerCase();
-          var cats = postCategoriesFromDataAttr(post.getAttribute('data-categories'));
-
-          var matchesCategory = activeCategory === 'all' || cats.indexOf(activeCategory) !== -1;
-          var matchesSearch = st === '' || title.indexOf(st) !== -1 || excerpt.indexOf(st) !== -1;
-
-          if (matchesCategory && matchesSearch) {
-            post.classList.remove('hidden');
-          } else {
-            post.classList.add('hidden');
-          }
-        });
+    const show = () => {
+      const words = input.value.trim().toLowerCase();
+      let count = 0;
+      for (const record of records) {
+        const { category: own, text } = record.dataset;
+        const serial = record.querySelector('.serial').textContent.toLowerCase();
+        record.hidden = (category !== '' && own !== category) || !(text.includes(words) || serial.includes(words));
+        if (!record.hidden) count++;
       }
-
-      filterButtons.forEach(function(btn){
-        btn.addEventListener('click', function(){
-          filterButtons.forEach(function(b){ b.classList.remove('active'); });
-          btn.classList.add('active');
-          activeCategory = btn.getAttribute('data-filter') || 'all';
-          applyFilters();
-        });
-      });
-
-      searchInput.addEventListener('input', function(e){
-        searchTerm = e.target.value;
-        applyFilters();
-      });
+      for (const month of months) month.hidden = !month.querySelector('li:not([hidden])');
+      // A hidden record: the date 6.10.21
+      const secret = /^0?6[-./ ]10[-./ ](20)?21$/.test(words) && document.getElementById('kept');
+      document.getElementById('kept')?.toggleAttribute('hidden', !secret);
+      if (secret) found.textContent = '6.10.21';
+      else if (!count) found.textContent = 'No record has that. Try a shorter word, or choose All.';
+      else found.textContent = words || category ? `${count} of ${records.length} records` : '';
+    };
+    input.addEventListener('input', show);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      document.getElementById('records').scrollIntoView({ behavior: 'smooth' });
     });
-  </script>
-</body>
-</html>
+    for (const button of form.querySelectorAll('button')) {
+      button.addEventListener('click', () => {
+        category = button.dataset.filter;
+        for (const other of form.querySelectorAll('button')) other.setAttribute('aria-pressed', other === button);
+        show();
+      });
+    }
+    show(); // The browser can keep the search words when you come back
+  })();
+</script>

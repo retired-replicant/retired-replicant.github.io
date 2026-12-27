@@ -1,5 +1,4 @@
 ---
-layout: default
-title: Retired Replicant Blogs
+layout: home
+title: Retired Replicant
 ---
-

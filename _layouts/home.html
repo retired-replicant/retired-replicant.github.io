@@ -1,0 +1,37 @@
+---
+layout: base
+---
+{%- comment -%} Memories are all the posts that are not daily logs {%- endcomment -%}
+{%- assign logs = site.categories['daily-logs'] -%}
+{%- assign memories = "" | split: "" -%}
+{%- for post in site.posts -%}
+  {%- unless post.categories contains 'daily-logs' -%}{%- assign memories = memories | push: post -%}{%- endunless -%}
+{%- endfor -%}
+{%- assign latest = memories.first -%}
+
+{% include opening.html %}
+<section class="hero">
+  {% include place.html %}
+  <h1>Retired<br>Replicant</h1>
+  <a class="latest" href="{{ latest.url | relative_url }}">
+    <span class="latest-meta">Latest memory, {{ latest.date | date: "%-d %B %Y" }}</span>
+    <strong>{{ latest.title }}</strong>
+    <span class="latest-text">{{ latest.content | strip_html | remove_first: "Watch on YouTube" | truncatewords: 24 }}</span>
+  </a>
+</section>
+
+<section class="list" id="memories" aria-labelledby="memories-title">
+  <h2 id="memories-title">Memories</h2>
+  <ol>
+    {% for post in memories %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        {% include serial.html date=post.date %}
+        <span class="title">{{ post.title }}{% if post.title == site.data.kept.flower %} {% include flower.html %}{% endif %}</span>
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="to-records"><a href="{{ '/archive/' | relative_url }}">Open the records</a> {{ logs.size }} daily logs, from {{ logs.last.date | date: "%B %Y" }} to now.</p>
+</section>

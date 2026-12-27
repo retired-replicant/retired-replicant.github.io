@@ -1,0 +1,2 @@
+{%- comment -%} A serial number made from the date, in the format of KD6-3.7: December 25 2026 is RR6-12.25 {%- endcomment -%}
+<span class="serial">RR{{ include.date | date: "%y" | slice: 1 }}-{{ include.date | date: "%-m.%-d" }}</span>

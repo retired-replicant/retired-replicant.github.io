@@ -1,0 +1,48 @@
+{%- comment -%} The moving parts of the landscape, and the empty chair. They go first in a .hero element. {%- endcomment -%}
+<div class="moving" aria-hidden="true">
+  <div class="traffic"></div>
+  <div class="traffic near"></div>
+  <div class="ship barge"></div>
+  <div class="ship skiff"></div>
+  <div class="ship skiff far"></div>
+  <div class="weather"></div>
+</div>
+<button class="chair" type="button" aria-label="Go to the next place" title="Go to the next place" hidden></button>
+<script>
+  // Each click on the empty chair goes to the next landscape. The rest is in base.html.
+  (() => {
+    const chair = document.querySelector('.chair');
+    const hero = chair.parentElement;
+    const flower = hero.querySelector('.flower'); // Only on one post
+
+    // Puts the button on the painted chair. The picture is 2400 x 1350 and covers the hero from the bottom.
+    const cover = () => {
+      const { clientWidth: width, clientHeight: height } = hero;
+      const scale = Math.max(width / 2400, height / 1350);
+      const left = (width - 2400 * scale) * 0.62; // As background-position in style.css
+      chair.style.left = `${left + 1500 * scale}px`;
+      chair.style.top = `${height - (1350 - 925) * scale}px`;
+      chair.style.width = `${Math.max(48, 130 * scale)}px`;
+      chair.style.height = `${Math.max(64, 170 * scale)}px`;
+      if (flower) flower.style.cssText = `left: ${left + 1560 * scale}px; top: ${height - (1350 - 990) * scale}px; height: ${Math.max(30, 52 * scale)}px`;
+    };
+    chair.hidden = false;
+    cover();
+    new ResizeObserver(cover).observe(hero); // Also when the fonts load
+
+    const picture = (name) => `{{ '/assets/art/' | relative_url }}${name}.webp`;
+    let busy = false;
+    chair.addEventListener('click', async () => {
+      if (busy) return;
+      busy = true;
+      const next = nextPlace();
+      const image = new Image();
+      image.src = picture(next);
+      await image.decode().catch(() => {}); // The old place stays until the new one is ready
+      const go = () => { showPlace(next); };
+      if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) await document.startViewTransition(go).finished;
+      else go();
+      busy = false;
+    });
+  })();
+</script>

@@ -1,0 +1,7 @@
+{%- comment -%} When a reader reaches the end of a post, snow starts to fall. It stops when they go back up. {%- endcomment -%}
+<div class="snowfall" aria-hidden="true"><div></div></div>
+<script>
+  new IntersectionObserver(([end]) => {
+    document.querySelector('.snowfall').classList.toggle('falling', end.isIntersecting || end.boundingClientRect.top < 0);
+  }).observe(document.querySelector('.onward'));
+</script>

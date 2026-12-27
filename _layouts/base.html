@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description | strip }}">
+  <meta name="theme-color" content="#b45a06">
+  <meta name="darkreader-lock">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body class="haze">
+  <script>
+    // Every page is in one of six places. A visit to the home page or a reload goes to the next one, and links stay where they are.
+    // This runs before the page is drawn, so only one picture loads.
+    const places = { haze: '#b45a06', neon: '#05060d', farm: '#8b9a90', gold: '#0a0603', sea: '#070c0f', snow: '#8d9c93' };
+    let place;
+    try { place = localStorage.getItem('place'); } catch { /* No storage: start at the first place */ }
+    const nextPlace = () => {
+      const names = Object.keys(places);
+      return names[(names.indexOf(place) + 1) % names.length];
+    };
+    const showPlace = (name) => {
+      place = name;
+      document.body.className = name;
+      document.querySelector('meta[name="theme-color"]').content = places[name];
+      try { localStorage.setItem('place', name); } catch { /* The next visit starts again */ }
+    };
+    const reloaded = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+    showPlace(reloaded || !(place in places) || location.pathname === '{{ '/' | relative_url }}' ? nextPlace() : place);
+  </script>
+  <a class="skip" href="#main">Skip to the text</a>
+  <header class="site-header">
+    <a class="site-name"{% if page.url == '/' %} hidden{% endif %} href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Site">
+      <a href="{{ '/#memories' | relative_url }}">Memories</a>
+      <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Records</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p class="tears">Memories lost like tears in rain</p>
+    <p class="strangers">To strangers.</p>
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </footer>
+  {% unless page.youtube %}{% include sound.html %}{% endunless %}
+</body>
+</html>
