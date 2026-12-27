@@ -22,6 +22,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickn
 a:hover { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; line-height: 1.15; text-wrap: balance; }
+#main:focus { outline: 0; } /* Focus goes here when the page changes */
 .skip { position: absolute; left: var(--gutter); top: -4rem; z-index: 3; padding: .5rem 1rem; background: var(--ground); }
 .skip:focus { top: 1rem; }
 .serial, time { font-variant-numeric: tabular-nums; }

@@ -1,12 +1,13 @@
 {%- comment -%}
   The music of the page. YouTube plays it, so the site holds no copy. It starts by itself, unless the visitor turned it off before.
   A browser can refuse sound before the visitor does something. Then the first click, tap or key on the page starts it.
+  While the music is on, a link changes only the text of the page. The player stays, so the browser does not block the next song.
   A post can choose its own song with `ost: "https://www.youtube.com/watch?v=..."` at the top.
   All other pages play The Sound of the End (Quiet) from NieR:Automata, but the home page plays Thank You by Dido in the neon city.
 {%- endcomment -%}
 {%- assign ost = page.ost | default: 'https://www.youtube.com/watch?v=QII7s7EPwTo' -%}
 {%- assign video = ost | split: 'v=' | last | split: 'youtu.be/' | last | slice: 0, 11 -%}
-<div class="sound" data-video="{{ video }}">
+<div class="sound" data-video="{{ video }}"{% if page.url == '/' %} data-neon="wwia7N1kTv4"{% endif %}>
   <div class="sound-cover" hidden><div></div></div>
   <button type="button" aria-pressed="false">Sound off</button>
   <a href="https://www.youtube.com/watch?v={{ video }}" target="_blank" rel="noopener" title="Open the song on YouTube" hidden>The song of this page</a>
@@ -69,6 +70,14 @@
       show();
       fade(100, 1800);
     };
+    // Firefox lets a song start and then pauses it at once, until the visitor does something. Any other pause is from the visitor.
+    const paused = () => {
+      clearInterval(timer);
+      player.setVolume(level = 0);
+      heard = false;
+      if (navigator.userActivation?.hasBeenActive) wanted = false;
+      show();
+    };
     const load = () => {
       asked = true;
       window.onYouTubeIframeAPIReady = () => {
@@ -84,7 +93,8 @@
               if (wanted) play();
             },
             onStateChange: ({ data }) => {
-              if (data === YT.PlayerState.PLAYING && wanted && !heard && loaded === video) fadeIn();
+              if (data === YT.PlayerState.PLAYING && !heard && loaded === video) { wanted = true; fadeIn(); }
+              if (data === YT.PlayerState.PAUSED && heard) paused();
               if (data === YT.PlayerState.ENDED && wanted) { player.seekTo(0); player.playVideo(); }
             },
           },
@@ -103,10 +113,11 @@
       else play();
     };
     const turnOff = async () => {
+      const loud = heard;
       wanted = heard = false;
       show();
       if (!player) return;
-      await fade(0, 500);
+      if (loud) await fade(0, 500);
       player.pauseVideo();
     };
 
@@ -120,30 +131,10 @@
       document.addEventListener(action, ({ target }) => { if (wanted && !heard && !box.contains(target)) play(); }, true);
     }
 
-    // A link to another page of the site waits until the song has faded out
-    document.addEventListener('click', async (event) => {
-      const to = event.target.closest('a[href]');
-      if (!heard || !to || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      if (to.target || to.origin !== location.origin || (to.hash && to.pathname === location.pathname)) return;
-      event.preventDefault();
-      await fade(0, 700);
-      location.href = to.href;
-    });
-    window.addEventListener('pagehide', () => {
-      if (!heard) return;
-      try { sessionStorage.setItem('song', JSON.stringify({ video: loaded, second: player.getCurrentTime() })); } catch { /* The song starts again */ }
-    });
-    window.addEventListener('pageshow', ({ persisted }) => { if (persisted && wanted) turnOn(); }); // Back to a page that the browser kept
-    {%- if page.youtube %}
-    // The music stops when the visitor starts the video of the post
-    window.addEventListener('blur', () => setTimeout(() => {
-      if (document.activeElement.closest('.video-embed')) turnOff();
-    }));
-    {%- endif %}
-    {%- if page.url == '/' %}
-    // The neon city has its own song. The chair can change the place at any time, and the song follows.
+    // The neon city has its own song on the home page. The place and the page can change at any time, and the song follows.
     const tune = async () => {
-      const next = document.body.classList.contains('neon') ? 'wwia7N1kTv4' : box.dataset.video;
+      const { video: own, neon } = box.dataset;
+      const next = neon && document.body.classList.contains('neon') ? neon : own;
       if (next === video) return;
       video = next;
       if (!wanted) return;
@@ -154,7 +145,66 @@
     };
     tune();
     new MutationObserver(tune).observe(document.body, { attributeFilter: ['class'] });
-    {%- endif %}
+
+    // Puts another page of the site into this one, so the player is never reloaded. If that fails, the browser opens the page.
+    let here = location.pathname;
+    let last; // Only the last click counts
+    const scrolls = {}; // Where the visitor was on each page, for the back button
+    window.addEventListener('scroll', () => { scrolls[here] = scrollY; }, { passive: true });
+    const open = async (url, back) => {
+      last = url;
+      let page;
+      try {
+        const answer = await fetch(url);
+        if (answer.ok) page = new DOMParser().parseFromString(await answer.text(), 'text/html');
+      } catch { /* The browser shows the error */ }
+      if (last !== url) return;
+      const main = page?.getElementById('main');
+      const sound = page?.querySelector('.sound');
+      if (!main || !sound) { location.href = url; return; }
+
+      if (!back) history.pushState(null, '', url);
+      history.scrollRestoration = 'manual';
+      here = location.pathname;
+      document.title = page.title;
+      document.querySelector('.site-header').replaceWith(page.querySelector('.site-header'));
+      document.getElementById('main').replaceWith(main);
+      box.dataset.video = sound.dataset.video;
+      if (sound.dataset.neon) {
+        box.dataset.neon = sound.dataset.neon;
+        showPlace(nextPlace()); // As each visit to the home page
+      } else delete box.dataset.neon;
+      for (const old of main.querySelectorAll('script')) { // Parsed scripts do not run, but new ones do
+        const script = document.createElement('script');
+        script.textContent = old.textContent;
+        old.replaceWith(script);
+      }
+      main.tabIndex = -1;
+      main.focus({ preventScroll: true });
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      if (target && !back) target.scrollIntoView();
+      else scrollTo(0, back ? scrolls[here] ?? 0 : 0);
+      tune();
+    };
+    document.addEventListener('click', (event) => {
+      const to = event.target.closest('a[href]');
+      if (!wanted || !to || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      if (to.target || to.origin !== location.origin || (to.hash && to.pathname === location.pathname)) return;
+      event.preventDefault();
+      open(to.href);
+    });
+    window.addEventListener('popstate', () => { if (location.pathname !== here) open(location.href, true); });
+
+    window.addEventListener('pagehide', () => {
+      if (!heard) return;
+      try { sessionStorage.setItem('song', JSON.stringify({ video: loaded, second: player.getCurrentTime() })); } catch { /* The song starts again */ }
+    });
+    window.addEventListener('pageshow', ({ persisted }) => { if (persisted && wanted) turnOn(); }); // Back to a page that the browser kept
+    // The music stops when the visitor starts the video of a post
+    window.addEventListener('blur', () => setTimeout(() => {
+      if (document.activeElement.closest('.video-embed')) turnOff();
+    }));
+
     let off = false;
     try { off = localStorage.getItem('sound') === 'off'; } catch { /* No storage: start with sound */ }
     if (!off) turnOn();
