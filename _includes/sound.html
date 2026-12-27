@@ -1,7 +1,7 @@
 {%- comment -%}
   The music of the page. YouTube plays it, so the site holds no copy. It is off until the visitor asks for it.
   A post can choose its own song with `ost: "https://www.youtube.com/watch?v=..."` at the top.
-  All other pages play The Sound of the End (Quiet) from NieR:Automata.
+  All other pages play The Sound of the End (Quiet) from NieR:Automata, but the home page plays Thank You by Dido in the neon city.
 {%- endcomment -%}
 {%- assign ost = page.ost | default: 'https://www.youtube.com/watch?v=QII7s7EPwTo' -%}
 {%- assign video = ost | split: 'v=' | last | split: 'youtu.be/' | last | slice: 0, 11 -%}
@@ -16,7 +16,7 @@
     const button = box.querySelector('button');
     const cover = box.querySelector('.sound-cover');
     const link = box.querySelector('a');
-    const { video } = box.dataset;
+    let { video } = box.dataset;
     const turn = (on) => {
       button.setAttribute('aria-pressed', on);
       button.textContent = on ? 'Sound on' : 'Sound off';
@@ -36,6 +36,18 @@
     window.addEventListener('blur', () => setTimeout(() => {
       if (document.activeElement.closest('.video-embed')) turn(false);
     }));
+    {%- endif %}
+    {%- if page.url == '/' %}
+    // The neon city has its own song. The chair can change the place at any time, and the song follows.
+    const tune = () => {
+      const next = document.body.classList.contains('neon') ? 'wwia7N1kTv4' : box.dataset.video;
+      if (next === video) return;
+      video = next;
+      link.href = `https://www.youtube.com/watch?v=${video}`;
+      if (button.getAttribute('aria-pressed') === 'true') turn(true);
+    };
+    tune();
+    new MutationObserver(tune).observe(document.body, { attributeFilter: ['class'] });
     {%- endif %}
     // The choice stays for the next page. If the browser stops the music there, a click on the small cover starts it.
     try { if (localStorage.getItem('sound') === 'on') turn(true); } catch { /* No storage: start with no sound */ }
