@@ -76,9 +76,9 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 400; line-height: 1.1
 .ship, .traffic { display: none; }
 .neon :is(.ship, .traffic) { display: block; }
 .ship { left: 0; background-size: 100%; background-repeat: no-repeat; animation: pass linear infinite; }
-.barge { top: 9%; width: clamp(13rem, 24vw, 30rem); aspect-ratio: 760 / 170; background-image: url('../art/barge.webp'); animation-duration: 64s; animation-delay: -30s; }
-.skiff { top: 27%; width: clamp(6rem, 10vw, 13rem); aspect-ratio: 420 / 130; background-image: url('../art/skiff.webp'); scale: -1 1; animation-name: pass-back; animation-duration: 21s; animation-delay: -5s; }
-.skiff.far { top: 19%; width: clamp(3.5rem, 5vw, 7rem); scale: none; animation-name: pass; animation-duration: 34s; animation-delay: -20s; opacity: .8; }
+.barge { top: 9%; width: clamp(17rem, 34vw, 44rem); aspect-ratio: 1520 / 370; background-image: url('../art/barge.webp'); animation-duration: 64s; animation-delay: -30s; }
+.skiff { top: 27%; width: clamp(8rem, 14vw, 18rem); aspect-ratio: 780 / 220; background-image: url('../art/skiff.webp'); scale: -1 1; animation-name: pass-back; animation-duration: 21s; animation-delay: -5s; }
+.skiff.far { top: 19%; width: clamp(4.5rem, 6.5vw, 9rem); scale: none; animation-name: pass; animation-duration: 34s; animation-delay: -20s; opacity: .8; }
 .traffic { top: 33%; left: 0; right: -1200px; height: 60px; background: url('../art/traffic.webp') 0 0 / 1200px 60px; opacity: .75; animation: fly 75s linear infinite; }
 .traffic.near { top: 41%; opacity: 1; scale: -1 1; left: -1200px; right: 0; animation: fly 48s linear infinite; }
 @keyframes pass { from { transform: translate(100vw, 1vh); } 50% { transform: translate(calc(50vw - 50%), -1vh); } to { transform: translate(-100%, 1vh); } }

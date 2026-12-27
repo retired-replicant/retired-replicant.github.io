@@ -136,9 +136,9 @@ def seat_on_water(picture, top, side, rim, ink):
     return blend(blend(picture, contact, ink, 4, .5), chair(1500, 985, 118)[0], ink, strength=.97)
 
 
-def save(picture, name):
-    picture = picture + rng.normal(0, 3, (H, W, 1))  # Film grain
-    Image.fromarray(np.clip(picture, 0, 255).astype(np.uint8)).save(OUT / f"{name}.webp", quality=82, method=6)
+def save(picture, name, grain=3):
+    picture = picture + rng.normal(0, grain, (H, W, 1))  # Film grain
+    Image.fromarray(np.clip(picture, 0, 255).astype(np.uint8)).save(OUT / f"{name}.webp", quality=76 if grain > 3 else 82, method=6)
 
 
 def paint(name, sky, ground, ruin, glow, dark, seat, page=None):
@@ -236,7 +236,8 @@ def city(picture, air):
                 color = ((40, 200, 230), (230, 50, 170), (120, 80, 240))[rng.integers(3)]
                 lamps.line((x + 2, top + 6, x + 2, HORIZON - 30), fill=tuple(int(c * fade) for c in color), width=max(2, int(2 * size)))
         m = np.asarray(towers.filter(ImageFilter.GaussianBlur(1.2)), np.float32)[..., None] / 255
-        picture = picture * (1 - m) + (air * haze + np.array((6, 7, 18), np.float32) * (1 - haze)) * m
+        dirt = noise(W, H, [(500, 4, 1), (1100, 10, .7)])[..., None]  # Rain streaks down the walls
+        picture = picture * (1 - m) + (air * haze + np.array((6, 7, 18), np.float32) * (1 - haze)) * (.45 + 1.0 * dirt) * m
         picture = add_lights(picture, lights)
     # Shops and lamps along the water
     street = Image.new("RGB", (W, H))
@@ -251,6 +252,96 @@ def city(picture, air):
     return add_lights(picture, street)
 
 
+def old_city(picture, air, clouds):
+    """Huge worn blocks behind the towers, joined by bridges, with chimneys, smoke and search lights. They stay to the right of the title."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    for x, top, width, lean, haze in ((1130, 250, 210, 40, .74), (2010, 130, 330, 70, .7), (1560, 330, 250, 30, .66), (820, 400, 170, 24, .72)):
+        mask, lights = Image.new("L", (W, H)), Image.new("RGB", (W, H))
+        draw, lamps = ImageDraw.Draw(mask), ImageDraw.Draw(lights)
+        # Steps cut into the side that leans. The roof is full of machines.
+        draw.polygon([(x, HORIZON), (x + lean, top + 90), (x + lean + 24, top + 90), (x + lean + 34, top), (x + width - 50, top), (x + width - 46, top + 60), (x + width, top + 60), (x + width, HORIZON)], fill=255)
+        for _ in range(9):
+            bx, tall = rng.uniform(x + lean + 36, x + width - 70), rng.uniform(8, 46)
+            draw.rectangle((bx, top - tall, bx + rng.uniform(3, 22), top), fill=255)
+        for y in range(top + 80, HORIZON - 40, 46):  # Decks, with a few lamps that still work
+            for wx in range(x + lean + 10, x + width - 8, 9):
+                if rng.random() < .22:
+                    level = rng.uniform(.12, .5)
+                    lamps.rectangle((wx, y, wx + 4, y + 2), fill=tuple(int(c * level) for c in ((255, 170, 90), (120, 210, 225))[int(rng.random() < .25)]))
+        lamps.ellipse((x + width - 56, top - 4, x + width - 50, top + 2), fill=(255, 40, 50))
+        m = np.asarray(mask.filter(ImageFilter.GaussianBlur(1.6)), np.float32)[..., None] / 255
+        dirt = noise(W, H, [(420, 4, 1), (900, 9, .7)])[..., None]
+        decks = np.where((yy - top) % 46 < 4, .55, 1)[..., None]
+        picture = picture * (1 - m) + (air * haze + np.array((12, 9, 18), np.float32) * (1 - haze)) * (.5 + .9 * dirt) * decks * m
+        picture = add_lights(picture, lights)
+    beams = Image.new("L", (W, H))
+    for x, tilt in ((1010, -190), (1690, 230), (1760, 120)):
+        beam = Image.new("L", (W, H))
+        ImageDraw.Draw(beam).polygon([(x - 3, 620), (x + 3, 620), (x + tilt + 46, 0), (x + tilt - 46, 0)], fill=60)
+        beams = Image.fromarray(np.maximum(np.asarray(beams), np.asarray(beam)))
+    m = np.asarray(beams.filter(ImageFilter.GaussianBlur(7)), np.float32)[..., None] / 255
+    return picture + m * np.array((120, 170, 190), np.float32) * (.25 + clouds) * np.clip(yy / 620, 0, 1)[..., None]
+
+
+def smoke(picture, clouds):
+    """Smoke from the roofs, dirty orange smog low over the water, and cables between the towers."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    for x, y, drift, color in ((905, 440, 190, (92, 58, 84)), (1395, 470, 230, (110, 50, 92)), (2060, 520, -210, (88, 56, 100)), (640, 610, 150, (110, 66, 60))):
+        up = np.clip((y - yy) / 420, 0, 1)
+        plume = np.exp(-((xx - x - drift * up ** 1.4) / (9 + 105 * up)) ** 2) * (yy < y) * (1 - up) ** 1.2
+        puffs = noise(W, H, [(40, 24, 1), (100, 60, .7), (220, 130, .35)])
+        m = (plume * np.clip(puffs * 2.2 - .6, 0, 1))[..., None] * .75
+        picture = picture * (1 - m) + np.array(color, np.float32) * m
+    smog = np.exp(-((yy - 700) / 105) ** 2) * (np.exp(-((xx - 900) / 420) ** 2) + .6 * np.exp(-((xx - 1980) / 300) ** 2))
+    picture = picture + smog[..., None] * np.array((74, 34, 8), np.float32) * (.3 + 1.1 * clouds)
+    cables = Image.new("L", (W, H))
+    draw = ImageDraw.Draw(cables)
+    for x1, y1, x2, y2, sag in ((1104, 498, 1500, 560, 60), (1104, 512, 1470, 640, 44), (1590, 600, 1928, 540, 52), (2064, 530, 2400, 470, 50), (760, 600, 998, 510, 38)):
+        draw.line([(x1 + (x2 - x1) * t / 40, y1 + (y2 - y1) * t / 40 + sag * 4 * (t / 40) * (1 - t / 40)) for t in range(41)], fill=255, width=2)
+    return blend(picture, cables, (6, 5, 12), .6, .85)
+
+
+def future(picture, clouds):
+    """A broken hologram of a planet over the old blocks, and a train of light on a high rail between the towers."""
+    globe = Image.new("L", (W, H))
+    draw = ImageDraw.Draw(globe)
+    cx, cy, r = 1236, 318, 104
+    for i in range(1, 6):  # Lines of longitude, then of latitude
+        half = r * abs(cos(pi * i / 6))
+        draw.ellipse((cx - half, cy - r, cx + half, cy + r), outline=150, width=2)
+        y, half = cy + r * cos(pi * i / 6), r * sin(pi * i / 6)
+        draw.ellipse((cx - half, y - 7, cx + half, y + 7), outline=130, width=2)
+    draw.ellipse((cx - r, cy - r, cx + r, cy + r), outline=255, width=3)
+    for wide, start, end in ((168, 150, 395), (186, 20, 130)):  # Rings round it, with parts that failed
+        draw.arc((cx - wide, cy - 34, cx + wide, cy + 34), start, end, fill=230, width=3)
+    lines = np.array(globe)
+    for y in range(cy - r - 4, cy + r + 4, 5):
+        lines[y:y + 2] = 0
+    for _ in range(7):  # Slices that slipped to the side
+        y = int(rng.integers(cy - r, cy + r - 8))
+        lines[y:y + 8] = np.roll(lines[y:y + 8], int(rng.integers(-26, 26)), axis=1)
+    globe = Image.fromarray(lines)
+    for blur, level in ((.7, .62), (9, .7), (60, 1.1)):
+        picture = picture + np.asarray(globe.filter(ImageFilter.GaussianBlur(blur)), np.float32)[..., None] / 255 * np.array((60, 190, 225), np.float32) * level * (.45 + .8 * clouds)
+
+    rail, lights = Image.new("L", (W, H)), Image.new("RGB", (W, H))
+    draw, lamps = ImageDraw.Draw(rail), ImageDraw.Draw(lights)
+    height = lambda x: 706 - (x - 1100) * .03
+    draw.line((1100, height(1100), W, height(W)), fill=255, width=9)
+    for x in range(1180, W, 190):
+        draw.polygon([(x - 6, height(x)), (x + 6, height(x)), (x + 10, HORIZON), (x - 10, HORIZON)], fill=255)
+        draw.line((x - 40, height(x - 40), x, height(x) + 34, x + 40, height(x + 40)), fill=255, width=4)
+    for car in range(5):
+        x = 1190 + car * 62
+        draw.polygon([(x, height(x) - 22), (x + 57, height(x + 57) - 22), (x + 57, height(x + 57)), (x, height(x))], fill=255)
+        for i in range(6):
+            if rng.random() < .85:
+                wx = x + 5 + i * 8.5
+                lamps.rectangle((wx, height(wx) - 16, wx + 5, height(wx) - 10), fill=(190, 225, 235))
+    lamps.line((1190, height(1190) + 1, 1497, height(1497) + 1), fill=(40, 170, 210), width=2)
+    return add_lights(blend(picture, rail, (12, 9, 22), .7, .95), lights)
+
+
 def night():
     """The same place at night in the rain: the ring is a neon tube, signs hang on the ruins, and the wet ground mirrors them."""
     clouds = noise(W, H, [(5, 5, 1), (11, 9, .5), (24, 22, .2)])[..., None]
@@ -258,6 +349,7 @@ def night():
     picture = ramp([(0, "#05060d"), (380, "#130c24"), (640, "#2c1146"), (HORIZON, "#43175a"), (H, "#43175a")])
     picture *= .62 + .7 * clouds
     air = picture.copy()
+    picture = old_city(picture, air, clouds)
     picture = city(picture, air)
     for mask, haze, blur in layers():
         m = np.asarray(mask.filter(ImageFilter.GaussianBlur(blur)), np.float32)[..., None] / 255
@@ -265,6 +357,8 @@ def night():
         low = np.clip((yy - 380) / (HORIZON - 380), 0, 1)[..., None]
         strength = (1 - haze * .72) * (1 - .5 * low ** 2) * (.62 + .38 * m)
         picture = picture * (1 - cover) + (air * (1 - strength) + np.array((5, 6, 14), np.float32) * strength) * cover
+
+    picture = smoke(future(picture, clouds), clouds)
 
     def tube(radius):
         def draw_light(draw):
@@ -294,7 +388,7 @@ def night():
     mist = np.exp(-((yy - HORIZON) / 30) ** 2)[..., None] * (.12 + .4 * clouds)
     picture = picture * (1 - mist) + np.array((92, 34, 112), np.float32) * mist
 
-    save(seat_on_water(picture, (52, 34, 74), (20, 14, 34), (196, 110, 200), (3, 3, 8)), "neon")
+    save(seat_on_water(picture, (52, 34, 74), (20, 14, 34), (196, 110, 200), (3, 3, 8)), "neon", grain=4)
 
 
 def farm():
@@ -453,33 +547,172 @@ def sea():
     save(seat_on_water(picture, (42, 62, 62), (12, 20, 21), (134, 180, 176), (2, 4, 5)), "sea")
 
 
+def craft(name, w, h, parts, details, lights, exhaust):
+    """Draws one worn flying machine, facing left on a clear background.
+
+    parts are (points, colour, plate size), from back to front. Each gets its own plates, shading and edges.
+    details(draw) adds dark pipes and cables. lights(draw) adds lamps. Then soot, rust and rain streaks go over it all.
+    exhaust is a list of (x, y, half height) nozzles that blow hot gas and smoke to the right.
+    """
+    s = 2  # Drawn at twice the size, then made smaller
+    size = (w * s, h * s)
+    scaled = lambda points: [(x * s, y * s) for x, y in points]
+    color, solid = np.zeros((h * s, w * s, 3), np.float32), np.zeros((h * s, w * s), bool)
+    rows = np.arange(h * s, dtype=np.float32)[:, None]
+    for points, base, plate in parts:
+        mask = Image.new("L", size)
+        ImageDraw.Draw(mask).polygon(scaled(points), fill=255)
+        m = np.asarray(mask) > 0
+        left, right = (int(f(x for x, _ in points)) for f in (min, max))
+        top, bottom = (int(f(y for _, y in points)) for f in (min, max))
+        plates = Image.new("L", size, 128)
+        draw = ImageDraw.Draw(plates)
+        y = top
+        while y < bottom:
+            tall, x = plate * rng.uniform(.6, 1.5), left - rng.uniform(0, plate)
+            while x < right:
+                wide = plate * rng.uniform(.7, 3)
+                draw.rectangle((x * s, y * s, (x + wide) * s, (y + tall) * s), fill=int(rng.uniform(96, 156)), outline=66, width=2)
+                if rng.random() < .16:  # A vent
+                    for i in range(3):
+                        draw.line(((x + 4) * s, (y + 4 + i * 4) * s, (x + wide * .6) * s, (y + 4 + i * 4) * s), fill=20, width=3)
+                x += wide
+            y += tall
+        down = np.clip((rows / s - top) / max(1, bottom - top), 0, 1)
+        shade = (1.25 - .95 * down) * np.asarray(plates, np.float32) / 128
+        layer = np.array(base, np.float32) * shade[..., None] + np.array((58, 12, 52), np.float32) * (down[..., None] ** 4)  # The city lights its belly
+        rim = m & ~np.roll(m, 3, axis=0)  # Cold light on the upper edges
+        layer[rim] += (34, 38, 52)
+        layer[m & ~np.roll(m, -4, axis=0)] *= .3
+        color[m] = layer[m]
+        solid |= m
+    drawing = Image.new("L", size)
+    details(ImageDraw.Draw(drawing), s)
+    d = np.asarray(drawing) > 0
+    color[d] = (17, 16, 24)
+    color[d & ~np.roll(d, 2, axis=0)] = (52, 48, 66)
+    solid |= d
+
+    soot = noise(w * s, h * s, [(12, 5, 1), (40, 16, .8), (150, 50, .5)])
+    streaks = noise(w * s, h * s, [(w // 3, 3, 1), (w, 5, .6)])
+    rust = np.clip((noise(w * s, h * s, [(26, 10, 1), (110, 40, .9)]) - .56) * 5, 0, .75)[..., None]
+    color = color * (1 - rust) + color.mean(axis=2, keepdims=True) * np.array((1.75, .82, .42), np.float32) * rust
+    color *= (.35 + 1.0 * soot[..., None]) * (.5 + .85 * streaks[..., None])
+    color += rng.normal(0, 5, (h * s, w * s, 1))
+
+    lamp = Image.new("RGB", size)
+    lights(ImageDraw.Draw(lamp), s)
+    shine = sum(np.asarray(lamp.filter(ImageFilter.GaussianBlur(blur * s)), np.float32) * level for blur, level in ((.7, .9), (5, .55), (18, .6)))
+
+    # Smoke: it grows wider and thinner behind the nozzles
+    yy, xx = np.mgrid[0:h * s, 0:w * s].astype(np.float32) / s
+    puffs = noise(w * s, h * s, [(16, 7, 1), (44, 18, .7), (100, 40, .3)])
+    smoke = np.zeros((h * s, w * s), np.float32)
+    for x, y, half in exhaust:
+        along = np.clip((xx - x) / (half * 4.5), 0, 1)
+        for width, level, heat in ((.8, 1.0, (235, 104, 40)), (.42, 1.1, (255, 206, 150))):
+            jet = (xx > x - 2) * np.exp(-((yy - y) / (half * width * (1 - .55 * along))) ** 4) * (1 - along) ** 2.4
+            shine = shine + (jet * (.55 + .6 * puffs))[..., None] * np.array(heat, np.float32) * level
+        far = np.clip((xx - x) / (w - x), 0, 1)
+        smoke = np.maximum(smoke, (xx > x) * np.exp(-((yy - y + far * 14) / (half * (1 + 2.2 * far))) ** 2) * (1 - far) ** 1.4)
+    smoke = smoke * np.clip(puffs * 1.9 - .45, 0, 1) * .6
+
+    body = np.asarray(Image.fromarray((solid * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1)), np.float32) / 255
+    bright = np.clip(shine.max(axis=2) / 255, 0, 1)
+    alpha = np.maximum(np.maximum(body, smoke), bright)
+    behind = np.array((64, 46, 66), np.float32) * smoke[..., None] + shine
+    rgb = np.where(solid[..., None], color.clip(0, 255) + shine, behind / np.maximum(alpha, .02)[..., None])
+    picture = Image.fromarray(np.dstack([rgb, alpha * 255]).clip(0, 255).astype(np.uint8), "RGBA")
+    picture.resize((w, h), Image.Resampling.LANCZOS).save(OUT / f"{name}.webp", quality=84, method=6)
+
+
 def ships():
-    """Two flying machines seen from the side, facing left: a small skiff and a long freight barge. Clear backgrounds."""
-    for name, w, h, hull, cabin, engines, lamps in (
-        ("skiff", 420, 130, [(40, 70), (92, 44), (196, 30), (300, 38), (352, 26), (372, 52), (358, 80), (250, 92), (110, 90)],
-         [(104, 50), (190, 38), (206, 58), (112, 64)], ((150, 92, 34), (310, 86, 40)), ((46, 71), (364, 50))),
-        ("barge", 760, 170, [(34, 92), (70, 62), (150, 58), (164, 34), (232, 34), (246, 60), (640, 56), (700, 30), (722, 34), (712, 96), (650, 118), (90, 116)],
-         [(168, 42), (226, 42), (232, 56), (164, 56)], ((140, 118, 46), (360, 120, 46), (600, 118, 46)), ((38, 92), (716, 60), (430, 56))),
-    ):
-        body, light = Image.new("L", (w, h)), Image.new("RGB", (w, h))
-        ImageDraw.Draw(body).polygon(hull, fill=255)
-        draw = ImageDraw.Draw(light)
-        for x, y, half in engines:
-            draw.ellipse((x - half, y - 5, x + half, y + 5), fill=(90, 210, 255))
-        draw.polygon(cabin, fill=(255, 196, 120))
-        for i in range(12 if name == "barge" else 3):  # Portholes
-            x = 270 + i * 28 if name == "barge" else 226 + i * 24
-            draw.rectangle((x, 76 if name == "barge" else 56, x + 9, 81 if name == "barge" else 61), fill=(255, 170, 90))
-        draw.line(hull[:len(hull) // 2 + 1], fill=(150, 90, 170), width=2)  # The city lights its back
-        draw.ellipse((lamps[0][0] - 5, lamps[0][1] - 4, lamps[0][0] + 5, lamps[0][1] + 4), fill=(255, 250, 235))
-        for x, y in lamps[1:]:
-            draw.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(255, 50, 60))
-        shine = sum(np.asarray(light.filter(ImageFilter.GaussianBlur(blur)), np.float32) * level for blur, level in ((.6, 1), (5, .8), (16, .9)))
-        solid = np.asarray(body.filter(ImageFilter.GaussianBlur(.7)), np.float32)[..., None] / 255
-        glow_alpha = np.clip(shine.max(axis=2, keepdims=True) / 255, 0, 1)
-        alpha = np.maximum(solid, glow_alpha)
-        color = np.where(solid > .5, np.array((13, 12, 28), np.float32) + shine, shine / np.maximum(glow_alpha, .02))
-        Image.fromarray(np.dstack([color, alpha * 255]).clip(0, 255).astype(np.uint8), "RGBA").save(OUT / f"{name}.webp", quality=82, method=6)
+    """Two old working machines: a small tug with one big engine, and a freight barge with mixed containers on an open frame."""
+    steel, dark, teal, red, ochre = (74, 76, 86), (44, 45, 56), (48, 74, 78), (104, 50, 38), (124, 92, 42)
+    def box(x, y, width, height):
+        return [(x, y), (x + width, y), (x + width, y + height), (x, y + height)]
+    def windows(draw, s, x, y, count, step, width, height, color):
+        for i in range(count):
+            level = rng.choice((0, .35, .8, 1), p=(.3, .2, .2, .3))  # Some lamps are dead
+            draw.rectangle(((x + i * step) * s, y * s, (x + i * step + width) * s, (y + height) * s), fill=tuple(int(c * level) for c in color))
+    def lamp(draw, s, x, y, r, color):
+        draw.ellipse(((x - r) * s, (y - r) * s, (x + r) * s, (y + r) * s), fill=color)
+
+    def tug_details(draw, s):
+        for points, width in (
+            ([(96, 176), (250, 184), (430, 178)], 5), ([(150, 156), (140, 178)], 4), ([(360, 156), (372, 180)], 4),  # Skid
+            ([(210, 72), (300, 78), (410, 72), (470, 84)], 5), ([(330, 148), (420, 132), (520, 136)], 6),  # Pipes
+            ([(330, 60), (334, 14)], 2), ([(346, 60), (346, 32)], 2), ([(326, 24), (342, 24)], 2),  # Masts
+            ([(440, 150), (452, 186), (470, 196)], 2), ([(270, 158), (276, 200)], 2),  # Loose cables
+        ):
+            draw.line([(x * s, y * s) for x, y in points], fill=255, width=width * s, joint="curve")
+        for x in (424, 452, 480, 508):  # Bands round the engine
+            draw.line((x * s, 66 * s, x * s, 150 * s), fill=255, width=3 * s)
+    def tug_lights(draw, s):
+        draw.polygon([(x * s, y * s) for x, y in ((106, 98), (146, 84), (148, 99), (110, 108))], fill=(190, 112, 48))
+        draw.polygon([(x * s, y * s) for x, y in ((153, 82), (176, 77), (188, 94), (154, 98))], fill=(110, 62, 28))
+        windows(draw, s, 336, 98, 4, 12, 6, 4, (220, 140, 70))
+        lamp(draw, s, 56, 124, 3, (255, 236, 200))
+        lamp(draw, s, 334, 14, 2, (255, 40, 44))
+        for x, wide in ((158, 58), (376, 74)):  # Weak lift units
+            draw.rectangle((x * s, 171 * s, (x + wide) * s, 174 * s), fill=(48, 128, 150))
+    craft("skiff", 780, 220, [
+        ([(476, 66), (500, 26), (532, 22), (536, 66)], dark, 16),
+        (box(156, 150, 66, 21), dark, 14), (box(372, 146, 84, 24), dark, 16),
+        ([(400, 72), (540, 62), (572, 84), (572, 138), (540, 154), (400, 152)], dark, 30),
+        ([(566, 90), (600, 80), (600, 144), (566, 134)], red, 14),
+        (box(232, 38, 56, 26), ochre, 18), (box(292, 46, 30, 18), teal, 14),
+        ([(50, 122), (84, 90), (184, 64), (372, 60), (420, 84), (424, 142), (330, 162), (112, 158)], steel, 34),
+        ([(246, 88), (322, 84), (326, 134), (250, 138)], red, 40),  # A panel from another machine
+        ([(50, 122), (74, 100), (94, 128), (112, 158)], dark, 16),
+    ], tug_details, tug_lights, [(600, 112, 24)])
+
+    loads = []
+    for x, width, tall in ((354, 92, 2), (446, 92, 3), (538, 62, 1), (600, 124, 2), (724, 92, 3), (816, 62, 2), (878, 72, 1)):
+        for level in range(tall):
+            y, height = 184 - level * 46, 46
+            loads.append((box(x, y, width - 4, height), (red, teal, ochre, steel, dark)[rng.integers(5)], 200))
+            for i in range(5, width - 8, 7):  # Ribs of the container
+                loads.append((box(x + i, y + 4, 2, height - 8), dark, 90))
+    def barge_details(draw, s):
+        for x in range(340, 960, 40):  # Open frame
+            draw.line([(x * s, 236 * s), ((x + 20) * s, 276 * s), ((x + 40) * s, 236 * s)], fill=255, width=4 * s)
+        for points, width in (
+            ([(330, 234), (970, 234)], 7), ([(330, 277), (970, 277)], 6),
+            ([(120, 190), (200, 206), (344, 200)], 6), ([(130, 246), (240, 262), (344, 252)], 5),
+            ([(980, 150), (1100, 142), (1200, 160)], 7), ([(970, 210), (1090, 226), (1210, 214)], 6),
+            ([(250, 62), (252, 8)], 3), ([(270, 62), (270, 26)], 2), ([(238, 20), (266, 20)], 2), ([(300, 60), (316, 30)], 2),
+            ([(1040, 116), (1040, 60)], 9), ([(1066, 114), (1066, 74)], 8), ([(1120, 110), (1124, 40)], 2),  # Chimneys, mast
+            ([(410, 278), (424, 330), (440, 344)], 2), ([(660, 278), (656, 352)], 2), ([(668, 278), (672, 326)], 2), ([(880, 278), (900, 316), (930, 300), (946, 280)], 2),
+            ([(330, 94), (400, 122), (450, 92)], 2),
+        ):
+            draw.line([(x * s, y * s) for x, y in points], fill=255, width=width * s, joint="curve")
+    def barge_lights(draw, s):
+        windows(draw, s, 218, 78, 7, 14, 10, 8, (255, 176, 96))
+        windows(draw, s, 150, 162, 9, 18, 5, 4, (220, 140, 70))
+        windows(draw, s, 990, 178, 10, 19, 5, 4, (220, 140, 70))
+        for x in range(82, 124, 14):  # Worn warning stripes on the bow
+            draw.polygon([(px * s, py * s) for px, py in ((x, 232), (x + 6, 232), (x + 14, 246), (x + 8, 246))], fill=(96, 62, 12))
+        lamp(draw, s, 74, 212, 4, (255, 240, 210))
+        lamp(draw, s, 82, 224, 3, (255, 220, 170))
+        for x, y in ((252, 8), (1124, 40), (656, 352), (1206, 262)):
+            lamp(draw, s, x, y, 2.5, (255, 36, 40))
+        for x, wide in ((224, 96), (986, 150)):
+            draw.rectangle((x * s, 331 * s, (x + wide) * s, 335 * s), fill=(48, 128, 150))
+        lamp(draw, s, 560, 284, 3, (190, 225, 215))  # Work lamps under the frame
+        lamp(draw, s, 800, 284, 3, (190, 225, 215))
+    craft("barge", 1520, 370, [
+        (box(218, 292, 110, 38), dark, 22), (box(976, 284, 170, 46), dark, 24),
+        *loads,
+        ([(430, 284), (442, 278), (600, 278), (612, 290), (612, 312), (598, 324), (444, 324), (430, 312)], steel, 40),  # Tanks
+        ([(700, 284), (712, 278), (850, 278), (862, 290), (862, 306), (848, 316), (714, 316), (700, 306)], red, 36),
+        ([(960, 124), (1150, 106), (1210, 142), (1216, 252), (1170, 292), (960, 288)], steel, 46),
+        ([(1206, 138), (1250, 126), (1250, 196), (1206, 186)], dark, 16), ([(1206, 208), (1246, 200), (1246, 262), (1206, 252)], red, 16),
+        ([(204, 116), (220, 66), (318, 58), (330, 116)], dark, 26),
+        ([(110, 270), (204, 304), (196, 338), (156, 330)], dark, 18),
+        ([(60, 218), (96, 152), (210, 112), (336, 106), (348, 292), (200, 308), (96, 276)], steel, 44),
+        ([(214, 206), (296, 200), (300, 274), (218, 280)], teal, 60),
+    ], barge_details, barge_lights, [(1250, 161, 28), (1246, 231, 24)])
 
 
 def screens(picture, clouds):
@@ -511,6 +744,11 @@ def screens(picture, clouds):
         draw.ellipse((1968, 574, 2020, 626), fill=235)
         draw.ellipse((1984, 566, 2032, 614), fill=0)
     picture = glow(picture, clouds, moon, (110, 84, 236), (220, 210, 255), .22)
+    for left, top, right, bottom in ((1010, 520, 1104, 590), (1940, 560, 2052, 640)):  # Old screens: scan lines, and cells that are dead
+        picture[top:bottom:4, left:right] *= .72
+        for _ in range(4):
+            x, y = int(rng.integers(left, right - 12)), int(rng.integers(top, bottom - 6))
+            picture[y:y + 5, x:x + 11] *= .5
     return picture
 
 
