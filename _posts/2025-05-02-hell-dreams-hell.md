@@ -4,6 +4,7 @@ title: "Hell, Dreams, Hell"
 date: 2025-05-02 10:00:00 +0000
 categories: personal
 image: "/assets/images/threshold.jpg"
+ost: "https://www.youtube.com/watch?v=axMffgvNQOs"
 ---
 
 [Earth]

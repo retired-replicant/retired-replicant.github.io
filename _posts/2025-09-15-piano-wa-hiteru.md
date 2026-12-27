@@ -4,6 +4,7 @@ title: "Piano ,Wa, Hiteru?"
 date: 2025-09-15
 categories: personal
 image: "/assets/images/piano_wa_hiteru.png"
+ost: "https://www.youtube.com/watch?v=jzA36xMncfo"
 ---
 
 

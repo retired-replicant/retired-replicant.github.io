@@ -4,6 +4,7 @@ title: "Remind, Me, Someday"
 date: 2025-11-13 10:00:00 +0000
 categories: personal
 image: "/assets/images/threshold.jpg"
+ost: "https://www.youtube.com/watch?v=TpIdjBc9V24"
 ---
 
 

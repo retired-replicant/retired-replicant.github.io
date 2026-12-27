@@ -52,6 +52,6 @@
     <p class="strangers">To strangers.</p>
     <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   </footer>
-  {% unless page.youtube %}{% include sound.html %}{% endunless %}
+  {% if page.ost or page.youtube == nil %}{% include sound.html %}{% endif %}
 </body>
 </html>
