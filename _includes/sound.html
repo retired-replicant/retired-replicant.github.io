@@ -1,12 +1,13 @@
 {%- comment -%}
-  The music of the page. YouTube plays it, so the site holds no copy. It is off until the visitor asks for it.
+  The music of the page. YouTube plays it, so the site holds no copy. It starts by itself, unless the visitor turned it off before.
+  A browser can refuse sound before the visitor does something. Then the first click, tap or key on the page starts it.
   A post can choose its own song with `ost: "https://www.youtube.com/watch?v=..."` at the top.
   All other pages play The Sound of the End (Quiet) from NieR:Automata, but the home page plays Thank You by Dido in the neon city.
 {%- endcomment -%}
 {%- assign ost = page.ost | default: 'https://www.youtube.com/watch?v=QII7s7EPwTo' -%}
 {%- assign video = ost | split: 'v=' | last | split: 'youtu.be/' | last | slice: 0, 11 -%}
 <div class="sound" data-video="{{ video }}">
-  <div class="sound-cover" hidden></div>
+  <div class="sound-cover" hidden><div></div></div>
   <button type="button" aria-pressed="false">Sound off</button>
   <a href="https://www.youtube.com/watch?v={{ video }}" target="_blank" rel="noopener" title="Open the song on YouTube" hidden>The song of this page</a>
 </div>
@@ -17,39 +18,145 @@
     const cover = box.querySelector('.sound-cover');
     const link = box.querySelector('a');
     let { video } = box.dataset;
-    const turn = (on) => {
-      button.setAttribute('aria-pressed', on);
-      button.textContent = on ? 'Sound on' : 'Sound off';
-      link.hidden = cover.hidden = !on;
-      cover.innerHTML = on ? `<iframe title="Music player" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/${video}?autoplay=1&loop=1&playlist=${video}&controls=0&playsinline=1&rel=0"></iframe>` : '';
-      // YouTube knows the name of the song
-      if (on) fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(link.href)}`)
-        .then((answer) => answer.json()).then(({ title }) => { link.textContent = title; }).catch(() => {});
+    let player; // Set when YouTube is ready
+    let loaded; // The song that is in the player
+    let asked = false; // The player loads only once
+    let wanted = false; // The visitor wants music
+    let heard = false; // The music plays now
+    let level = 0;
+    let timer;
+
+    const show = () => {
+      button.setAttribute('aria-pressed', heard);
+      button.textContent = heard ? 'Sound on' : wanted ? 'Tap for sound' : 'Sound off';
+      link.hidden = cover.hidden = !wanted;
     };
+    // YouTube knows the name of the song
+    const name = () => {
+      const asks = video;
+      link.href = `https://www.youtube.com/watch?v=${video}`;
+      fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(link.href)}`)
+        .then((answer) => answer.json()).then(({ title }) => { if (asks === video) link.textContent = title; }).catch(() => {});
+    };
+    // Moves the volume to a level from 0 to 100. A new fade replaces the one before it, which then never ends.
+    const fade = (to, time) => new Promise((done) => {
+      clearInterval(timer);
+      const from = level;
+      const start = performance.now();
+      timer = setInterval(() => {
+        const part = Math.min(1, (performance.now() - start) / time);
+        level = from + (to - from) * part;
+        player.setVolume(level);
+        if (part < 1) return;
+        clearInterval(timer);
+        done();
+      }, 40);
+    });
+    // A song that also played on the page before goes on from the same second
+    const lastSecond = () => {
+      try {
+        const last = JSON.parse(sessionStorage.getItem('song'));
+        return last?.video === video ? last.second : 0;
+      } catch { return 0; }
+    };
+    const play = () => {
+      if (!player) return; // It plays when it is ready
+      if (loaded === video) player.playVideo();
+      else player.loadVideoById(loaded = video);
+    };
+    const fadeIn = () => {
+      heard = true;
+      show();
+      fade(100, 1800);
+    };
+    const load = () => {
+      asked = true;
+      window.onYouTubeIframeAPIReady = () => {
+        loaded = video;
+        const made = new YT.Player(cover.firstElementChild, {
+          host: 'https://www.youtube-nocookie.com',
+          width: 200, height: 200, videoId: video,
+          playerVars: { controls: 0, playsinline: 1, rel: 0, start: Math.floor(lastSecond()) },
+          events: {
+            onReady: () => {
+              player = made;
+              player.setVolume(0);
+              if (wanted) play();
+            },
+            onStateChange: ({ data }) => {
+              if (data === YT.PlayerState.PLAYING && wanted && !heard && loaded === video) fadeIn();
+              if (data === YT.PlayerState.ENDED && wanted) { player.seekTo(0); player.playVideo(); }
+            },
+          },
+        });
+      };
+      const script = document.createElement('script');
+      script.src = 'https://www.youtube.com/iframe_api';
+      document.head.append(script);
+    };
+    const turnOn = () => {
+      wanted = true;
+      show();
+      name();
+      if (!asked) load();
+      else if (player && loaded === video && player.getPlayerState() === YT.PlayerState.PLAYING) fadeIn();
+      else play();
+    };
+    const turnOff = async () => {
+      wanted = heard = false;
+      show();
+      if (!player) return;
+      await fade(0, 500);
+      player.pauseVideo();
+    };
+
     button.addEventListener('click', () => {
-      const on = button.getAttribute('aria-pressed') !== 'true';
-      turn(on);
+      const on = !heard;
+      if (on) turnOn(); else turnOff();
       try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch { /* The choice lasts for this page */ }
     });
+    // The browser refused the sound: the first action on the page starts it
+    for (const action of ['pointerdown', 'pointerup', 'keydown']) {
+      document.addEventListener(action, ({ target }) => { if (wanted && !heard && !box.contains(target)) play(); }, true);
+    }
+
+    // A link to another page of the site waits until the song has faded out
+    document.addEventListener('click', async (event) => {
+      const to = event.target.closest('a[href]');
+      if (!heard || !to || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      if (to.target || to.origin !== location.origin || (to.hash && to.pathname === location.pathname)) return;
+      event.preventDefault();
+      await fade(0, 700);
+      location.href = to.href;
+    });
+    window.addEventListener('pagehide', () => {
+      if (!heard) return;
+      try { sessionStorage.setItem('song', JSON.stringify({ video: loaded, second: player.getCurrentTime() })); } catch { /* The song starts again */ }
+    });
+    window.addEventListener('pageshow', ({ persisted }) => { if (persisted && wanted) turnOn(); }); // Back to a page that the browser kept
     {%- if page.youtube %}
     // The music stops when the visitor starts the video of the post
     window.addEventListener('blur', () => setTimeout(() => {
-      if (document.activeElement.closest('.video-embed')) turn(false);
+      if (document.activeElement.closest('.video-embed')) turnOff();
     }));
     {%- endif %}
     {%- if page.url == '/' %}
     // The neon city has its own song. The chair can change the place at any time, and the song follows.
-    const tune = () => {
+    const tune = async () => {
       const next = document.body.classList.contains('neon') ? 'wwia7N1kTv4' : box.dataset.video;
       if (next === video) return;
       video = next;
-      link.href = `https://www.youtube.com/watch?v=${video}`;
-      if (button.getAttribute('aria-pressed') === 'true') turn(true);
+      if (!wanted) return;
+      name();
+      if (heard) await fade(0, 900);
+      heard = false;
+      play();
     };
     tune();
     new MutationObserver(tune).observe(document.body, { attributeFilter: ['class'] });
     {%- endif %}
-    // The choice stays for the next page. If the browser stops the music there, a click on the small cover starts it.
-    try { if (localStorage.getItem('sound') === 'on') turn(true); } catch { /* No storage: start with no sound */ }
+    let off = false;
+    try { off = localStorage.getItem('sound') === 'off'; } catch { /* No storage: start with sound */ }
+    if (!off) turnOn();
   })();
 </script>
