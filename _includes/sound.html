@@ -1,9 +1,9 @@
 {%- comment -%}
   The music of the page. YouTube plays it, so the site holds no copy. It is off until the visitor asks for it.
   A post can choose its own song with `ost: "https://www.youtube.com/watch?v=..."` at the top.
-  All other pages play Train Ride from Signalis.
+  All other pages play The Sound of the End (Quiet) from NieR:Automata.
 {%- endcomment -%}
-{%- assign ost = page.ost | default: 'https://www.youtube.com/watch?v=q4nkcqObktk' -%}
+{%- assign ost = page.ost | default: 'https://www.youtube.com/watch?v=QII7s7EPwTo' -%}
 {%- assign video = ost | split: 'v=' | last | split: 'youtu.be/' | last | slice: 0, 11 -%}
 <div class="sound" data-video="{{ video }}">
   <div class="sound-cover" hidden></div>
