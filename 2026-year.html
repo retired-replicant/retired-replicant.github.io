@@ -177,7 +177,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   <section class="beat gold">
     <div class="say">
       <h2>One band filled my September. I never wrote about them.</h2>
-      <p class="aside">Hitsujibungaku, about 660 plays. That is more than any other artist.</p>
+      <p class="aside">Hitsujibungaku, about 670 plays. That is more than any other artist.</p>
     </div>
     <div class="figure band">
       <p lang="ja">羊文学</p>
@@ -261,8 +261,8 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
     find('.days svg').innerHTML = `<g class="kept">${written.map((day) => `<rect x="${day - 1}" width="1" height="100"/>`).join('')}</g>`;
     find('.days').insertAdjacentHTML('beforeend', months);
 
-    const plays = [0, 26, 20, 171, 67, 13, 6, 0, 217, 140, 1, 0];
-    find('.plays').innerHTML = plays.map((count, at) => `<div>${count || ''}<i style="--n:${count / 217};--at:${at}"></i></div>`).join('');
+    const plays = [0, 26, 20, 171, 67, 13, 6, 0, 221, 144, 1, 0];
+    find('.plays').innerHTML = plays.map((count, at) => `<div>${count || ''}<i style="--n:${count / 221};--at:${at}"></i></div>`).join('');
     find('.band').insertAdjacentHTML('beforeend', months);
 
     // One digit for each day, from 0 (nothing new) to 4 (a lot). Days 194 to 291 are level 26.

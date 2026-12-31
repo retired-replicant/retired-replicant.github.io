@@ -26,7 +26,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 
   .facts { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3.5rem, 7vw, 6rem) clamp(2rem, 4vw, 4rem); max-width: 96rem; padding: clamp(3.5rem, 8vw, 7rem) var(--gutter); }
   .facts > * { grid-column: span 4; }
-  .facts > .wide { grid-column: 1 / -1; } .facts > .half { grid-column: span 6; }
+  .facts > .wide { grid-column: 1 / -1; }
   .facts h3 { margin-bottom: 1.25rem; font-size: 1.75rem; font-weight: 300; }
   .note { margin-top: 1rem !important; font-size: 1rem; line-height: 1.5; color: var(--quiet); }
 
@@ -74,7 +74,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .jump a[aria-current] { background: var(--accent); color: var(--ground); }
 
   @media (max-width: 62rem) {
-    .facts > :is(*, .half) { grid-column: 1 / -1; }
+    .facts > * { grid-column: 1 / -1; }
     .events ol { columns: 1; }
     .calendar { max-width: 28rem; }
   }
@@ -154,7 +154,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <div>
         <h3>On repeat</h3>
         <ol class="rank">
-          {% for song in month.songs %}<li style="--part: {{ song.count | times: 100 | divided_by: month.songs.first.count }}%"><span>{{ song.name }}<small>{{ song.by }}</small></span><b>{{ song.count }}</b></li>
+          {% for song in month.songs %}<li style="--part: {{ song.part }}%"><span>{{ song.name }}<small>{{ song.by }}</small></span><b>{{ song.count }}</b></li>
           {% endfor %}
         </ol>
       </div>
@@ -190,6 +190,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       {% assign s = year.total %}
       <dl class="numbers wide">
         <div><dt>videos and songs</dt><dd>25,216</dd></div>
+        <div><dt>of them songs, about</dt><dd>4,436</dd></div>
         <div><dt>live chat messages</dt><dd>3,737</dd></div>
         <div><dt>comments</dt><dd>2,062</dd></div>
         <div><dt>entries</dt><dd>{{ s.entries }}</dd></div>
@@ -222,7 +223,8 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         <h3>The records</h3>
         <ul class="records">
           <li><b>289</b> videos in one day, on 7 February.</li>
-          <li><b>112</b> songs by one composer in one day, on 3 December.</li>
+          <li><b>48</b> plays of the song of the year: Goodbye by toe, in all its versions.</li>
+          <li><b>117</b> songs by one composer in one day, on 3 December.</li>
           <li><b>126</b> Japanese items learned for good in one day, on 4 October.</li>
           <li><b>6,608</b> words in one entry, on 24 December, the day I was too tired to talk.</li>
           <li><b>191</b> days without an entry, from May to November.</li>
@@ -230,14 +232,22 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
           <li><b>36</b> days in a row without progress in Japanese, and then I came back.</li>
         </ul>
       </div>
-      <div class="half">
+      <div>
         <h3>The artists of the year</h3>
         <ol class="rank">
           {% for item in year.artists %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
           {% endfor %}
         </ol>
+        <p class="note">About 3,300 of my 4,436 songs were on YouTube, not on YouTube Music.</p>
       </div>
-      <div class="half">
+      <div>
+        <h3>The songs of the year</h3>
+        <ol class="rank">
+          {% for song in year.songs %}<li style="--part: {{ song.part }}%"><span>{{ song.name }}<small>{{ song.by }}</small></span><b>{{ song.count }}</b></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div>
         <h3>The channels of the year</h3>
         <ol class="rank">
           {% for item in year.channels %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>

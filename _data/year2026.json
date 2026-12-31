@@ -255,7 +255,7 @@
    ],
    "stats": {
     "videos": 4049,
-    "songs": 315,
+    "songs": 321,
     "messages": 6,
     "comments": 94,
     "tasks": 30,
@@ -271,55 +271,93 @@
    "artists": [
     {
      "name": "tiny yawn",
-     "count": 65,
+     "count": 80,
      "part": 100
     },
     {
      "name": "Signalis soundtrack",
-     "count": 40,
-     "part": 62
+     "count": 45,
+     "part": 56
     },
     {
      "name": "haruka nakamura",
-     "count": 19,
-     "part": 29
+     "count": 20,
+     "part": 25
     },
     {
      "name": "Mariya Takeuchi",
-     "count": 17,
-     "part": 26
+     "count": 19,
+     "part": 24
     },
     {
      "name": "nectry",
-     "count": 14,
-     "part": 22
+     "count": 17,
+     "part": 21
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 12,
+     "part": 15
+    },
+    {
+     "name": "YeYe",
+     "count": 11,
+     "part": 14
+    },
+    {
+     "name": "Expedition 33 soundtrack",
+     "count": 9,
+     "part": 11
     }
    ],
    "songs": [
     {
-     "name": "Plastic Love (live)",
+     "name": "Plastic Love",
      "by": "Mariya Takeuchi",
-     "count": 14
+     "count": 19,
+     "part": 100
+    },
+    {
+     "name": "tiny yawn studio session",
+     "by": "tiny yawn",
+     "count": 15,
+     "part": 79
     },
     {
      "name": "how i got home",
      "by": "nectry & dvw logic",
-     "count": 13
+     "count": 13,
+     "part": 68
     },
     {
      "name": "ゆらゆら",
      "by": "YeYe",
-     "count": 10
+     "count": 11,
+     "part": 58
     },
     {
      "name": "花筏",
      "by": "tiny yawn",
-     "count": 8
+     "count": 9,
+     "part": 47
     },
     {
-     "name": "Rituals (Vineta)",
+     "name": "Rituals",
      "by": "Signalis",
-     "count": 7
+     "count": 7,
+     "part": 37
+    },
+    {
+     "name": "arne",
+     "by": "haruka nakamura",
+     "count": 7,
+     "part": 37
+    },
+    {
+     "name": "夜明の星",
+     "by": "tiny yawn",
+     "count": 7,
+     "part": 37
     }
    ],
    "channels": [
@@ -347,6 +385,21 @@
      "name": "Sambucha",
      "count": 53,
      "part": 65
+    },
+    {
+     "name": "ImGoochy",
+     "count": 53,
+     "part": 65
+    },
+    {
+     "name": "MrBeast",
+     "count": 52,
+     "part": 63
+    },
+    {
+     "name": "IShowSpeed",
+     "count": 51,
+     "part": 62
     }
    ],
    "kanji": "拾波神追共秒育昔良戦流待意彼島消倍息根動商疲階寒族員深童都章暑第庭湯歯温登植着期悪港祭泉短僕合野勉旅球俺暗整様問想橋士標緑詩練銀館題鏡然選賞皆殺疑料",
@@ -594,7 +647,7 @@
    ],
    "stats": {
     "videos": 3344,
-    "songs": 227,
+    "songs": 235,
     "messages": 9,
     "comments": 102,
     "tasks": 55,
@@ -610,82 +663,135 @@
    "artists": [
     {
      "name": "tiny yawn",
-     "count": 42,
+     "count": 43,
      "part": 100
     },
     {
      "name": "終日柄",
      "count": 36,
-     "part": 86
+     "part": 84
     },
     {
      "name": "Hitsujibungaku",
      "count": 26,
-     "part": 62
+     "part": 60
     },
     {
      "name": "Signalis soundtrack",
-     "count": 19,
-     "part": 45
+     "count": 25,
+     "part": 58
     },
     {
      "name": "Laura day romance",
      "count": 16,
-     "part": 38
+     "part": 37
+    },
+    {
+     "name": "cephalo",
+     "count": 9,
+     "part": 21
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 8,
+     "part": 19
+    },
+    {
+     "name": "nectry",
+     "count": 7,
+     "part": 16
     }
    ],
    "songs": [
     {
      "name": "Node",
      "by": "終日柄",
-     "count": 16
+     "count": 16,
+     "part": 100
     },
     {
      "name": "春が降る",
      "by": "終日柄",
-     "count": 14
+     "count": 14,
+     "part": 88
     },
     {
-     "name": "Rituals (Vineta)",
+     "name": "Rituals",
      "by": "Signalis",
-     "count": 11
+     "count": 11,
+     "part": 69
     },
     {
      "name": "ルート225",
      "by": "cephalo",
-     "count": 9
+     "count": 9,
+     "part": 56
     },
     {
      "name": "花筏",
      "by": "tiny yawn",
-     "count": 7
+     "count": 7,
+     "part": 44
+    },
+    {
+     "name": "Sabaku no Kimi e",
+     "by": "Hitsujibungaku",
+     "count": 6,
+     "part": 38
+    },
+    {
+     "name": "透明",
+     "by": "Laura day romance",
+     "count": 6,
+     "part": 38
+    },
+    {
+     "name": "海の法則",
+     "by": "tiny yawn",
+     "count": 6,
+     "part": 38
     }
    ],
    "channels": [
     {
      "name": "Ludwig",
-     "count": 89,
+     "count": 90,
      "part": 100
     },
     {
      "name": "Matt Shoe Vlogs",
      "count": 71,
-     "part": 80
+     "part": 79
     },
     {
      "name": "The PrimeTime",
      "count": 70,
-     "part": 79
+     "part": 78
     },
     {
      "name": "AsamaPOV",
      "count": 54,
-     "part": 61
+     "part": 60
     },
     {
      "name": "Tokyo Sims",
      "count": 52,
      "part": 58
+    },
+    {
+     "name": "Tanuki",
+     "count": 49,
+     "part": 54
+    },
+    {
+     "name": "Big A",
+     "count": 31,
+     "part": 34
+    },
+    {
+     "name": "Asmongold TV",
+     "count": 21,
+     "part": 23
     }
    ],
    "kanji": "熱輪感缶駅器億養謝課情宿協卒参苺例束望周希念季折固芸完基願性格能頑妥狼約的骨残囲雰松井閉材寺春晴昼岩秋式匹信列舐",
@@ -958,7 +1064,7 @@
    ],
    "stats": {
     "videos": 2367,
-    "songs": 346,
+    "songs": 398,
     "messages": 114,
     "comments": 170,
     "tasks": 53,
@@ -973,56 +1079,94 @@
    },
    "artists": [
     {
-     "name": "dreamscape (playlists)",
-     "count": 59,
+     "name": "Lofi and ambient mixes",
+     "count": 91,
      "part": 100
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 26,
+     "part": 29
     },
     {
      "name": "katawara",
      "count": 24,
-     "part": 41
-    },
-    {
-     "name": "Signalis soundtrack",
-     "count": 21,
-     "part": 36
+     "part": 26
     },
     {
      "name": "Hitsujibungaku",
      "count": 20,
-     "part": 34
+     "part": 22
     },
     {
      "name": "haruka nakamura",
      "count": 14,
-     "part": 24
+     "part": 15
+    },
+    {
+     "name": "Antent",
+     "count": 11,
+     "part": 12
+    },
+    {
+     "name": "Tokyo Ghoul soundtrack",
+     "count": 9,
+     "part": 10
+    },
+    {
+     "name": "Greenred Productions",
+     "count": 6,
+     "part": 7
     }
    ],
    "songs": [
     {
      "name": "春よ",
      "by": "katawara",
-     "count": 8
+     "count": 10,
+     "part": 100
+    },
+    {
+     "name": "Rituals",
+     "by": "Signalis",
+     "count": 6,
+     "part": 60
     },
     {
      "name": "Light this summer",
      "by": "haruka nakamura",
-     "count": 4
+     "count": 4,
+     "part": 40
     },
     {
      "name": "Step",
      "by": "Hitsujibungaku",
-     "count": 4
+     "count": 4,
+     "part": 40
+    },
+    {
+     "name": "Die Toteninsel",
+     "by": "Signalis",
+     "count": 4,
+     "part": 40
+    },
+    {
+     "name": "Gandalf falls from the Bridge of Khazad-dûm",
+     "by": "The Lord of the Rings",
+     "count": 3,
+     "part": 30
     },
     {
      "name": "weakness",
      "by": "Antent",
-     "count": 3
+     "count": 3,
+     "part": 30
     },
     {
      "name": "Farewell",
      "by": "Antent",
-     "count": 3
+     "count": 3,
+     "part": 30
     }
    ],
    "channels": [
@@ -1050,6 +1194,21 @@
      "name": "ImGoochy",
      "count": 39,
      "part": 45
+    },
+    {
+     "name": "Tanuki",
+     "count": 39,
+     "part": 45
+    },
+    {
+     "name": "The Rest Is Science",
+     "count": 34,
+     "part": 39
+    },
+    {
+     "name": "ThePrimeagenHighlights",
+     "count": 22,
+     "part": 25
     }
    ],
    "kanji": "計夫術泣単昨変司坂英区技帰毒晩飯払浅猫陽仏紀軍勇法丈福幸曜品書門真係治箱守急典険専笑関荷危存辞弁政証留阪企冒冗面浴府園遠鼻側原識塩堂兵渉底梅常敗細恋愛因干果席喜署覚詳是薬官悲無幻非",
@@ -1323,7 +1482,7 @@
    ],
    "stats": {
     "videos": 2273,
-    "songs": 425,
+    "songs": 450,
     "messages": 17,
     "comments": 219,
     "tasks": 1,
@@ -1343,14 +1502,24 @@
      "part": 100
     },
     {
+     "name": "Lofi and ambient mixes",
+     "count": 33,
+     "part": 19
+    },
+    {
      "name": "Signalis soundtrack",
+     "count": 26,
+     "part": 15
+    },
+    {
+     "name": "NieR soundtrack",
      "count": 23,
      "part": 13
     },
     {
      "name": "MASS OF THE FERMENTING DREGS",
-     "count": 16,
-     "part": 9
+     "count": 23,
+     "part": 13
     },
     {
      "name": "Yuragi",
@@ -1361,33 +1530,61 @@
      "name": "tricot",
      "count": 13,
      "part": 8
+    },
+    {
+     "name": "Lamp",
+     "count": 9,
+     "part": 5
     }
    ],
    "songs": [
     {
+     "name": "青い、濃い、橙色の日",
+     "by": "MASS OF THE FERMENTING DREGS",
+     "count": 11,
+     "part": 100
+    },
+    {
      "name": "マフラー",
      "by": "Hitsujibungaku",
-     "count": 7
+     "count": 7,
+     "part": 64
     },
     {
      "name": "Step",
      "by": "Hitsujibungaku",
-     "count": 6
+     "count": 6,
+     "part": 55
     },
     {
-     "name": "Hi No Ataru Basyo Ni Kiteyo",
-     "by": "Universe Nekoko",
-     "count": 6
-    },
-    {
-     "name": "青い、濃い、橙色の日",
-     "by": "MASS OF THE FERMENTING DREGS",
-     "count": 5
+     "name": "a playlist for a quiet morning",
+     "by": "mix",
+     "count": 6,
+     "part": 55
     },
     {
      "name": "ミルク",
      "by": "Hitsujibungaku",
-     "count": 5
+     "count": 6,
+     "part": 55
+    },
+    {
+     "name": "Hi No Ataru Basyo Ni Kiteyo",
+     "by": "Universe Nekoko",
+     "count": 6,
+     "part": 55
+    },
+    {
+     "name": "night is young",
+     "by": "Yuragi",
+     "count": 5,
+     "part": 45
+    },
+    {
+     "name": "春",
+     "by": "Hitsujibungaku",
+     "count": 4,
+     "part": 36
     }
    ],
    "channels": [
@@ -1403,8 +1600,8 @@
     },
     {
      "name": "The PrimeTime",
-     "count": 58,
-     "part": 92
+     "count": 59,
+     "part": 94
     },
     {
      "name": "Asmongold TV",
@@ -1415,6 +1612,21 @@
      "name": "Theo - t3․gg",
      "count": 31,
      "part": 49
+    },
+    {
+     "name": "Ina Yu",
+     "count": 28,
+     "part": 44
+    },
+    {
+     "name": "StarTalk",
+     "count": 28,
+     "part": 44
+    },
+    {
+     "name": "The Rest Is Science",
+     "count": 24,
+     "part": 38
     }
    ],
    "kanji": "結警察説劇忘繋汽可禅種告枚等達喫弓苛禁訓座類煙句飴叩喉報借焼脳胸洗許僧静芋加冊昆忙布節宇財歴易減順容舌団得改絡暴連善埋徒閥続史混乱詞履若宙笛",
@@ -1675,7 +1887,7 @@
    ],
    "stats": {
     "videos": 2313,
-    "songs": 380,
+    "songs": 437,
     "messages": 140,
     "comments": 157,
     "tasks": 4,
@@ -1695,51 +1907,89 @@
      "part": 100
     },
     {
-     "name": "Signalis soundtrack",
-     "count": 32,
-     "part": 48
+     "name": "toe",
+     "count": 38,
+     "part": 57
     },
     {
-     "name": "kensuke ushio",
+     "name": "Signalis soundtrack",
+     "count": 36,
+     "part": 54
+    },
+    {
+     "name": "Kensuke Ushio",
+     "count": 24,
+     "part": 36
+    },
+    {
+     "name": "Lofi and ambient mixes",
      "count": 24,
      "part": 36
     },
     {
      "name": "harachan",
-     "count": 20,
-     "part": 30
+     "count": 23,
+     "part": 34
     },
     {
-     "name": "toe",
-     "count": 16,
-     "part": 24
+     "name": "Ginger Root",
+     "count": 18,
+     "part": 27
+    },
+    {
+     "name": "Sonny Boy soundtrack",
+     "count": 12,
+     "part": 18
     }
    ],
    "songs": [
     {
-     "name": "Yokohama",
-     "by": "harachan",
-     "count": 10
-    },
-    {
-     "name": "Paradise",
-     "by": "harachan",
-     "count": 9
-    },
-    {
      "name": "Goodbye",
      "by": "toe",
-     "count": 7
+     "count": 26,
+     "part": 100
+    },
+    {
+     "name": "Yokohama",
+     "by": "harachan",
+     "count": 13,
+     "part": 50
     },
     {
      "name": "Sonny Boy Rhapsody",
      "by": "Sonny Boy",
-     "count": 6
+     "count": 9,
+     "part": 35
     },
     {
-     "name": "Going to Japan",
-     "by": "harachan & Dōgen",
-     "count": 6
+     "name": "Paradise",
+     "by": "harachan",
+     "count": 9,
+     "part": 35
+    },
+    {
+     "name": "Train Ride",
+     "by": "Signalis",
+     "count": 6,
+     "part": 23
+    },
+    {
+     "name": "3000 Cycles",
+     "by": "Signalis",
+     "count": 5,
+     "part": 19
+    },
+    {
+     "name": "青い、濃い、橙色の日",
+     "by": "MASS OF THE FERMENTING DREGS",
+     "count": 4,
+     "part": 15
+    },
+    {
+     "name": "YOUTH",
+     "by": "tiny yawn",
+     "count": 4,
+     "part": 15
     }
    ],
    "channels": [
@@ -1767,6 +2017,21 @@
      "name": "Big A",
      "count": 24,
      "part": 28
+    },
+    {
+     "name": "HealthyGamerGG",
+     "count": 24,
+     "part": 28
+    },
+    {
+     "name": "QTCinderella",
+     "count": 23,
+     "part": 27
+    },
+    {
+     "name": "Monkey Magic",
+     "count": 22,
+     "part": 26
     }
    ],
    "kanji": "機難困害余個圧裕確在刺産論尾被尻械夢臭妻厚震防罪飛経嫌犯倒率災議貰餌査件権委制叶派挙総設祈任素批断省岡義際建増検済税敵責条羨務資判認価勢過脱誕置領罰降示各坊応藤観値吸策姿副提諦域更袖賀営案",
@@ -2020,7 +2285,7 @@
    ],
    "stats": {
     "videos": 2002,
-    "songs": 225,
+    "songs": 332,
     "messages": 1565,
     "comments": 213,
     "tasks": 3,
@@ -2035,56 +2300,94 @@
    },
    "artists": [
     {
-     "name": "Signalis soundtrack",
-     "count": 45,
+     "name": "toe",
+     "count": 64,
      "part": 100
     },
     {
-     "name": "toe",
-     "count": 42,
-     "part": 93
+     "name": "Signalis soundtrack",
+     "count": 47,
+     "part": 73
     },
     {
      "name": "Daughter",
-     "count": 15,
+     "count": 39,
+     "part": 61
+    },
+    {
+     "name": "n-buna / Yorushika",
+     "count": 21,
      "part": 33
     },
     {
      "name": "Hitsujibungaku",
      "count": 13,
-     "part": 29
+     "part": 20
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 13,
+     "part": 20
     },
     {
      "name": "backvergnuegen",
      "count": 8,
-     "part": 18
+     "part": 12
+    },
+    {
+     "name": "Ginger Root",
+     "count": 7,
+     "part": 11
     }
    ],
    "songs": [
     {
      "name": "Goodbye",
      "by": "toe",
-     "count": 11
-    },
-    {
-     "name": "Ariane’s Theme",
-     "by": "Signalis",
-     "count": 10
+     "count": 18,
+     "part": 100
     },
     {
      "name": "LONELINESS WILL SHINE",
      "by": "toe",
-     "count": 9
+     "count": 13,
+     "part": 72
+    },
+    {
+     "name": "Silence",
+     "by": "n-buna",
+     "count": 12,
+     "part": 67
+    },
+    {
+     "name": "Ariane’s Theme",
+     "by": "Signalis",
+     "count": 10,
+     "part": 56
+    },
+    {
+     "name": "Sonny Boy Rhapsody",
+     "by": "Sonny Boy",
+     "count": 7,
+     "part": 39
     },
     {
      "name": "Die Toteninsel",
      "by": "Signalis",
-     "count": 6
+     "count": 6,
+     "part": 33
     },
     {
-     "name": "Train Ride",
+     "name": "The Red Gate",
      "by": "Signalis",
-     "count": 5
+     "count": 6,
+     "part": 33
+    },
+    {
+     "name": "Romance",
+     "by": "Ex:Re",
+     "count": 5,
+     "part": 28
     }
    ],
    "channels": [
@@ -2112,6 +2415,21 @@
      "name": "VISHisLive",
      "count": 38,
      "part": 56
+    },
+    {
+     "name": "Joshua Weissman",
+     "count": 33,
+     "part": 49
+    },
+    {
+     "name": "Karl Rock",
+     "count": 27,
+     "part": 40
+    },
+    {
+     "name": "Big A Bonus",
+     "count": 26,
+     "part": 38
     }
    ],
    "kanji": "費援寝統宮築衣評態状痒割崎紫裁職護師則演律準優沢看備張宅乳呼施現贅棚収城秀俳停導革鬼幹痛突肩届腹審管腰腕層狭規環型差触境庁祝載視質武供述株展販製額輸担燃違量渡訴況与含景票涼",
@@ -2368,7 +2686,7 @@
    ],
    "stats": {
     "videos": 1836,
-    "songs": 177,
+    "songs": 244,
     "messages": 1061,
     "comments": 211,
     "tasks": 1,
@@ -2383,56 +2701,94 @@
    },
    "artists": [
     {
-     "name": "Ichiko Aoba",
-     "count": 15,
+     "name": "NieR soundtrack",
+     "count": 47,
      "part": 100
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 32,
+     "part": 68
+    },
+    {
+     "name": "Ichiko Aoba",
+     "count": 16,
+     "part": 34
     },
     {
      "name": "haruka nakamura",
      "count": 13,
-     "part": 87
+     "part": 28
     },
     {
-     "name": "Lofi Girl",
-     "count": 9,
-     "part": 60
+     "name": "Daughter",
+     "count": 11,
+     "part": 23
     },
     {
-     "name": "Keigo Hoashi",
+     "name": "Signalis soundtrack",
      "count": 9,
-     "part": 60
+     "part": 19
     },
     {
-     "name": "NieR soundtrack",
-     "count": 9,
-     "part": 60
+     "name": "Yutaka Yamada",
+     "count": 7,
+     "part": 15
+    },
+    {
+     "name": "n-buna / Yorushika",
+     "count": 6,
+     "part": 13
     }
    ],
    "songs": [
     {
-     "name": "lofi radio",
-     "by": "Lofi Girl",
-     "count": 7
+     "name": "Inori",
+     "by": "NieR",
+     "count": 11,
+     "part": 100
     },
     {
-     "name": "Inori",
-     "by": "Keiichi Okabe",
-     "count": 6
+     "name": "lofi hip hop radio",
+     "by": "mix",
+     "count": 7,
+     "part": 64
     },
     {
      "name": "Yui no Ketsui",
      "by": "Oregairu",
-     "count": 4
+     "count": 5,
+     "part": 45
+    },
+    {
+     "name": "Forest Kingdom + Possessed By Disease",
+     "by": "NieR and Elden Ring orchestra",
+     "count": 4,
+     "part": 36
     },
     {
      "name": "Silence",
      "by": "n-buna",
-     "count": 4
+     "count": 4,
+     "part": 36
     },
     {
      "name": "Train Ride",
      "by": "Signalis",
-     "count": 3
+     "count": 4,
+     "part": 36
+    },
+    {
+     "name": "Shallows (live)",
+     "by": "Daughter",
+     "count": 3,
+     "part": 27
+    },
+    {
+     "name": "City Ruins",
+     "by": "NieR: Automata",
+     "count": 3,
+     "part": 27
     }
    ],
    "channels": [
@@ -2460,6 +2816,21 @@
      "name": "Faye D'Souza",
      "count": 25,
      "part": 51
+    },
+    {
+     "name": "Ludwin",
+     "count": 23,
+     "part": 47
+    },
+    {
+     "name": "Janet A. Carr",
+     "count": 23,
+     "part": 47
+    },
+    {
+     "name": "The Rest Is Science",
+     "count": 22,
+     "part": 45
     }
    ],
    "kanji": "鮮響訟逮豊捜慣栄候抜影巻捕効絶構限補絞満肥隠輩給属莫模掛替",
@@ -2710,6 +3081,10 @@
      "text": "One single day of progress in Japanese. Then 36 days with none."
     },
     {
+     "day": "19",
+     "text": "The soundtrack of Yume 2kki, a game about walking through dreams."
+    },
+    {
      "day": "23",
      "text": "Back to Expedition 33, and its music for three days."
     },
@@ -2724,7 +3099,7 @@
    ],
    "stats": {
     "videos": 1480,
-    "songs": 200,
+    "songs": 224,
     "messages": 410,
     "comments": 139,
     "tasks": 27,
@@ -2739,56 +3114,94 @@
    },
    "artists": [
     {
-     "name": "Signalis soundtrack",
-     "count": 45,
+     "name": "NieR soundtrack",
+     "count": 53,
      "part": 100
     },
     {
+     "name": "Signalis soundtrack",
+     "count": 51,
+     "part": 96
+    },
+    {
+     "name": "Yume 2kki soundtrack",
+     "count": 37,
+     "part": 70
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 30,
+     "part": 57
+    },
+    {
      "name": "Expedition 33 soundtrack",
-     "count": 15,
-     "part": 33
+     "count": 19,
+     "part": 36
     },
     {
-     "name": "Lofi Girl",
-     "count": 13,
-     "part": 29
+     "name": "harachan",
+     "count": 3,
+     "part": 6
     },
     {
-     "name": "Keiichi Okabe",
-     "count": 6,
-     "part": 13
+     "name": "Alesa Mileto",
+     "count": 3,
+     "part": 6
     },
     {
-     "name": "NieR ambience",
-     "count": 5,
-     "part": 11
+     "name": "Lies of P",
+     "count": 2,
+     "part": 4
     }
    ],
    "songs": [
     {
-     "name": "Ruins of the city",
-     "by": "NieR ambience",
-     "count": 7
+     "name": "City Ruins",
+     "by": "NieR: Automata",
+     "count": 9,
+     "part": 100
     },
     {
-     "name": "lofi radio",
-     "by": "Lofi Girl",
-     "count": 6
-    },
-    {
-     "name": "Fortress of Lies",
-     "by": "NieR ambience",
-     "count": 5
+     "name": "lofi hip hop radio",
+     "by": "mix",
+     "count": 6,
+     "part": 67
     },
     {
      "name": "VHOLUME",
-     "by": "1000 Eyes",
-     "count": 5
+     "by": "Signalis",
+     "count": 5,
+     "part": 56
+    },
+    {
+     "name": "3000 Cycles",
+     "by": "Signalis",
+     "count": 5,
+     "part": 56
+    },
+    {
+     "name": "Train Ride",
+     "by": "Signalis",
+     "count": 5,
+     "part": 56
+    },
+    {
+     "name": "Die Toteninsel",
+     "by": "Signalis",
+     "count": 5,
+     "part": 56
+    },
+    {
+     "name": "Fortress of Lies",
+     "by": "NieR: Automata",
+     "count": 5,
+     "part": 56
     },
     {
      "name": "Ariane’s Theme",
      "by": "Signalis",
-     "count": 4
+     "count": 4,
+     "part": 44
     }
    ],
    "channels": [
@@ -2816,6 +3229,21 @@
      "name": "LikeDatOnly",
      "count": 25,
      "part": 40
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 20,
+     "part": 32
+    },
+    {
+     "name": "Theo - t3․gg",
+     "count": 19,
+     "part": 31
+    },
+    {
+     "name": "Yoshimyan",
+     "count": 16,
+     "part": 26
     }
    ],
    "kanji": "",
@@ -3073,7 +3501,7 @@
    ],
    "stats": {
     "videos": 1543,
-    "songs": 335,
+    "songs": 370,
     "messages": 33,
     "comments": 108,
     "tasks": 34,
@@ -3089,26 +3517,41 @@
    "artists": [
     {
      "name": "Hitsujibungaku",
-     "count": 217,
+     "count": 221,
      "part": 100
     },
     {
-     "name": "resxt. (ambience)",
-     "count": 15,
-     "part": 7
+     "name": "Lofi and ambient mixes",
+     "count": 56,
+     "part": 25
     },
     {
-     "name": "Lofi Girl",
-     "count": 10,
+     "name": "hae.",
+     "count": 12,
      "part": 5
     },
     {
      "name": "Signalis soundtrack",
-     "count": 9,
-     "part": 4
+     "count": 10,
+     "part": 5
     },
     {
-     "name": "Ambient Cinematics",
+     "name": "NeverEndingCorridor",
+     "count": 6,
+     "part": 3
+    },
+    {
+     "name": "Sleepy Ghost",
+     "count": 5,
+     "part": 2
+    },
+    {
+     "name": "Highwind",
+     "count": 3,
+     "part": 1
+    },
+    {
+     "name": "Expedition 33 soundtrack",
      "count": 3,
      "part": 1
     }
@@ -3116,28 +3559,51 @@
    "songs": [
     {
      "name": "meditating with aki and himeno",
-     "by": "resxt.",
-     "count": 8
+     "by": "mix",
+     "count": 8,
+     "part": 100
     },
     {
-     "name": "Shirakawa yofune",
+     "name": "Shirakawa Yofune",
      "by": "Hitsujibungaku",
-     "count": 6
+     "count": 6,
+     "part": 75
     },
     {
      "name": "time moves too quickly...",
-     "by": "resxt.",
-     "count": 5
+     "by": "mix",
+     "count": 5,
+     "part": 62
     },
     {
      "name": "ミルク",
      "by": "Hitsujibungaku",
-     "count": 4
+     "count": 4,
+     "part": 50
+    },
+    {
+     "name": "coastal drift.",
+     "by": "hae.",
+     "count": 4,
+     "part": 50
+    },
+    {
+     "name": "Solo live in Shibuya, Moeka Shiotsuka",
+     "by": "Hitsujibungaku",
+     "count": 4,
+     "part": 50
     },
     {
      "name": "Burning",
      "by": "Hitsujibungaku",
-     "count": 4
+     "count": 4,
+     "part": 50
+    },
+    {
+     "name": "Kudaranai",
+     "by": "Hitsujibungaku",
+     "count": 3,
+     "part": 38
     }
    ],
    "channels": [
@@ -3165,6 +3631,21 @@
      "name": "Joe Bart Philosophy",
      "count": 28,
      "part": 15
+    },
+    {
+     "name": "Ludwin",
+     "count": 27,
+     "part": 15
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 25,
+     "part": 14
+    },
+    {
+     "name": "ScoopCast",
+     "count": 25,
+     "part": 14
     }
    ],
    "kanji": "",
@@ -3429,7 +3910,7 @@
    ],
    "stats": {
     "videos": 1566,
-    "songs": 581,
+    "songs": 605,
     "messages": 198,
     "comments": 179,
     "tasks": 41,
@@ -3445,55 +3926,93 @@
    "artists": [
     {
      "name": "Hitsujibungaku",
-     "count": 140,
+     "count": 144,
      "part": 100
     },
     {
      "name": "Primer",
-     "count": 78,
+     "count": 80,
      "part": 56
     },
     {
      "name": "Tenmon",
-     "count": 28,
-     "part": 20
+     "count": 27,
+     "part": 19
+    },
+    {
+     "name": "Joe Hisaishi",
+     "count": 24,
+     "part": 17
     },
     {
      "name": "Signalis soundtrack",
-     "count": 22,
+     "count": 23,
      "part": 16
     },
     {
-     "name": "A Scene at the Sea soundtrack",
-     "count": 21,
-     "part": 15
+     "name": "Catherine Moan",
+     "count": 19,
+     "part": 13
+    },
+    {
+     "name": "Andrew Arcadi",
+     "count": 14,
+     "part": 10
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 13,
+     "part": 9
     }
    ],
    "songs": [
     {
+     "name": "Feel the Way I Do",
+     "by": "Primer",
+     "count": 13,
+     "part": 100
+    },
+    {
      "name": "Warning",
      "by": "Primer",
-     "count": 8
+     "count": 8,
+     "part": 62
     },
     {
      "name": "The Winner",
      "by": "Primer",
-     "count": 7
+     "count": 7,
+     "part": 54
     },
     {
      "name": "Just a Clown",
      "by": "Primer",
-     "count": 7
+     "count": 7,
+     "part": 54
+    },
+    {
+     "name": "My Heart",
+     "by": "Catherine Moan & Primer",
+     "count": 7,
+     "part": 54
+    },
+    {
+     "name": "3000 Cycles",
+     "by": "Signalis",
+     "count": 7,
+     "part": 54
     },
     {
      "name": "Pavement 2",
      "by": "Catherine Moan",
-     "count": 6
+     "count": 6,
+     "part": 46
     },
     {
-     "name": "3000 Cycles (Key of Love)",
+     "name": "Rituals",
      "by": "Signalis",
-     "count": 6
+     "count": 5,
+     "part": 38
     }
    ],
    "channels": [
@@ -3521,6 +4040,21 @@
      "name": "ScoopCast",
      "count": 21,
      "part": 17
+    },
+    {
+     "name": "Theo - t3․gg",
+     "count": 18,
+     "part": 15
+    },
+    {
+     "name": "Ludwig",
+     "count": 16,
+     "part": 13
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 15,
+     "part": 12
     }
    ],
    "kanji": "捻往較居授挫拭復貯筆我針鉛造従故激討徴郵怪菓振河独汗靴再獣接系垂占励印創障織就退暇悩訪惑段誘睡怒症迷昇極迫郎締健憧",
@@ -3782,7 +4316,7 @@
    ],
    "stats": {
     "videos": 1083,
-    "songs": 292,
+    "songs": 328,
     "messages": 177,
     "comments": 163,
     "tasks": 46,
@@ -3802,14 +4336,29 @@
      "part": 100
     },
     {
+     "name": "Catherine Moan",
+     "count": 40,
+     "part": 62
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 32,
+     "part": 49
+    },
+    {
+     "name": "NieR soundtrack",
+     "count": 26,
+     "part": 40
+    },
+    {
      "name": "Primer",
      "count": 24,
      "part": 37
     },
     {
-     "name": "Catherine Moan",
-     "count": 21,
-     "part": 32
+     "name": "Yutaka Yamada",
+     "count": 14,
+     "part": 22
     },
     {
      "name": "Signalis soundtrack",
@@ -3817,36 +4366,59 @@
      "part": 22
     },
     {
-     "name": "NieR ambience",
-     "count": 9,
-     "part": 14
+     "name": "Expedition 33 soundtrack",
+     "count": 6,
+     "part": 9
     }
    ],
    "songs": [
     {
-     "name": "sparkler",
-     "by": "tiny yawn",
-     "count": 9
+     "name": "No Magic",
+     "by": "Catherine Moan",
+     "count": 14,
+     "part": 100
     },
     {
      "name": "Fortress of Lies",
-     "by": "NieR ambience",
-     "count": 8
+     "by": "NieR: Automata",
+     "count": 10,
+     "part": 71
     },
     {
-     "name": "No Magic",
-     "by": "Catherine Moan",
-     "count": 7
+     "name": "sparkler",
+     "by": "tiny yawn",
+     "count": 9,
+     "part": 64
+    },
+    {
+     "name": "My Heart",
+     "by": "Catherine Moan & Primer",
+     "count": 6,
+     "part": 43
     },
     {
      "name": "DAWN",
      "by": "tiny yawn",
-     "count": 5
+     "count": 5,
+     "part": 36
+    },
+    {
+     "name": "3000 Cycles",
+     "by": "Signalis",
+     "count": 5,
+     "part": 36
     },
     {
      "name": "Warning",
      "by": "Primer",
-     "count": 4
+     "count": 4,
+     "part": 29
+    },
+    {
+     "name": "Wasted",
+     "by": "Catherine Moan",
+     "count": 3,
+     "part": 21
     }
    ],
    "channels": [
@@ -3874,6 +4446,21 @@
      "name": "Big A Bonus",
      "count": 18,
      "part": 38
+    },
+    {
+     "name": "Chixk",
+     "count": 17,
+     "part": 36
+    },
+    {
+     "name": "Ludwin",
+     "count": 16,
+     "part": 34
+    },
+    {
+     "name": "Tokyo Hacker Girls Ch.",
+     "count": 15,
+     "part": 32
     }
    ],
    "kanji": "貸眠康端途招濃屈処清稚幼庫児修凍券潔移録隊精衆冷微沼傘婦益程並妙撃憲頬麗浜巨逆奇揃攻博綺",
@@ -4113,7 +4700,7 @@
    "events": [
     {
      "day": "3",
-     "text": "112 songs by Yutaka Yamada in one day."
+     "text": "117 songs by Yutaka Yamada in one day."
     },
     {
      "day": "8",
@@ -4150,7 +4737,7 @@
    ],
    "stats": {
     "videos": 1360,
-    "songs": 462,
+    "songs": 492,
     "messages": 7,
     "comments": 307,
     "tasks": 25,
@@ -4166,8 +4753,18 @@
    "artists": [
     {
      "name": "Yutaka Yamada",
-     "count": 334,
+     "count": 358,
      "part": 100
+    },
+    {
+     "name": "Hiroyuki Sawano",
+     "count": 36,
+     "part": 10
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 12,
+     "part": 3
     },
     {
      "name": "Catherine Moan",
@@ -4175,13 +4772,18 @@
      "part": 3
     },
     {
-     "name": "Signalis soundtrack",
-     "count": 7,
-     "part": 2
+     "name": "NieR soundtrack",
+     "count": 9,
+     "part": 3
     },
     {
-     "name": "Em-Ost II",
-     "count": 5,
+     "name": "Universe Nekoko",
+     "count": 3,
+     "part": 1
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 3,
      "part": 1
     },
     {
@@ -4192,29 +4794,52 @@
    ],
    "songs": [
     {
+     "name": "Kyuma Theme",
+     "by": "Alice in Borderland",
+     "count": 10,
+     "part": 100
+    },
+    {
      "name": "YOUR SMILE",
      "by": "Yutaka Yamada",
-     "count": 8
+     "count": 8,
+     "part": 80
     },
     {
      "name": "BEYOND THE MIST",
      "by": "Yutaka Yamada",
-     "count": 8
+     "count": 8,
+     "part": 80
     },
     {
      "name": "SOULBOUND",
      "by": "Yutaka Yamada",
-     "count": 8
+     "count": 8,
+     "part": 80
+    },
+    {
+     "name": "Grey to Blue",
+     "by": "Mare",
+     "count": 7,
+     "part": 70
     },
     {
      "name": "PF Yume",
      "by": "Mare, my own remake",
-     "count": 7
+     "count": 7,
+     "part": 70
+    },
+    {
+     "name": "THE LOOKING GLASS",
+     "by": "Yutaka Yamada",
+     "count": 7,
+     "part": 70
     },
     {
      "name": "ETERNITY OF REALITY",
      "by": "Yutaka Yamada",
-     "count": 7
+     "count": 7,
+     "part": 70
     }
    ],
    "channels": [
@@ -4242,6 +4867,21 @@
      "name": "ScoopCast",
      "count": 20,
      "part": 33
+    },
+    {
+     "name": "Ludwin",
+     "count": 18,
+     "part": 30
+    },
+    {
+     "name": "Ludwig",
+     "count": 16,
+     "part": 27
+    },
+    {
+     "name": "シネマトゥデイ",
+     "count": 15,
+     "part": 25
     }
    ],
    "kanji": "杯請閣韓雄江促積催診勧宗街娘宴略航板怖壊添烈索寄恐詰猛欧臣緊監乾玄僚督快魅渇柵婚遊適延翌懐浮預漏購符旗照灯貧飾覧越盗匂撮濡騒姪背版押乏枕帯妨巣華尋倉泥豪除鑑普棒径掃嘆似幾救均貨孫陸驚粉脈探菜富",
@@ -4254,7 +4894,7 @@
  ],
  "total": {
   "videos": 25216,
-  "songs": 3965,
+  "songs": 4436,
   "messages": 3737,
   "comments": 2062,
   "tasks": 320,
@@ -4324,55 +4964,55 @@
   },
   {
    "name": "Songs, about",
-   "total": 3965,
+   "total": 4436,
    "cells": [
     {
-     "value": 315,
-     "part": 54
+     "value": 321,
+     "part": 53
     },
     {
-     "value": 227,
+     "value": 235,
      "part": 39
     },
     {
-     "value": 346,
-     "part": 60
+     "value": 398,
+     "part": 66
     },
     {
-     "value": 425,
-     "part": 73
+     "value": 450,
+     "part": 74
     },
     {
-     "value": 380,
-     "part": 65
+     "value": 437,
+     "part": 72
     },
     {
-     "value": 225,
-     "part": 39
+     "value": 332,
+     "part": 55
     },
     {
-     "value": 177,
-     "part": 30
+     "value": 244,
+     "part": 40
     },
     {
-     "value": 200,
-     "part": 34
+     "value": 224,
+     "part": 37
     },
     {
-     "value": 335,
-     "part": 58
+     "value": 370,
+     "part": 61
     },
     {
-     "value": 581,
+     "value": 605,
      "part": 100
     },
     {
-     "value": 292,
-     "part": 50
+     "value": 328,
+     "part": 54
     },
     {
-     "value": 462,
-     "part": 80
+     "value": 492,
+     "part": 81
     }
    ]
   },
@@ -5042,64 +5682,89 @@
  "artists": [
   {
    "name": "Hitsujibungaku",
-   "count": 661,
+   "count": 669,
    "part": 100
   },
   {
    "name": "Yutaka Yamada",
-   "count": 338,
-   "part": 51
+   "count": 385,
+   "part": 58
+  },
+  {
+   "name": "Lofi and ambient mixes",
+   "count": 347,
+   "part": 52
   },
   {
    "name": "Signalis soundtrack",
-   "count": 285,
-   "part": 43
+   "count": 324,
+   "part": 48
   },
   {
    "name": "tiny yawn",
-   "count": 202,
-   "part": 31
+   "count": 219,
+   "part": 33
   },
   {
-   "name": "Primer",
-   "count": 103,
-   "part": 16
-  },
-  {
-   "name": "dreamscape (playlists)",
-   "count": 66,
-   "part": 10
-  },
-  {
-   "name": "Lofi Girl",
-   "count": 65,
-   "part": 10
+   "name": "NieR soundtrack",
+   "count": 183,
+   "part": 27
   },
   {
    "name": "toe",
-   "count": 63,
+   "count": 107,
+   "part": 16
+  },
+  {
+   "name": "Primer",
+   "count": 105,
+   "part": 16
+  },
+  {
+   "name": "Catherine Moan",
+   "count": 70,
    "part": 10
   },
   {
    "name": "haruka nakamura",
-   "count": 61,
+   "count": 64,
+   "part": 10
+  },
+  {
+   "name": "Daughter",
+   "count": 58,
    "part": 9
   },
   {
-   "name": "Catherine Moan",
-   "count": 48,
-   "part": 7
+   "name": "Yume 2kki soundtrack",
+   "count": 53,
+   "part": 8
+  },
+  {
+   "name": "n-buna / Yorushika",
+   "count": 41,
+   "part": 6
+  },
+  {
+   "name": "Hiroyuki Sawano",
+   "count": 40,
+   "part": 6
+  },
+  {
+   "name": "終日柄",
+   "count": 40,
+   "part": 6
   }
  ],
  "channels": [
   {
    "name": "Ludwig",
-   "count": 564,
+   "count": 565,
    "part": 100
   },
   {
    "name": "The PrimeTime",
-   "count": 537,
+   "count": 538,
    "part": 95
   },
   {
@@ -5115,7 +5780,7 @@
   {
    "name": "ScoopCast",
    "count": 240,
-   "part": 43
+   "part": 42
   },
   {
    "name": "Asmongold TV",
@@ -5141,6 +5806,123 @@
    "name": "The Rest Is Science",
    "count": 184,
    "part": 33
+  },
+  {
+   "name": "Tanuki",
+   "count": 181,
+   "part": 32
+  },
+  {
+   "name": "ConnorClips",
+   "count": 179,
+   "part": 32
+  },
+  {
+   "name": "Tokyo Sims",
+   "count": 165,
+   "part": 29
+  },
+  {
+   "name": "Joey Bizinger",
+   "count": 121,
+   "part": 21
+  },
+  {
+   "name": "HealthyGamerGG",
+   "count": 117,
+   "part": 21
+  }
+ ],
+ "songs": [
+  {
+   "name": "Goodbye",
+   "by": "toe",
+   "count": 48,
+   "part": 100
+  },
+  {
+   "name": "Rituals",
+   "by": "Signalis",
+   "count": 46,
+   "part": 96
+  },
+  {
+   "name": "3000 Cycles",
+   "by": "Signalis",
+   "count": 40,
+   "part": 83
+  },
+  {
+   "name": "Train Ride",
+   "by": "Signalis",
+   "count": 38,
+   "part": 79
+  },
+  {
+   "name": "Fortress of Lies",
+   "by": "NieR: Automata",
+   "count": 27,
+   "part": 56
+  },
+  {
+   "name": "Die Toteninsel",
+   "by": "Signalis",
+   "count": 26,
+   "part": 54
+  },
+  {
+   "name": "Plastic Love",
+   "by": "Mariya Takeuchi",
+   "count": 24,
+   "part": 50
+  },
+  {
+   "name": "花筏",
+   "by": "tiny yawn",
+   "count": 21,
+   "part": 44
+  },
+  {
+   "name": "ルート225",
+   "by": "cephalo",
+   "count": 20,
+   "part": 42
+  },
+  {
+   "name": "Step",
+   "by": "Hitsujibungaku",
+   "count": 20,
+   "part": 42
+  },
+  {
+   "name": "YOUTH",
+   "by": "tiny yawn",
+   "count": 19,
+   "part": 40
+  },
+  {
+   "name": "Ariane’s Theme",
+   "by": "Signalis",
+   "count": 19,
+   "part": 40
+  },
+  {
+   "name": "No Magic",
+   "by": "Catherine Moan",
+   "count": 18,
+   "part": 38
+  },
+  {
+   "name": "lofi hip hop radio",
+   "by": "mix",
+   "count": 18,
+   "part": 38
+  },
+  {
+   "name": "青い、濃い、橙色の日",
+   "by": "MASS OF THE FERMENTING DREGS",
+   "count": 18,
+   "part": 38
   }
  ]
 }
