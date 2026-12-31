@@ -61,6 +61,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .days .months { margin-top: .5rem; }
 
   .band { display: grid; gap: 1.25rem; }
+  .band p a { text-decoration-color: transparent; }
   .band p { margin: 0; font: 300 min(15cqw, 17cqh)/1 var(--display), sans-serif; letter-spacing: .02em; color: var(--accent); }
   .now .band p { animation: appear 1.6s .5s both; }
   .plays { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(.2rem, .8cqw, .75rem); align-items: end; height: min(27cqh, 15rem); font-size: 1rem; line-height: 1.4; text-align: center; font-variant-numeric: tabular-nums; }
@@ -158,7 +159,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   <section class="beat snow fade" data-time="11">
     <div class="say">
       <h2>“I have stopped seeing the colors in life.”</h2>
-      <p class="aside">25 April. Two days later I opened a new project: an operating system of my own.</p>
+      <p class="aside"><a href="{{ '/blog/daily-2026-04-25/' | relative_url }}">25 April</a>. Two days later I opened a new project: an operating system of my own.</p>
     </div>
   </section>
 
@@ -177,10 +178,10 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   <section class="beat gold">
     <div class="say">
       <h2>One band filled my September. I never wrote about them.</h2>
-      <p class="aside">Hitsujibungaku, about 670 plays. That is more than any other artist.</p>
+      <p class="aside"><a href="https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg" target="_blank" rel="noopener">Hitsujibungaku</a>, about 670 plays. That is more than any other artist.</p>
     </div>
     <div class="figure band">
-      <p lang="ja">羊文学</p>
+      <p lang="ja"><a href="https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg" target="_blank" rel="noopener">羊文学</a></p>
       <div class="plays"></div>
     </div>
   </section>
@@ -219,10 +220,10 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <h2>Grey to blue. This is what I kept.</h2>
     </div>
     <dl class="figure kept-list">
-      <div><dt>entries written</dt><dd>47</dd></div>
+      <div><dt><a href="{{ '/archive/' | relative_url }}">entries written</a></dt><dd>47</dd></div>
       <div><dt>new kanji, nearly</dt><dd>700</dd></div>
       <div><dt>levels of Japanese</dt><dd>20</dd></div>
-      <div><dt>band on repeat</dt><dd>1</dd></div>
+      <div><dt><a href="https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg" target="_blank" rel="noopener">band on repeat</a></dt><dd>1</dd></div>
       <div><dt>degree, collected at last</dt><dd>1</dd></div>
       <div><dt>days left</dt><dd>0</dd></div>
     </dl>
@@ -243,17 +244,17 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 
     // One digit for each week, from 0 (nothing) to 4 (all of it)
     const worlds = [
-      ['Signalis', '3232332242200132222422432120210033320112211221110103'],
-      ['Expedition 33', '0421000000000000000000000000000013111000000001000000'],
-      ['Shogun', '0000002200004300001000000000000000000000000000000000'],
-      ['NieR: Automata', '0000230000000000330300001223143323000000000320311022'],
-      ['A Scene at the Sea', '0000000000000000000000000000000000000003200000000001'],
-      ['Link Click', '0000000000000000000000000000000000000022410000000010'],
-      ['Dispatch', '2210010110000000000110001010011000000000031100000000'],
-      ['Alice in Borderland', '0000000000000000000000000000000000000000000000044211'],
-      ['Mare', '0000000000000000000000000000000000000000000000001233'],
+      ['Signalis', 'Signalis', '3232332242200132222422432120210033320112211221110103'],
+      ['Expedition 33', 'Clair_Obscur:_Expedition_33', '0421000000000000000000000000000013111000000001000000'],
+      ['Shogun', 'Sh%C5%8Dgun_(2024_TV_series)', '0000002200004300001000000000000000000000000000000000'],
+      ['NieR: Automata', 'Nier:_Automata', '0000230000000000330300001223143323000000000320311022'],
+      ['A Scene at the Sea', 'A_Scene_at_the_Sea', '0000000000000000000000000000000000000003200000000001'],
+      ['Link Click', 'Link_Click', '0000000000000000000000000000000000000022410000000010'],
+      ['Dispatch', 'Dispatch_(video_game)', '2210010110000000000110001010011000000000031100000000'],
+      ['Alice in Borderland', 'Alice_in_Borderland_(TV_series)', '0000000000000000000000000000000000000000000000044211'],
+      ['Mare', 'Mare_(TV_series)', '0000000000000000000000000000000000000000000000001233'],
     ];
-    find('.worlds').innerHTML = worlds.map(([name, weeks]) => `<div class="world"><span>${name}</span><div class="weeks">${
+    find('.worlds').innerHTML = worlds.map(([name, page, weeks]) => `<div class="world"><span><a href="https://en.wikipedia.org/wiki/${page}" target="_blank" rel="noopener">${name}</a></span><div class="weeks">${
       [...weeks].map((level, at) => `<i class="l${level}" style="--at:${at}"></i>`).join('')}</div></div>`).join('') + months;
 
     // The days of the year with a post

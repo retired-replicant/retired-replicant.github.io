@@ -51,6 +51,8 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .rank small { display: block; font-size: 1rem; color: var(--quiet); }
   .rank b { font: 400 1.25rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
 
+  .full :is(.kanji, .day, .events b, .table) a { text-decoration-color: transparent; }
+  .day a { display: block; height: 100%; }
   .kanji { font: 400 clamp(1.75rem, 3.6vw, 3.25rem)/1.25 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; letter-spacing: .08em; line-break: anywhere; word-break: break-all; }
   .full blockquote { margin: 0; font: 300 clamp(2rem, 5.5vw, 5rem)/1.12 var(--display); text-wrap: balance; }
   .full cite { display: block; margin-top: 1.25rem; font: 400 1.0625rem/1.4 var(--text); color: var(--quiet); }
@@ -98,7 +100,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <div class="events wide">
         <h3>What happened</h3>
         <ol>
-          {% for event in month.events %}<li><b>{{ event.day }}</b><span>{{ event.text }}</span></li>
+          {% for event in month.events %}<li><b>{% if event.entry %}<a href="{{ event.entry | relative_url }}" title="Read the entry">{{ event.day }}</a>{% else %}{{ event.day }}{% endif %}</b><span>{{ event.text }}</span></li>
           {% endfor %}
         </ol>
       </div>
@@ -115,7 +117,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         <h3>Days I wrote</h3>
         <div class="calendar">
           {% for letter in letters %}<span class="letter" aria-hidden="true">{{ letter }}</span>{% endfor %}
-          {% for day in month.days %}<span class="day l{% if day.wrote %}4{% else %}0{% endif %}"{% if forloop.first %} style="grid-column: {{ month.start }}"{% endif %}>{{ day.n }}</span>
+          {% for day in month.days %}<span class="day l{% if day.wrote %}4{% else %}0{% endif %}"{% if forloop.first %} style="grid-column: {{ month.start }}"{% endif %}>{% if day.entry %}<a href="{{ day.entry | relative_url }}" title="Read the entry">{{ day.n }}</a>{% else %}{{ day.n }}{% endif %}</span>
           {% endfor %}
         </div>
         <p class="note">{% if month.written == 0 %}I did not write.{% elsif month.written == 1 %}I wrote on one day.{% else %}I wrote on {{ month.written }} of {{ month.days.size }} days.{% endif %}</p>
@@ -147,21 +149,21 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <div>
         <h3>Who I listened to</h3>
         <ol class="rank">
-          {% for item in month.artists %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% for item in month.artists %}<li style="--part: {{ item.part }}%"><span><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></span><b>{{ item.count }}</b></li>
           {% endfor %}
         </ol>
       </div>
       <div>
         <h3>On repeat</h3>
         <ol class="rank">
-          {% for song in month.songs %}<li style="--part: {{ song.part }}%"><span>{{ song.name }}<small>{{ song.by }}</small></span><b>{{ song.count }}</b></li>
+          {% for song in month.songs %}<li style="--part: {{ song.part }}%"><span><a href="{{ song.url }}" target="_blank" rel="noopener">{{ song.name }}</a><small><a href="{{ song.home }}" target="_blank" rel="noopener">{{ song.by }}</a></small></span><b>{{ song.count }}</b></li>
           {% endfor %}
         </ol>
       </div>
       <div>
         <h3>Who I watched</h3>
         <ol class="rank">
-          {% for item in month.channels %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% for item in month.channels %}<li style="--part: {{ item.part }}%"><span><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></span><b>{{ item.count }}</b></li>
           {% endfor %}
         </ol>
       </div>
@@ -171,11 +173,11 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         <p class="note">Not one. They come back in October.</p>
         {% else %}
         <h3>The {{ s.kanji }} kanji I learned</h3>
-        <p class="kanji" lang="ja">{{ month.kanji }}</p>
+        <p class="kanji" lang="ja">{% assign characters = month.kanji | split: "" %}{% for character in characters %}<a href="https://www.wanikani.com/kanji/{{ character }}" target="_blank" rel="noopener">{{ character }}</a>{% endfor %}</p>
         {% endif %}
       </div>
       {% if month.quote != "" %}
-      <blockquote class="wide">“{{ month.quote }}”<cite>{{ month.quoted }}</cite></blockquote>
+      <blockquote class="wide">“{{ month.quote }}”<cite>{% if month.source %}<a href="{{ month.source | relative_url }}">{{ month.quoted }}</a>{% else %}{{ month.quoted }}{% endif %}</cite></blockquote>
       {% endif %}
     </div>
   </section>
@@ -204,7 +206,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         <h3>Month by month</h3>
         <div class="table" tabindex="0" role="region" aria-label="Every number for each month">
           <table>
-            <thead><tr><th scope="col"></th>{% for month in year.months %}<th scope="col">{{ month.name | slice: 0, 3 }}</th>{% endfor %}<th scope="col">Year</th></tr></thead>
+            <thead><tr><th scope="col"></th>{% for month in year.months %}<th scope="col"><a href="#{{ month.id }}">{{ month.name | slice: 0, 3 }}</a></th>{% endfor %}<th scope="col">Year</th></tr></thead>
             <tbody>
               {% for row in year.table %}<tr><th scope="row">{{ row.name }}</th>{% for cell in row.cells %}<td style="--part: {{ cell.part }}%">{{ cell.value }}</td>{% endfor %}<td>{{ row.total }}</td></tr>
               {% endfor %}
@@ -222,20 +224,20 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <div class="wide">
         <h3>The records</h3>
         <ul class="records">
-          <li><b>289</b> videos in one day, on 7 February.</li>
-          <li><b>48</b> plays of the song of the year: Goodbye by toe, in all its versions.</li>
-          <li><b>117</b> songs by one composer in one day, on 3 December.</li>
-          <li><b>126</b> Japanese items learned for good in one day, on 4 October.</li>
-          <li><b>6,608</b> words in one entry, on 24 December, the day I was too tired to talk.</li>
-          <li><b>191</b> days without an entry, from May to November.</li>
-          <li><b>97</b> days on one level of WaniKani. The fastest took 10.</li>
+          <li><b>289</b> videos in one day, on <a href="#{{ year.months[1].id }}">7 February</a>.</li>
+          <li><b>48</b> plays of the song of the year: <a href="{{ year.songs[0].url }}" target="_blank" rel="noopener">Goodbye</a> by <a href="https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw" target="_blank" rel="noopener">toe</a>, in all its versions.</li>
+          <li><b>117</b> songs by <a href="{{ year.artists[1].url }}" target="_blank" rel="noopener">Yutaka Yamada</a> in one day, on 3 December.</li>
+          <li><b>126</b> Japanese items learned for good in one day, on <a href="#{{ year.months[9].id }}">4 October</a>.</li>
+          <li><b>6,608</b> words in one entry, on <a href="{{ '/blog/daily-2026-12-24/' | relative_url }}">24 December</a>, the day I was too tired to talk.</li>
+          <li><b>191</b> days without an entry, from <a href="{{ '/blog/daily-2026-05-18/' | relative_url }}">May</a> to <a href="{{ '/blog/daily-2026-11-26/' | relative_url }}">November</a>.</li>
+          <li><b>97</b> days on <a href="https://www.wanikani.com/level/26" target="_blank" rel="noopener">one level of WaniKani</a>. The fastest took 10.</li>
           <li><b>36</b> days in a row without progress in Japanese, and then I came back.</li>
         </ul>
       </div>
       <div>
         <h3>The artists of the year</h3>
         <ol class="rank">
-          {% for item in year.artists %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% for item in year.artists %}<li style="--part: {{ item.part }}%"><span><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></span><b>{{ item.count }}</b></li>
           {% endfor %}
         </ol>
         <p class="note">About 3,300 of my 4,436 songs were on YouTube, not on YouTube Music.</p>
@@ -243,14 +245,14 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <div>
         <h3>The songs of the year</h3>
         <ol class="rank">
-          {% for song in year.songs %}<li style="--part: {{ song.part }}%"><span>{{ song.name }}<small>{{ song.by }}</small></span><b>{{ song.count }}</b></li>
+          {% for song in year.songs %}<li style="--part: {{ song.part }}%"><span><a href="{{ song.url }}" target="_blank" rel="noopener">{{ song.name }}</a><small><a href="{{ song.home }}" target="_blank" rel="noopener">{{ song.by }}</a></small></span><b>{{ song.count }}</b></li>
           {% endfor %}
         </ol>
       </div>
       <div>
         <h3>The channels of the year</h3>
         <ol class="rank">
-          {% for item in year.channels %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% for item in year.channels %}<li style="--part: {{ item.part }}%"><span><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></span><b>{{ item.count }}</b></li>
           {% endfor %}
         </ol>
       </div>

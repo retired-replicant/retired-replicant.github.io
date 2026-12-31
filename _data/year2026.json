@@ -14,7 +14,8 @@
      "learned": 1,
      "videos": 205,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-01-01/"
     },
     {
      "n": 2,
@@ -230,27 +231,29 @@
    "events": [
     {
      "day": "1",
-     "text": "The first song of the year, at 00:51: Tasogare no BAY CITY by Junko Yagami."
+     "text": "The first song of the year, at 00:51: <a href=\"https://www.youtube.com/watch?v=QLHMhVonF-s\" target=\"_blank\" rel=\"noopener\">Tasogare no BAY CITY</a> by <a href=\"https://www.youtube.com/channel/UClrt1uflipH-2E2Yo6dY3Tw\" target=\"_blank\" rel=\"noopener\">Junko Yagami</a>.",
+     "entry": "/blog/daily-2026-01-01/"
     },
     {
      "day": "1",
-     "text": "The first entry: “hopeful yet anxious”."
+     "text": "The first entry: “hopeful yet anxious”.",
+     "entry": "/blog/daily-2026-01-01/"
     },
     {
      "day": "4",
-     "text": "WaniKani level 12."
+     "text": "<a href=\"https://www.wanikani.com/level/12\" target=\"_blank\" rel=\"noopener\">WaniKani level 12</a>."
     },
     {
      "day": "5",
-     "text": "First listen to tiny yawn. They became one of the bands of the year."
+     "text": "First listen to <a href=\"https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A\" target=\"_blank\" rel=\"noopener\">tiny yawn</a>. They became one of the bands of the year."
     },
     {
      "day": "10",
-     "text": "Back into Expedition 33. Two days later I watched 36 videos about it in one day."
+     "text": "Back into <a href=\"https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33\" target=\"_blank\" rel=\"noopener\">Expedition 33</a>. Two days later I watched 36 videos about it in one day."
     },
     {
      "day": "20",
-     "text": "WaniKani level 13."
+     "text": "<a href=\"https://www.wanikani.com/level/13\" target=\"_blank\" rel=\"noopener\">WaniKani level 13</a>."
     }
    ],
    "stats": {
@@ -272,41 +275,49 @@
     {
      "name": "tiny yawn",
      "count": 80,
+     "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 100
     },
     {
      "name": "Signalis soundtrack",
      "count": 45,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 56
     },
     {
      "name": "haruka nakamura",
      "count": 20,
+     "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
      "part": 25
     },
     {
      "name": "Mariya Takeuchi",
      "count": 19,
+     "url": "https://www.youtube.com/channel/UCFCHKsT1ZY2aLUAbWW1lJGA",
      "part": 24
     },
     {
      "name": "nectry",
      "count": 17,
+     "url": "https://www.youtube.com/channel/UC_bX7MPfG4O0QpL2D91B25w",
      "part": 21
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 12,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 15
     },
     {
      "name": "YeYe",
      "count": 11,
+     "url": "https://www.youtube.com/channel/UCsKOWrNQGf96zMESvxJ-ORA",
      "part": 14
     },
     {
      "name": "Expedition 33 soundtrack",
      "count": 9,
+     "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
      "part": 11
     }
    ],
@@ -315,48 +326,64 @@
      "name": "Plastic Love",
      "by": "Mariya Takeuchi",
      "count": 19,
+     "url": "https://www.youtube.com/watch?v=WpQCCB0Lpik",
+     "home": "https://www.youtube.com/channel/UCFCHKsT1ZY2aLUAbWW1lJGA",
      "part": 100
     },
     {
      "name": "tiny yawn studio session",
      "by": "tiny yawn",
      "count": 15,
+     "url": "https://www.youtube.com/watch?v=RyRbRjS5m78",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 79
     },
     {
      "name": "how i got home",
      "by": "nectry & dvw logic",
      "count": 13,
+     "url": "https://www.youtube.com/watch?v=1_C0tNxX6Zk",
+     "home": "https://www.youtube.com/channel/UC_bX7MPfG4O0QpL2D91B25w",
      "part": 68
     },
     {
      "name": "ゆらゆら",
      "by": "YeYe",
      "count": 11,
+     "url": "https://www.youtube.com/watch?v=StkLx0e4f6c",
+     "home": "https://www.youtube.com/channel/UCsKOWrNQGf96zMESvxJ-ORA",
      "part": 58
     },
     {
      "name": "花筏",
      "by": "tiny yawn",
      "count": 9,
+     "url": "https://www.youtube.com/watch?v=hH7VWQRbyxo",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 47
     },
     {
      "name": "Rituals",
      "by": "Signalis",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 37
     },
     {
      "name": "arne",
      "by": "haruka nakamura",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=9sl-2Fuo9c0",
+     "home": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
      "part": 37
     },
     {
      "name": "夜明の星",
      "by": "tiny yawn",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=hYVVmP3_lIc",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 37
     }
    ],
@@ -364,41 +391,49 @@
     {
      "name": "Tokyo Sims",
      "count": 82,
+     "url": "https://www.youtube.com/channel/UC1OladBAODagynp3m5gYRLw",
      "part": 100
     },
     {
      "name": "The PrimeTime",
      "count": 67,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 82
     },
     {
      "name": "Ludwig",
      "count": 62,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 76
     },
     {
      "name": "TraxNYC Diamond Jewelry",
      "count": 60,
+     "url": "https://www.youtube.com/channel/UC4P8ylz0_93VaFDtO8CXRNQ",
      "part": 73
     },
     {
      "name": "Sambucha",
      "count": 53,
+     "url": "https://www.youtube.com/channel/UCWBWgCD4oAqT3hUeq40SCUw",
      "part": 65
     },
     {
      "name": "ImGoochy",
      "count": 53,
+     "url": "https://www.youtube.com/channel/UChXI8QSzITrct1rN38ifRLQ",
      "part": 65
     },
     {
      "name": "MrBeast",
      "count": 52,
+     "url": "https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA",
      "part": 63
     },
     {
      "name": "IShowSpeed",
      "count": 51,
+     "url": "https://www.youtube.com/channel/UCWsDFcIhY2DBi3GB5uykGXA",
      "part": 62
     }
    ],
@@ -407,7 +442,8 @@
     "day": 12,
     "videos": 284
    },
-   "written": 1
+   "written": 1,
+   "source": "/blog/daily-2026-01-01/"
   },
   {
    "id": "february",
@@ -622,11 +658,11 @@
     },
     {
      "day": "1",
-     "text": "Found the band 終日柄. “Node” was the song of the month."
+     "text": "Found the band <a href=\"https://www.youtube.com/channel/UCgCTsL9G4uTjzATNY2A0l0Q\" target=\"_blank\" rel=\"noopener\">終日柄</a>. “<a href=\"https://www.youtube.com/watch?v=KqTHgvbP7pw\" target=\"_blank\" rel=\"noopener\">Node</a>” was the song of the month."
     },
     {
      "day": "3",
-     "text": "WaniKani level 14."
+     "text": "<a href=\"https://www.wanikani.com/level/14\" target=\"_blank\" rel=\"noopener\">WaniKani level 14</a>."
     },
     {
      "day": "7",
@@ -634,15 +670,15 @@
     },
     {
      "day": "11",
-     "text": "A live video of Hitsujibungaku at 22:06. I knew them already, but this time they stayed."
+     "text": "A <a href=\"https://www.youtube.com/watch?v=U98jl43EzKk\" target=\"_blank\" rel=\"noopener\">live video</a> of <a href=\"https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg\" target=\"_blank\" rel=\"noopener\">Hitsujibungaku</a> at 22:06. I knew them already, but this time they stayed."
     },
     {
      "day": "18",
-     "text": "WaniKani level 15."
+     "text": "<a href=\"https://www.wanikani.com/level/15\" target=\"_blank\" rel=\"noopener\">WaniKani level 15</a>."
     },
     {
      "day": "27",
-     "text": "A long day of Signalis music."
+     "text": "A long day of <a href=\"https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ\" target=\"_blank\" rel=\"noopener\">Signalis music</a>."
     }
    ],
    "stats": {
@@ -664,41 +700,49 @@
     {
      "name": "tiny yawn",
      "count": 43,
+     "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 100
     },
     {
      "name": "終日柄",
      "count": 36,
+     "url": "https://www.youtube.com/channel/UCgCTsL9G4uTjzATNY2A0l0Q",
      "part": 84
     },
     {
      "name": "Hitsujibungaku",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 60
     },
     {
      "name": "Signalis soundtrack",
      "count": 25,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 58
     },
     {
      "name": "Laura day romance",
      "count": 16,
+     "url": "https://www.youtube.com/channel/UCgtN9p51MAssq80tlCpvitQ",
      "part": 37
     },
     {
      "name": "cephalo",
      "count": 9,
+     "url": "https://www.youtube.com/channel/UC5FNz6ermSBVrz7k8ozeVSQ",
      "part": 21
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 8,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 19
     },
     {
      "name": "nectry",
      "count": 7,
+     "url": "https://www.youtube.com/channel/UC_bX7MPfG4O0QpL2D91B25w",
      "part": 16
     }
    ],
@@ -707,48 +751,64 @@
      "name": "Node",
      "by": "終日柄",
      "count": 16,
+     "url": "https://www.youtube.com/watch?v=KqTHgvbP7pw",
+     "home": "https://www.youtube.com/channel/UCgCTsL9G4uTjzATNY2A0l0Q",
      "part": 100
     },
     {
      "name": "春が降る",
      "by": "終日柄",
      "count": 14,
+     "url": "https://www.youtube.com/watch?v=_GFWZqYqAnI",
+     "home": "https://www.youtube.com/channel/UCgCTsL9G4uTjzATNY2A0l0Q",
      "part": 88
     },
     {
      "name": "Rituals",
      "by": "Signalis",
      "count": 11,
+     "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 69
     },
     {
      "name": "ルート225",
      "by": "cephalo",
      "count": 9,
+     "url": "https://www.youtube.com/watch?v=5HQoswdE6iU",
+     "home": "https://www.youtube.com/channel/UC5FNz6ermSBVrz7k8ozeVSQ",
      "part": 56
     },
     {
      "name": "花筏",
      "by": "tiny yawn",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=hH7VWQRbyxo",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 44
     },
     {
      "name": "Sabaku no Kimi e",
      "by": "Hitsujibungaku",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=U98jl43EzKk",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 38
     },
     {
      "name": "透明",
      "by": "Laura day romance",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=3rql8DRI2O0",
+     "home": "https://www.youtube.com/channel/UCgtN9p51MAssq80tlCpvitQ",
      "part": 38
     },
     {
      "name": "海の法則",
      "by": "tiny yawn",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=8_ZvL3dlDkA",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 38
     }
    ],
@@ -756,41 +816,49 @@
     {
      "name": "Ludwig",
      "count": 90,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 100
     },
     {
      "name": "Matt Shoe Vlogs",
      "count": 71,
+     "url": "https://www.youtube.com/channel/UCJ40ZhZik3muD4axLVyMaKQ",
      "part": 79
     },
     {
      "name": "The PrimeTime",
      "count": 70,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 78
     },
     {
      "name": "AsamaPOV",
      "count": 54,
+     "url": "https://www.youtube.com/channel/UCZrg1XMMLV37VmewnlzvsLQ",
      "part": 60
     },
     {
      "name": "Tokyo Sims",
      "count": 52,
+     "url": "https://www.youtube.com/channel/UC1OladBAODagynp3m5gYRLw",
      "part": 58
     },
     {
      "name": "Tanuki",
      "count": 49,
+     "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
      "part": 54
     },
     {
      "name": "Big A",
      "count": 31,
+     "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
      "part": 34
     },
     {
      "name": "Asmongold TV",
      "count": 21,
+     "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
      "part": 23
     }
    ],
@@ -843,14 +911,16 @@
      "learned": 2,
      "videos": 251,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-03-05/"
     },
     {
      "n": 6,
      "learned": 2,
      "videos": 78,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-03-06/"
     },
     {
      "n": 7,
@@ -871,21 +941,24 @@
      "learned": 0,
      "videos": 93,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-03-09/"
     },
     {
      "n": 10,
      "learned": 2,
      "videos": 84,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-03-10/"
     },
     {
      "n": 11,
      "learned": 4,
      "videos": 33,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-03-11/"
     },
     {
      "n": 12,
@@ -906,7 +979,8 @@
      "learned": 2,
      "videos": 95,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-03-14/"
     },
     {
      "n": 15,
@@ -927,7 +1001,8 @@
      "learned": 2,
      "videos": 56,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-03-17/"
     },
     {
      "n": 18,
@@ -1025,41 +1100,47 @@
      "learned": 2,
      "videos": 88,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-03-31/"
     }
    ],
    "events": [
     {
      "day": "4",
-     "text": "WaniKani level 16."
+     "text": "<a href=\"https://www.wanikani.com/level/16\" target=\"_blank\" rel=\"noopener\">WaniKani level 16</a>."
     },
     {
      "day": "5",
-     "text": "Wrote for the first time since New Year. Put a countdown on my desktop, with a button to write."
+     "text": "Wrote for the first time since New Year. Put a countdown on my desktop, with a button to write.",
+     "entry": "/blog/daily-2026-03-05/"
     },
     {
      "day": "6",
-     "text": "300 days left. I wished for a habit of writing, and for more Japanese."
+     "text": "300 days left. I wished for a habit of writing, and for more Japanese.",
+     "entry": "/blog/daily-2026-03-06/"
     },
     {
      "day": "10",
-     "text": "The operating systems book was almost finished."
+     "text": "The operating systems book was almost finished.",
+     "entry": "/blog/daily-2026-03-10/"
     },
     {
      "day": "16",
-     "text": "WaniKani level 17. Started to write a bootloader."
+     "text": "<a href=\"https://www.wanikani.com/level/17\" target=\"_blank\" rel=\"noopener\">WaniKani level 17</a>. Started to write a bootloader."
     },
     {
      "day": "17",
-     "text": "The soundtrack of Flavors of Youth."
+     "text": "<a href=\"https://www.youtube.com/watch?v=kAT8wGYViBg\" target=\"_blank\" rel=\"noopener\">The soundtrack</a> of <a href=\"https://en.wikipedia.org/wiki/Flavors_of_Youth\" target=\"_blank\" rel=\"noopener\">Flavors of Youth</a>.",
+     "entry": "/blog/daily-2026-03-17/"
     },
     {
      "day": "30",
-     "text": "Finished Shogun, sick with a cold."
+     "text": "Finished <a href=\"https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)\" target=\"_blank\" rel=\"noopener\">Shogun</a>, sick with a cold."
     },
     {
      "day": "31",
-     "text": "1,142 words about it. Watched 61 videos about it on the same day."
+     "text": "1,142 words about it. Watched 61 videos about it on the same day.",
+     "entry": "/blog/daily-2026-03-31/"
     }
    ],
    "stats": {
@@ -1081,41 +1162,49 @@
     {
      "name": "Lofi and ambient mixes",
      "count": 91,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 100
     },
     {
      "name": "Signalis soundtrack",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 29
     },
     {
      "name": "katawara",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCsU6REJiZJGgYkx5mZkFZgw",
      "part": 26
     },
     {
      "name": "Hitsujibungaku",
      "count": 20,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 22
     },
     {
      "name": "haruka nakamura",
      "count": 14,
+     "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
      "part": 15
     },
     {
      "name": "Antent",
      "count": 11,
+     "url": "https://www.youtube.com/channel/UCtKvshy33ISDvNyQ2tOIt7g",
      "part": 12
     },
     {
      "name": "Tokyo Ghoul soundtrack",
      "count": 9,
+     "url": "https://www.youtube.com/channel/UCej74hgrNBALwV8-B3v9jTw",
      "part": 10
     },
     {
      "name": "Greenred Productions",
      "count": 6,
+     "url": "https://www.youtube.com/channel/UCm2QTmTeJXhyBGAgOLoWyAg",
      "part": 7
     }
    ],
@@ -1124,48 +1213,64 @@
      "name": "春よ",
      "by": "katawara",
      "count": 10,
+     "url": "https://www.youtube.com/watch?v=kHEYfXRbiFA",
+     "home": "https://www.youtube.com/channel/UCsU6REJiZJGgYkx5mZkFZgw",
      "part": 100
     },
     {
      "name": "Rituals",
      "by": "Signalis",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 60
     },
     {
      "name": "Light this summer",
      "by": "haruka nakamura",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=QMdwkCu7mSM",
+     "home": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
      "part": 40
     },
     {
      "name": "Step",
      "by": "Hitsujibungaku",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=Vo5RnZszs_g",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 40
     },
     {
      "name": "Die Toteninsel",
      "by": "Signalis",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=zLQ6Qv393mw",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 40
     },
     {
      "name": "Gandalf falls from the Bridge of Khazad-dûm",
      "by": "The Lord of the Rings",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=nvAJ39UOm28",
+     "home": "https://www.youtube.com/channel/UCQ1LKZUgG5deD30B82DM7TQ",
      "part": 30
     },
     {
      "name": "weakness",
      "by": "Antent",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=OGNpCn56ec4",
+     "home": "https://www.youtube.com/channel/UCtKvshy33ISDvNyQ2tOIt7g",
      "part": 30
     },
     {
      "name": "Farewell",
      "by": "Antent",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=M9Gvp2sqEOs",
+     "home": "https://www.youtube.com/channel/UCtKvshy33ISDvNyQ2tOIt7g",
      "part": 30
     }
    ],
@@ -1173,41 +1278,49 @@
     {
      "name": "The PrimeTime",
      "count": 87,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 100
     },
     {
      "name": "Ludwig",
      "count": 58,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 67
     },
     {
      "name": "The Fisher-Zhangs in China",
      "count": 52,
+     "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
      "part": 60
     },
     {
      "name": "ScoopCast",
      "count": 39,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
      "part": 45
     },
     {
      "name": "ImGoochy",
      "count": 39,
+     "url": "https://www.youtube.com/channel/UChXI8QSzITrct1rN38ifRLQ",
      "part": 45
     },
     {
      "name": "Tanuki",
      "count": 39,
+     "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
      "part": 45
     },
     {
      "name": "The Rest Is Science",
      "count": 34,
+     "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
      "part": 39
     },
     {
      "name": "ThePrimeagenHighlights",
      "count": 22,
+     "url": "https://www.youtube.com/channel/UChk6TQce1EJMn6_liKdHDog",
      "part": 25
     }
    ],
@@ -1216,7 +1329,8 @@
     "day": 5,
     "videos": 251
    },
-   "written": 8
+   "written": 8,
+   "source": "/blog/daily-2026-03-31/"
   },
   {
    "id": "april",
@@ -1232,7 +1346,8 @@
      "learned": 3,
      "videos": 106,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-04-01/"
     },
     {
      "n": 2,
@@ -1246,35 +1361,40 @@
      "learned": 2,
      "videos": 82,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-03/"
     },
     {
      "n": 4,
      "learned": 4,
      "videos": 58,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-04/"
     },
     {
      "n": 5,
      "learned": 3,
      "videos": 74,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-05/"
     },
     {
      "n": 6,
      "learned": 3,
      "videos": 77,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-06/"
     },
     {
      "n": 7,
      "learned": 1,
      "videos": 93,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-07/"
     },
     {
      "n": 8,
@@ -1288,56 +1408,64 @@
      "learned": 4,
      "videos": 67,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-09/"
     },
     {
      "n": 10,
      "learned": 4,
      "videos": 115,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-04-10/"
     },
     {
      "n": 11,
      "learned": 2,
      "videos": 89,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-11/"
     },
     {
      "n": 12,
      "learned": 3,
      "videos": 126,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-04-12/"
     },
     {
      "n": 13,
      "learned": 0,
      "videos": 121,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-04-13/"
     },
     {
      "n": 14,
      "learned": 4,
      "videos": 83,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-14/"
     },
     {
      "n": 15,
      "learned": 3,
      "videos": 73,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-15/"
     },
     {
      "n": 16,
      "learned": 3,
      "videos": 60,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-16/"
     },
     {
      "n": 17,
@@ -1351,14 +1479,16 @@
      "learned": 2,
      "videos": 47,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-04-18/"
     },
     {
      "n": 19,
      "learned": 2,
      "videos": 43,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-04-19/"
     },
     {
      "n": 20,
@@ -1400,7 +1530,8 @@
      "learned": 1,
      "videos": 82,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-04-25/"
     },
     {
      "n": 26,
@@ -1441,39 +1572,47 @@
    "events": [
     {
      "day": "1",
-     "text": "A new song helped. Also found MASS OF THE FERMENTING DREGS."
+     "text": "<a href=\"https://www.youtube.com/watch?v=JK_hBk2f01k\" target=\"_blank\" rel=\"noopener\">A new song</a> helped. Also found <a href=\"https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw\" target=\"_blank\" rel=\"noopener\">MASS OF THE FERMENTING DREGS</a>.",
+     "entry": "/blog/daily-2026-04-01/"
     },
     {
      "day": "3",
-     "text": "WaniKani level 18. Started to write through the day, not only at the end."
+     "text": "<a href=\"https://www.wanikani.com/level/18\" target=\"_blank\" rel=\"noopener\">WaniKani level 18</a>. Started to write through the day, not only at the end.",
+     "entry": "/blog/daily-2026-04-03/"
     },
     {
      "day": "5",
-     "text": "“I would rate this day as 8/10.”"
+     "text": "“I would rate this day as 8/10.”",
+     "entry": "/blog/daily-2026-04-05/"
     },
     {
      "day": "11",
-     "text": "Sat and looked at a wall for 50 minutes. No goal."
+     "text": "Sat and looked at a wall for 50 minutes. No goal.",
+     "entry": "/blog/daily-2026-04-11/"
     },
     {
      "day": "12",
-     "text": "Woke at 6. Read, worked, cleaned the desk."
+     "text": "Woke at 6. Read, worked, cleaned the desk.",
+     "entry": "/blog/daily-2026-04-12/"
     },
     {
      "day": "14",
-     "text": "Woke to a whole system down at 8."
+     "text": "Woke to a whole system down at 8.",
+     "entry": "/blog/daily-2026-04-14/"
     },
     {
      "day": "15",
-     "text": "WaniKani level 19."
+     "text": "<a href=\"https://www.wanikani.com/level/19\" target=\"_blank\" rel=\"noopener\">WaniKani level 19</a>.",
+     "entry": "/blog/daily-2026-04-15/"
     },
     {
      "day": "25",
-     "text": "“I have stopped seeing the colors in life.”"
+     "text": "“I have stopped seeing the colors in life.”",
+     "entry": "/blog/daily-2026-04-25/"
     },
     {
      "day": "26",
-     "text": "WaniKani level 20."
+     "text": "<a href=\"https://www.wanikani.com/level/20\" target=\"_blank\" rel=\"noopener\">WaniKani level 20</a>."
     },
     {
      "day": "27",
@@ -1499,41 +1638,49 @@
     {
      "name": "Hitsujibungaku",
      "count": 171,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 100
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 33,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 19
     },
     {
      "name": "Signalis soundtrack",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 15
     },
     {
      "name": "NieR soundtrack",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 13
     },
     {
      "name": "MASS OF THE FERMENTING DREGS",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
      "part": 13
     },
     {
      "name": "Yuragi",
      "count": 14,
+     "url": "https://www.youtube.com/channel/UCi5VfZRt2MW2j0WmDkx9r7g",
      "part": 8
     },
     {
      "name": "tricot",
      "count": 13,
+     "url": "https://www.youtube.com/channel/UC5zlgZh4XYI0z2NAXAji-5A",
      "part": 8
     },
     {
      "name": "Lamp",
      "count": 9,
+     "url": "https://www.youtube.com/channel/UCyClX1ucyro0j7Gix-A1-kw",
      "part": 5
     }
    ],
@@ -1542,48 +1689,64 @@
      "name": "青い、濃い、橙色の日",
      "by": "MASS OF THE FERMENTING DREGS",
      "count": 11,
+     "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
+     "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
      "part": 100
     },
     {
      "name": "マフラー",
      "by": "Hitsujibungaku",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=v-BY4UMD_Bs",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 64
     },
     {
      "name": "Step",
      "by": "Hitsujibungaku",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=Vo5RnZszs_g",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 55
     },
     {
      "name": "a playlist for a quiet morning",
      "by": "mix",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=zutRuZtXa2I",
+     "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 55
     },
     {
      "name": "ミルク",
      "by": "Hitsujibungaku",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=I9UorohkqXc",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 55
     },
     {
      "name": "Hi No Ataru Basyo Ni Kiteyo",
      "by": "Universe Nekoko",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=ybZGww-xnjI",
+     "home": "https://www.youtube.com/channel/UC-NIZ7gKLKIw-gX4eiafNWQ",
      "part": 55
     },
     {
      "name": "night is young",
      "by": "Yuragi",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=izTncUmqdis",
+     "home": "https://www.youtube.com/channel/UCi5VfZRt2MW2j0WmDkx9r7g",
      "part": 45
     },
     {
      "name": "春",
      "by": "Hitsujibungaku",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=llYA5e9ciEw",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 36
     }
    ],
@@ -1591,41 +1754,49 @@
     {
      "name": "ConnorClips",
      "count": 63,
+     "url": "https://www.youtube.com/channel/UCUc69bOG6m-ujSkI8KWSQoA",
      "part": 100
     },
     {
      "name": "Ludwig",
      "count": 61,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 97
     },
     {
      "name": "The PrimeTime",
      "count": 59,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 94
     },
     {
      "name": "Asmongold TV",
      "count": 33,
+     "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
      "part": 52
     },
     {
      "name": "Theo - t3․gg",
      "count": 31,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
      "part": 49
     },
     {
      "name": "Ina Yu",
      "count": 28,
+     "url": "https://www.youtube.com/channel/UCIzGv8Jk0j3AcNDgOoc8bjw",
      "part": 44
     },
     {
      "name": "StarTalk",
      "count": 28,
+     "url": "https://www.youtube.com/channel/UCqoAEDirJPjEUFcF2FklnBA",
      "part": 44
     },
     {
      "name": "The Rest Is Science",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
      "part": 38
     }
    ],
@@ -1634,7 +1805,8 @@
     "day": 12,
     "videos": 126
    },
-   "written": 17
+   "written": 17,
+   "source": "/blog/daily-2026-04-01/"
   },
   {
    "id": "may",
@@ -1769,7 +1941,8 @@
      "learned": 2,
      "videos": 49,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-05-18/"
     },
     {
      "n": 19,
@@ -1870,19 +2043,20 @@
     },
     {
      "day": "9",
-     "text": "WaniKani level 21."
+     "text": "<a href=\"https://www.wanikani.com/level/21\" target=\"_blank\" rel=\"noopener\">WaniKani level 21</a>."
     },
     {
      "day": "18",
-     "text": "The last entry for 191 days."
+     "text": "The last entry for 191 days.",
+     "entry": "/blog/daily-2026-05-18/"
     },
     {
      "day": "21",
-     "text": "WaniKani level 22."
+     "text": "<a href=\"https://www.wanikani.com/level/22\" target=\"_blank\" rel=\"noopener\">WaniKani level 22</a>."
     },
     {
      "day": "26",
-     "text": "285 videos in one day, with 21 songs by Kensuke Ushio."
+     "text": "285 videos in one day, with 21 songs by <a href=\"https://www.youtube.com/channel/UCyp_JApwUNqb9v595vPRvhg\" target=\"_blank\" rel=\"noopener\">Kensuke Ushio</a>."
     }
    ],
    "stats": {
@@ -1904,41 +2078,49 @@
     {
      "name": "Hitsujibungaku",
      "count": 67,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 100
     },
     {
      "name": "toe",
      "count": 38,
+     "url": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 57
     },
     {
      "name": "Signalis soundtrack",
      "count": 36,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 54
     },
     {
      "name": "Kensuke Ushio",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCyp_JApwUNqb9v595vPRvhg",
      "part": 36
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 36
     },
     {
      "name": "harachan",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
      "part": 34
     },
     {
      "name": "Ginger Root",
      "count": 18,
+     "url": "https://www.youtube.com/channel/UCkel1hn6h7FEtlCQnfcLctg",
      "part": 27
     },
     {
      "name": "Sonny Boy soundtrack",
      "count": 12,
+     "url": "https://www.youtube.com/channel/UC4D2MB3DKN1YG4JYYyzYMmA",
      "part": 18
     }
    ],
@@ -1947,48 +2129,64 @@
      "name": "Goodbye",
      "by": "toe",
      "count": 26,
+     "url": "https://www.youtube.com/watch?v=e1pZIfretEs",
+     "home": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 100
     },
     {
      "name": "Yokohama",
      "by": "harachan",
      "count": 13,
+     "url": "https://www.youtube.com/watch?v=srWzq-Xc-Wg",
+     "home": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
      "part": 50
     },
     {
      "name": "Sonny Boy Rhapsody",
      "by": "Sonny Boy",
      "count": 9,
+     "url": "https://www.youtube.com/watch?v=HSDdRxAEdcs",
+     "home": "https://www.youtube.com/channel/UC4D2MB3DKN1YG4JYYyzYMmA",
      "part": 35
     },
     {
      "name": "Paradise",
      "by": "harachan",
      "count": 9,
+     "url": "https://www.youtube.com/watch?v=Y1-XSZwpXU8",
+     "home": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
      "part": 35
     },
     {
      "name": "Train Ride",
      "by": "Signalis",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 23
     },
     {
      "name": "3000 Cycles",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 19
     },
     {
      "name": "青い、濃い、橙色の日",
      "by": "MASS OF THE FERMENTING DREGS",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
+     "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
      "part": 15
     },
     {
      "name": "YOUTH",
      "by": "tiny yawn",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=g3NXFtx8cig",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 15
     }
    ],
@@ -1996,41 +2194,49 @@
     {
      "name": "The PrimeTime",
      "count": 85,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 100
     },
     {
      "name": "Ludwig",
      "count": 73,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 86
     },
     {
      "name": "Asmongold TV",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
      "part": 31
     },
     {
      "name": "Flying Beast",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCNSdjX4ry9fICqeObdZPAZQ",
      "part": 31
     },
     {
      "name": "Big A",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
      "part": 28
     },
     {
      "name": "HealthyGamerGG",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UClHVl2N3jPEbkNJVx-ItQIQ",
      "part": 28
     },
     {
      "name": "QTCinderella",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UCAaCnaGdVpNzylKpou646vw",
      "part": 27
     },
     {
      "name": "Monkey Magic",
      "count": 22,
+     "url": "https://www.youtube.com/channel/UCbuj4kbjP05NLiWUbpSuBPw",
      "part": 26
     }
    ],
@@ -2039,7 +2245,8 @@
     "day": 26,
     "videos": 285
    },
-   "written": 1
+   "written": 1,
+   "source": "/blog/daily-2026-05-18/"
   },
   {
    "id": "june",
@@ -2264,15 +2471,15 @@
    "events": [
     {
      "day": "2",
-     "text": "WaniKani level 23. It took 10 days, one of the two fastest of the year."
+     "text": "<a href=\"https://www.wanikani.com/level/23\" target=\"_blank\" rel=\"noopener\">WaniKani level 23</a>. It took 10 days, one of the two fastest of the year."
     },
     {
      "day": "13",
-     "text": "WaniKani level 24."
+     "text": "<a href=\"https://www.wanikani.com/level/24\" target=\"_blank\" rel=\"noopener\">WaniKani level 24</a>."
     },
     {
      "day": "24",
-     "text": "WaniKani level 25, and more than 200 chat messages in one live stream."
+     "text": "<a href=\"https://www.wanikani.com/level/25\" target=\"_blank\" rel=\"noopener\">WaniKani level 25</a>, and more than 200 chat messages in one live stream."
     },
     {
      "day": "30",
@@ -2302,41 +2509,49 @@
     {
      "name": "toe",
      "count": 64,
+     "url": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 100
     },
     {
      "name": "Signalis soundtrack",
      "count": 47,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 73
     },
     {
      "name": "Daughter",
      "count": 39,
+     "url": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
      "part": 61
     },
     {
      "name": "n-buna / Yorushika",
      "count": 21,
+     "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
      "part": 33
     },
     {
      "name": "Hitsujibungaku",
      "count": 13,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 20
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 13,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 20
     },
     {
      "name": "backvergnuegen",
      "count": 8,
+     "url": "https://www.youtube.com/channel/UCbjsrF32BXXNjHijc91VI1A",
      "part": 12
     },
     {
      "name": "Ginger Root",
      "count": 7,
+     "url": "https://www.youtube.com/channel/UCkel1hn6h7FEtlCQnfcLctg",
      "part": 11
     }
    ],
@@ -2345,48 +2560,64 @@
      "name": "Goodbye",
      "by": "toe",
      "count": 18,
+     "url": "https://www.youtube.com/watch?v=e1pZIfretEs",
+     "home": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 100
     },
     {
      "name": "LONELINESS WILL SHINE",
      "by": "toe",
      "count": 13,
+     "url": "https://www.youtube.com/watch?v=ZcS6ix-cIYQ",
+     "home": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 72
     },
     {
      "name": "Silence",
      "by": "n-buna",
      "count": 12,
+     "url": "https://www.youtube.com/watch?v=Y1K-ZD2bB8M",
+     "home": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
      "part": 67
     },
     {
      "name": "Ariane’s Theme",
      "by": "Signalis",
      "count": 10,
+     "url": "https://www.youtube.com/watch?v=M7WnNzEWHvM",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 56
     },
     {
      "name": "Sonny Boy Rhapsody",
      "by": "Sonny Boy",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=HSDdRxAEdcs",
+     "home": "https://www.youtube.com/channel/UC4D2MB3DKN1YG4JYYyzYMmA",
      "part": 39
     },
     {
      "name": "Die Toteninsel",
      "by": "Signalis",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=zLQ6Qv393mw",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 33
     },
     {
      "name": "The Red Gate",
      "by": "Signalis",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=wzJnYxerWic",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 33
     },
     {
      "name": "Romance",
      "by": "Ex:Re",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=6pNhrlPU-fA",
+     "home": "https://www.youtube.com/watch?v=6pNhrlPU-fA",
      "part": 28
     }
    ],
@@ -2394,41 +2625,49 @@
     {
      "name": "The PrimeTime",
      "count": 68,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 100
     },
     {
      "name": "Asmongold TV",
      "count": 59,
+     "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
      "part": 87
     },
     {
      "name": "Ludwig",
      "count": 50,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 74
     },
     {
      "name": "The Rest Is Science",
      "count": 41,
+     "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
      "part": 60
     },
     {
      "name": "VISHisLive",
      "count": 38,
+     "url": "https://www.youtube.com/channel/UCFX8baBMCv7FMICtHBg3TGg",
      "part": 56
     },
     {
      "name": "Joshua Weissman",
      "count": 33,
+     "url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
      "part": 49
     },
     {
      "name": "Karl Rock",
      "count": 27,
+     "url": "https://www.youtube.com/channel/UCtfXgNnA-QcxjHJjk5wXLFg",
      "part": 40
     },
     {
      "name": "Big A Bonus",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCESSdz7Vm_YqxLlOrl2Nojg",
      "part": 38
     }
    ],
@@ -2669,15 +2908,15 @@
    "events": [
     {
      "day": "6",
-     "text": "Call of Silence, sung by SennaRin."
+     "text": "<a href=\"https://www.youtube.com/watch?v=IZN5gSZoTHQ\" target=\"_blank\" rel=\"noopener\">Call of Silence</a>, sung by <a href=\"https://www.youtube.com/channel/UCamRLcYia0SOlSsIcbbGiag\" target=\"_blank\" rel=\"noopener\">SennaRin</a>."
     },
     {
      "day": "13",
-     "text": "WaniKani level 26, and the last new lessons until October. I would stay on it for 97 days."
+     "text": "<a href=\"https://www.wanikani.com/level/26\" target=\"_blank\" rel=\"noopener\">WaniKani level 26</a>, and the last new lessons until October. I would stay on it for 97 days."
     },
     {
      "day": "16",
-     "text": "Fifteen songs by Ichiko Aoba."
+     "text": "Fifteen songs by <a href=\"https://www.youtube.com/channel/UCq6d6kGYcTD8To_MV5fuT4g\" target=\"_blank\" rel=\"noopener\">Ichiko Aoba</a>."
     },
     {
      "day": "31",
@@ -2703,41 +2942,49 @@
     {
      "name": "NieR soundtrack",
      "count": 47,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 32,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 68
     },
     {
      "name": "Ichiko Aoba",
      "count": 16,
+     "url": "https://www.youtube.com/channel/UCq6d6kGYcTD8To_MV5fuT4g",
      "part": 34
     },
     {
      "name": "haruka nakamura",
      "count": 13,
+     "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
      "part": 28
     },
     {
      "name": "Daughter",
      "count": 11,
+     "url": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
      "part": 23
     },
     {
      "name": "Signalis soundtrack",
      "count": 9,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 19
     },
     {
      "name": "Yutaka Yamada",
      "count": 7,
+     "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 15
     },
     {
      "name": "n-buna / Yorushika",
      "count": 6,
+     "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
      "part": 13
     }
    ],
@@ -2746,48 +2993,64 @@
      "name": "Inori",
      "by": "NieR",
      "count": 11,
+     "url": "https://www.youtube.com/watch?v=wuA_ReL_YlU",
+     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
     },
     {
      "name": "lofi hip hop radio",
      "by": "mix",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=X4VbdwhkE10",
+     "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 64
     },
     {
      "name": "Yui no Ketsui",
      "by": "Oregairu",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=AkeKfUHaCTY",
+     "home": "https://www.youtube.com/channel/UCwRno2c6SSm6opi-Jh47JTQ",
      "part": 45
     },
     {
      "name": "Forest Kingdom + Possessed By Disease",
      "by": "NieR and Elden Ring orchestra",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=cyX204lei8M",
+     "home": "https://www.youtube.com/channel/UCXQl1mMEFj-gwGjdDzvXd7g",
      "part": 36
     },
     {
      "name": "Silence",
      "by": "n-buna",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=Y1K-ZD2bB8M",
+     "home": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
      "part": 36
     },
     {
      "name": "Train Ride",
      "by": "Signalis",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 36
     },
     {
      "name": "Shallows (live)",
      "by": "Daughter",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=qPK67Px8sR8",
+     "home": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
      "part": 27
     },
     {
      "name": "City Ruins",
      "by": "NieR: Automata",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=DJ4QkfKMXYw",
+     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 27
     }
    ],
@@ -2795,41 +3058,49 @@
     {
      "name": "Ludwig",
      "count": 49,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 100
     },
     {
      "name": "Asmongold TV",
      "count": 30,
+     "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
      "part": 61
     },
     {
      "name": "Chris Norlund",
      "count": 29,
+     "url": "https://www.youtube.com/channel/UCahJ9IsvXnaQiuNyWQSkrkw",
      "part": 59
     },
     {
      "name": "The PrimeTime",
      "count": 28,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 57
     },
     {
      "name": "Faye D'Souza",
      "count": 25,
+     "url": "https://www.youtube.com/channel/UCzI8K9xO_5E-4iCP7Km6cRQ",
      "part": 51
     },
     {
      "name": "Ludwin",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
      "part": 47
     },
     {
      "name": "Janet A. Carr",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UCX81YJkX7znzXqKfJOjGNyA",
      "part": 47
     },
     {
      "name": "The Rest Is Science",
      "count": 22,
+     "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
      "part": 45
     }
    ],
@@ -3082,11 +3353,11 @@
     },
     {
      "day": "19",
-     "text": "The soundtrack of Yume 2kki, a game about walking through dreams."
+     "text": "<a href=\"https://www.youtube.com/watch?v=78OEw5lRVP8\" target=\"_blank\" rel=\"noopener\">The soundtrack of Yume 2kki</a>, a game about walking through dreams."
     },
     {
-     "day": "23",
-     "text": "Back to Expedition 33, and its music for three days."
+     "day": "24",
+     "text": "Back to <a href=\"https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33\" target=\"_blank\" rel=\"noopener\">Expedition 33</a> and <a href=\"https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ\" target=\"_blank\" rel=\"noopener\">its music</a>, for two days."
     },
     {
      "day": "25",
@@ -3094,7 +3365,7 @@
     },
     {
      "day": "31",
-     "text": "NieR: Automata played in the background all month."
+     "text": "<a href=\"https://en.wikipedia.org/wiki/Nier:_Automata\" target=\"_blank\" rel=\"noopener\">NieR: Automata</a> played in the background all month."
     }
    ],
    "stats": {
@@ -3116,41 +3387,49 @@
     {
      "name": "NieR soundtrack",
      "count": 53,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
     },
     {
      "name": "Signalis soundtrack",
      "count": 51,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 96
     },
     {
      "name": "Yume 2kki soundtrack",
      "count": 37,
+     "url": "https://www.youtube.com/channel/UCdY7cc_p2GZi1YxLvZ-F8jA",
      "part": 70
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 30,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 57
     },
     {
      "name": "Expedition 33 soundtrack",
      "count": 19,
+     "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
      "part": 36
     },
     {
      "name": "harachan",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
      "part": 6
     },
     {
      "name": "Alesa Mileto",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UCn9Vf5gBcLMNGvAy37BPCaA",
      "part": 6
     },
     {
      "name": "Lies of P",
      "count": 2,
+     "url": "https://www.youtube.com/channel/UCD7B-674Pcy0iZgsjDBWfBg",
      "part": 4
     }
    ],
@@ -3159,48 +3438,64 @@
      "name": "City Ruins",
      "by": "NieR: Automata",
      "count": 9,
+     "url": "https://www.youtube.com/watch?v=DJ4QkfKMXYw",
+     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
     },
     {
      "name": "lofi hip hop radio",
      "by": "mix",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=X4VbdwhkE10",
+     "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 67
     },
     {
      "name": "VHOLUME",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=e0lrpsL6N8Q",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 56
     },
     {
      "name": "3000 Cycles",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 56
     },
     {
      "name": "Train Ride",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 56
     },
     {
      "name": "Die Toteninsel",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=zLQ6Qv393mw",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 56
     },
     {
      "name": "Fortress of Lies",
      "by": "NieR: Automata",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=xKrNDV4yG6Q",
+     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 56
     },
     {
      "name": "Ariane’s Theme",
      "by": "Signalis",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=M7WnNzEWHvM",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 44
     }
    ],
@@ -3208,41 +3503,49 @@
     {
      "name": "Nomad Shubham",
      "count": 62,
+     "url": "https://www.youtube.com/channel/UCNCl2n5YZfUXaxSVL3zqlLA",
      "part": 100
     },
     {
      "name": "Ludwin",
      "count": 44,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
      "part": 71
     },
     {
      "name": "Ludwig",
      "count": 34,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 55
     },
     {
      "name": "ScoopCast",
      "count": 33,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
      "part": 53
     },
     {
      "name": "LikeDatOnly",
      "count": 25,
+     "url": "https://www.youtube.com/channel/UC940Ld0-h0P5DJomvjaj2-g",
      "part": 40
     },
     {
      "name": "The PrimeTime",
      "count": 20,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 32
     },
     {
      "name": "Theo - t3․gg",
      "count": 19,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
      "part": 31
     },
     {
      "name": "Yoshimyan",
      "count": 16,
+     "url": "https://www.youtube.com/channel/UCtLJXD78uwzLyLFuTm4y7Cw",
      "part": 26
     }
    ],
@@ -3476,15 +3779,15 @@
    "events": [
     {
      "day": "7",
-     "text": "43 songs by Hitsujibungaku."
+     "text": "43 songs by <a href=\"https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg\" target=\"_blank\" rel=\"noopener\">Hitsujibungaku</a>."
     },
     {
      "day": "9",
-     "text": "Found Joe Bart Philosophy. It would lead to my voice logs."
+     "text": "Found <a href=\"https://www.youtube.com/channel/UCXtu3iJQRFvLnOi9ETQKpUg\" target=\"_blank\" rel=\"noopener\">Joe Bart Philosophy</a>. It would lead to my voice logs."
     },
     {
      "day": "12",
-     "text": "75 plays of Hitsujibungaku in one day."
+     "text": "75 plays of <a href=\"https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg\" target=\"_blank\" rel=\"noopener\">Hitsujibungaku</a> in one day."
     },
     {
      "day": "19",
@@ -3492,11 +3795,11 @@
     },
     {
      "day": "26",
-     "text": "Started Link Click again."
+     "text": "Started <a href=\"https://en.wikipedia.org/wiki/Link_Click\" target=\"_blank\" rel=\"noopener\">Link Click</a> again."
     },
     {
      "day": "30",
-     "text": "181 videos of Joe Bartolozzi this month."
+     "text": "181 videos of <a href=\"https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg\" target=\"_blank\" rel=\"noopener\">Joe Bartolozzi</a> this month."
     }
    ],
    "stats": {
@@ -3518,41 +3821,49 @@
     {
      "name": "Hitsujibungaku",
      "count": 221,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 100
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 56,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 25
     },
     {
      "name": "hae.",
      "count": 12,
+     "url": "https://www.youtube.com/channel/UCyfzy5SbApIhN2qNRmFlNZw",
      "part": 5
     },
     {
      "name": "Signalis soundtrack",
      "count": 10,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 5
     },
     {
      "name": "NeverEndingCorridor",
      "count": 6,
+     "url": "https://www.youtube.com/channel/UCV3J7R3KJZaJyBx7JRqKitQ",
      "part": 3
     },
     {
      "name": "Sleepy Ghost",
      "count": 5,
+     "url": "https://www.youtube.com/channel/UCA8TIXwBT4PZAxT2HLKGMeQ",
      "part": 2
     },
     {
      "name": "Highwind",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UChifEjLG4iQ-b-OszozSFkw",
      "part": 1
     },
     {
      "name": "Expedition 33 soundtrack",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
      "part": 1
     }
    ],
@@ -3561,48 +3872,64 @@
      "name": "meditating with aki and himeno",
      "by": "mix",
      "count": 8,
+     "url": "https://www.youtube.com/watch?v=Hf71v8Zv7U8",
+     "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 100
     },
     {
      "name": "Shirakawa Yofune",
      "by": "Hitsujibungaku",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=U4O4Q0BkQpY",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 75
     },
     {
      "name": "time moves too quickly...",
      "by": "mix",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=nZeds71atLg",
+     "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 62
     },
     {
      "name": "ミルク",
      "by": "Hitsujibungaku",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=I9UorohkqXc",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 50
     },
     {
      "name": "coastal drift.",
      "by": "hae.",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=keU5V2kO5qI",
+     "home": "https://www.youtube.com/channel/UCyfzy5SbApIhN2qNRmFlNZw",
      "part": 50
     },
     {
      "name": "Solo live in Shibuya, Moeka Shiotsuka",
      "by": "Hitsujibungaku",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=MsKMQrLWkno",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 50
     },
     {
      "name": "Burning",
      "by": "Hitsujibungaku",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=Wq6cNNulue4",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 50
     },
     {
      "name": "Kudaranai",
      "by": "Hitsujibungaku",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=j9eHgtjULVA",
+     "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 38
     }
    ],
@@ -3610,41 +3937,49 @@
     {
      "name": "Joe Bartolozzi",
      "count": 181,
+     "url": "https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg",
      "part": 100
     },
     {
      "name": "The Fisher-Zhangs in China",
      "count": 55,
+     "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
      "part": 30
     },
     {
      "name": "Farrell McGuire",
      "count": 34,
+     "url": "https://www.youtube.com/channel/UCLD2ZkdEkAKhDETsK6QeDnA",
      "part": 19
     },
     {
      "name": "Ludwig",
      "count": 30,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 17
     },
     {
      "name": "Joe Bart Philosophy",
      "count": 28,
+     "url": "https://www.youtube.com/channel/UCXtu3iJQRFvLnOi9ETQKpUg",
      "part": 15
     },
     {
      "name": "Ludwin",
      "count": 27,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
      "part": 15
     },
     {
      "name": "The PrimeTime",
      "count": 25,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 14
     },
     {
      "name": "ScoopCast",
      "count": 25,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
      "part": 14
     }
    ],
@@ -3889,19 +4224,19 @@
     },
     {
      "day": "4",
-     "text": "A Scene at the Sea, a silent film about a surfer. Its music for days."
+     "text": "<a href=\"https://en.wikipedia.org/wiki/A_Scene_at_the_Sea\" target=\"_blank\" rel=\"noopener\">A Scene at the Sea</a>, a silent film about a surfer. <a href=\"https://www.youtube.com/watch?v=Qd1VF4Nh02I\" target=\"_blank\" rel=\"noopener\">Its music</a> for days."
     },
     {
      "day": "12",
-     "text": "Started an app for reading Japanese. The Link Click soundtrack played all day."
+     "text": "Started an app for reading Japanese. The <a href=\"https://en.wikipedia.org/wiki/Link_Click\" target=\"_blank\" rel=\"noopener\">Link Click</a> <a href=\"https://www.youtube.com/watch?v=ec385jpAhCo\" target=\"_blank\" rel=\"noopener\">soundtrack</a> played all day."
     },
     {
      "day": "17",
-     "text": "Dispatch, and through it the band Primer."
+     "text": "<a href=\"https://en.wikipedia.org/wiki/Dispatch_(video_game)\" target=\"_blank\" rel=\"noopener\">Dispatch</a>, and through it the band <a href=\"https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ\" target=\"_blank\" rel=\"noopener\">Primer</a>."
     },
     {
      "day": "18",
-     "text": "Finished WaniKani level 26, after 97 days. Found Catherine Moan the same evening."
+     "text": "Finished <a href=\"https://www.wanikani.com/level/26\" target=\"_blank\" rel=\"noopener\">WaniKani level 26</a>, after 97 days. Found <a href=\"https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg\" target=\"_blank\" rel=\"noopener\">Catherine Moan</a> the same evening."
     },
     {
      "day": "31",
@@ -3927,41 +4262,49 @@
     {
      "name": "Hitsujibungaku",
      "count": 144,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 100
     },
     {
      "name": "Primer",
      "count": 80,
+     "url": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 56
     },
     {
      "name": "Tenmon",
      "count": 27,
+     "url": "https://www.youtube.com/channel/UCJYah3SecvtuHBemj7WWciQ",
      "part": 19
     },
     {
      "name": "Joe Hisaishi",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCxyzciBLt1Hyw06dlqwAIkw",
      "part": 17
     },
     {
      "name": "Signalis soundtrack",
      "count": 23,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 16
     },
     {
      "name": "Catherine Moan",
      "count": 19,
+     "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 13
     },
     {
      "name": "Andrew Arcadi",
      "count": 14,
+     "url": "https://www.youtube.com/channel/UCV3apt1_oHkBS5rtSLzW3Ow",
      "part": 10
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 13,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 9
     }
    ],
@@ -3970,48 +4313,64 @@
      "name": "Feel the Way I Do",
      "by": "Primer",
      "count": 13,
+     "url": "https://www.youtube.com/watch?v=BA7X1mZ_i24",
+     "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 100
     },
     {
      "name": "Warning",
      "by": "Primer",
      "count": 8,
+     "url": "https://www.youtube.com/watch?v=5XXpZ8_lfoc",
+     "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 62
     },
     {
      "name": "The Winner",
      "by": "Primer",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=OsH04wGmeJ4",
+     "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 54
     },
     {
      "name": "Just a Clown",
      "by": "Primer",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=hN9FU748K9w",
+     "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 54
     },
     {
      "name": "My Heart",
      "by": "Catherine Moan & Primer",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=CiAc10ND_vQ",
+     "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 54
     },
     {
      "name": "3000 Cycles",
      "by": "Signalis",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 54
     },
     {
      "name": "Pavement 2",
      "by": "Catherine Moan",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=YnYBKPorVCA",
+     "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 46
     },
     {
      "name": "Rituals",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 38
     }
    ],
@@ -4019,41 +4378,49 @@
     {
      "name": "Joe Bartolozzi",
      "count": 123,
+     "url": "https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg",
      "part": 100
     },
     {
      "name": "The Fisher-Zhangs in China",
      "count": 49,
+     "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
      "part": 40
     },
     {
      "name": "ConnorClips",
      "count": 40,
+     "url": "https://www.youtube.com/channel/UCUc69bOG6m-ujSkI8KWSQoA",
      "part": 33
     },
     {
      "name": "Ludwin",
      "count": 29,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
      "part": 24
     },
     {
      "name": "ScoopCast",
      "count": 21,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
      "part": 17
     },
     {
      "name": "Theo - t3․gg",
      "count": 18,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
      "part": 15
     },
     {
      "name": "Ludwig",
      "count": 16,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 13
     },
     {
      "name": "The PrimeTime",
      "count": 15,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 12
     }
    ],
@@ -4253,7 +4620,8 @@
      "learned": 2,
      "videos": 20,
      "wrote": true,
-     "played": 1
+     "played": 1,
+     "entry": "/blog/daily-2026-11-26/"
     },
     {
      "n": 27,
@@ -4274,20 +4642,22 @@
      "learned": 2,
      "videos": 37,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-11-29/"
     },
     {
      "n": 30,
      "learned": 2,
      "videos": 35,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-11-30/"
     }
    ],
    "events": [
     {
      "day": "3",
-     "text": "Finished WaniKani level 27."
+     "text": "Finished <a href=\"https://www.wanikani.com/level/27\" target=\"_blank\" rel=\"noopener\">WaniKani level 27</a>."
     },
     {
      "day": "8",
@@ -4299,19 +4669,23 @@
     },
     {
      "day": "26",
-     "text": "Awake until 3. Made green tea and recorded my first voice log."
+     "text": "Awake until 3. Made green tea and recorded my first voice log.",
+     "entry": "/blog/daily-2026-11-26/"
     },
     {
      "day": "26",
-     "text": "Finished WaniKani level 28."
+     "text": "Finished <a href=\"https://www.wanikani.com/level/28\" target=\"_blank\" rel=\"noopener\">WaniKani level 28</a>.",
+     "entry": "/blog/daily-2026-11-26/"
     },
     {
      "day": "29",
-     "text": "Finished Alice in Borderland, all three seasons in a few days."
+     "text": "Finished <a href=\"https://en.wikipedia.org/wiki/Alice_in_Borderland_(TV_series)\" target=\"_blank\" rel=\"noopener\">Alice in Borderland</a>, all three seasons in a few days.",
+     "entry": "/blog/daily-2026-11-29/"
     },
     {
      "day": "30",
-     "text": "“Why does experiencing stories make me lose my purpose for a short while?”"
+     "text": "“Why does experiencing stories make me lose my purpose for a short while?”",
+     "entry": "/blog/daily-2026-11-30-2/"
     }
    ],
    "stats": {
@@ -4333,41 +4707,49 @@
     {
      "name": "tiny yawn",
      "count": 65,
+     "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 100
     },
     {
      "name": "Catherine Moan",
      "count": 40,
+     "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 62
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 32,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 49
     },
     {
      "name": "NieR soundtrack",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 40
     },
     {
      "name": "Primer",
      "count": 24,
+     "url": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 37
     },
     {
      "name": "Yutaka Yamada",
      "count": 14,
+     "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 22
     },
     {
      "name": "Signalis soundtrack",
      "count": 14,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 22
     },
     {
      "name": "Expedition 33 soundtrack",
      "count": 6,
+     "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
      "part": 9
     }
    ],
@@ -4376,48 +4758,64 @@
      "name": "No Magic",
      "by": "Catherine Moan",
      "count": 14,
+     "url": "https://www.youtube.com/watch?v=7hEKYvJvPOg",
+     "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 100
     },
     {
      "name": "Fortress of Lies",
      "by": "NieR: Automata",
      "count": 10,
+     "url": "https://www.youtube.com/watch?v=xKrNDV4yG6Q",
+     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 71
     },
     {
      "name": "sparkler",
      "by": "tiny yawn",
      "count": 9,
+     "url": "https://www.youtube.com/watch?v=HI1BUCAdvX0",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 64
     },
     {
      "name": "My Heart",
      "by": "Catherine Moan & Primer",
      "count": 6,
+     "url": "https://www.youtube.com/watch?v=CiAc10ND_vQ",
+     "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 43
     },
     {
      "name": "DAWN",
      "by": "tiny yawn",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=bYfaPC7O6sM",
+     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 36
     },
     {
      "name": "3000 Cycles",
      "by": "Signalis",
      "count": 5,
+     "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
+     "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 36
     },
     {
      "name": "Warning",
      "by": "Primer",
      "count": 4,
+     "url": "https://www.youtube.com/watch?v=5XXpZ8_lfoc",
+     "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 29
     },
     {
      "name": "Wasted",
      "by": "Catherine Moan",
      "count": 3,
+     "url": "https://www.youtube.com/watch?v=Y77GwX4fAnI",
+     "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 21
     }
    ],
@@ -4425,41 +4823,49 @@
     {
      "name": "Joe Bartolozzi",
      "count": 47,
+     "url": "https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg",
      "part": 100
     },
     {
      "name": "The Fisher-Zhangs in China",
      "count": 40,
+     "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
      "part": 85
     },
     {
      "name": "Ludwig",
      "count": 26,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 55
     },
     {
      "name": "Joe Bart Philosophy",
      "count": 19,
+     "url": "https://www.youtube.com/channel/UCXtu3iJQRFvLnOi9ETQKpUg",
      "part": 40
     },
     {
      "name": "Big A Bonus",
      "count": 18,
+     "url": "https://www.youtube.com/channel/UCESSdz7Vm_YqxLlOrl2Nojg",
      "part": 38
     },
     {
      "name": "Chixk",
      "count": 17,
+     "url": "https://www.youtube.com/channel/UCJ-EIs5pH7ZMA3pMjEAbqyQ",
      "part": 36
     },
     {
      "name": "Ludwin",
      "count": 16,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
      "part": 34
     },
     {
      "name": "Tokyo Hacker Girls Ch.",
      "count": 15,
+     "url": "https://www.youtube.com/channel/UCKVfWatRLEkjDQQl5XRrUlw",
      "part": 32
     }
    ],
@@ -4468,7 +4874,8 @@
     "day": 8,
     "videos": 61
    },
-   "written": 3
+   "written": 3,
+   "source": "/blog/daily-2026-11-26/"
   },
   {
    "id": "december",
@@ -4484,7 +4891,8 @@
      "learned": 2,
      "videos": 106,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-12-01/"
     },
     {
      "n": 2,
@@ -4498,7 +4906,8 @@
      "learned": 1,
      "videos": 155,
      "wrote": true,
-     "played": 4
+     "played": 4,
+     "entry": "/blog/daily-2026-12-03/"
     },
     {
      "n": 4,
@@ -4512,7 +4921,8 @@
      "learned": 3,
      "videos": 53,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-12-05/"
     },
     {
      "n": 6,
@@ -4533,7 +4943,8 @@
      "learned": 1,
      "videos": 80,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-12-08/"
     },
     {
      "n": 9,
@@ -4554,7 +4965,8 @@
      "learned": 2,
      "videos": 39,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-12-11/"
     },
     {
      "n": 12,
@@ -4568,7 +4980,8 @@
      "learned": 4,
      "videos": 13,
      "wrote": true,
-     "played": 1
+     "played": 1,
+     "entry": "/blog/daily-2026-12-13/"
     },
     {
      "n": 14,
@@ -4596,7 +5009,8 @@
      "learned": 3,
      "videos": 23,
      "wrote": true,
-     "played": 1
+     "played": 1,
+     "entry": "/blog/daily-2026-12-17/"
     },
     {
      "n": 18,
@@ -4610,14 +5024,16 @@
      "learned": 2,
      "videos": 17,
      "wrote": true,
-     "played": 1
+     "played": 1,
+     "entry": "/blog/daily-2026-12-19/"
     },
     {
      "n": 20,
      "learned": 1,
      "videos": 15,
      "wrote": true,
-     "played": 1
+     "played": 1,
+     "entry": "/blog/daily-2026-12-20/"
     },
     {
      "n": 21,
@@ -4631,28 +5047,32 @@
      "learned": 3,
      "videos": 14,
      "wrote": true,
-     "played": 1
+     "played": 1,
+     "entry": "/blog/daily-2026-12-22/"
     },
     {
      "n": 23,
      "learned": 2,
      "videos": 38,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-12-23/"
     },
     {
      "n": 24,
      "learned": 1,
      "videos": 25,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-12-24/"
     },
     {
      "n": 25,
      "learned": 2,
      "videos": 35,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-12-25/"
     },
     {
      "n": 26,
@@ -4666,14 +5086,16 @@
      "learned": 0,
      "videos": 42,
      "wrote": true,
-     "played": 2
+     "played": 2,
+     "entry": "/blog/daily-2026-12-27/"
     },
     {
      "n": 28,
      "learned": 3,
      "videos": 58,
      "wrote": true,
-     "played": 3
+     "played": 3,
+     "entry": "/blog/daily-2026-12-28/"
     },
     {
      "n": 29,
@@ -4700,35 +5122,41 @@
    "events": [
     {
      "day": "3",
-     "text": "117 songs by Yutaka Yamada in one day."
+     "text": "117 songs by <a href=\"https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w\" target=\"_blank\" rel=\"noopener\">Yutaka Yamada</a> in one day.",
+     "entry": "/blog/daily-2026-12-03/"
     },
     {
      "day": "8",
-     "text": "Finished Alice in Borderland season 2 again, this time with Japanese subtitles."
+     "text": "Finished <a href=\"https://en.wikipedia.org/wiki/Alice_in_Borderland_(TV_series)\" target=\"_blank\" rel=\"noopener\">Alice in Borderland</a> season 2 again, this time with Japanese subtitles.",
+     "entry": "/blog/daily-2026-12-08/"
     },
     {
      "day": "10",
-     "text": "Finished WaniKani level 29. Level 30 is halfway."
+     "text": "Finished <a href=\"https://www.wanikani.com/level/29\" target=\"_blank\" rel=\"noopener\">WaniKani level 29</a>. <a href=\"https://www.wanikani.com/level/30\" target=\"_blank\" rel=\"noopener\">Level 30</a> is halfway."
     },
     {
      "day": "11",
-     "text": "Named the day Rebirth Day. Started Mare, one episode at a time."
+     "text": "Named the day Rebirth Day. Started <a href=\"https://en.wikipedia.org/wiki/Mare_(TV_series)\" target=\"_blank\" rel=\"noopener\">Mare</a>, one episode at a time.",
+     "entry": "/blog/daily-2026-12-11/"
     },
     {
      "day": "21",
-     "text": "WaniKani level 31."
+     "text": "<a href=\"https://www.wanikani.com/level/31\" target=\"_blank\" rel=\"noopener\">WaniKani level 31</a>."
     },
     {
      "day": "22",
-     "text": "Two voice logs in one day. Rebuilt a song from Mare that was never released."
+     "text": "<a href=\"/blog/daily-2026-12-22-2/\">Two voice logs</a> in one day. <a href=\"https://www.youtube.com/watch?v=QgVzlSDGQ_8\" target=\"_blank\" rel=\"noopener\">Rebuilt a song</a> from <a href=\"https://en.wikipedia.org/wiki/Mare_(TV_series)\" target=\"_blank\" rel=\"noopener\">Mare</a> that was never released.",
+     "entry": "/blog/daily-2026-12-22/"
     },
     {
      "day": "24",
-     "text": "Collected my degree. Met an old friend. Recorded 6,608 words."
+     "text": "Collected my degree. Met an old friend. Recorded 6,608 words.",
+     "entry": "/blog/daily-2026-12-24/"
     },
     {
      "day": "27",
-     "text": "Rebuilt this site as the places of Blade Runner 2049."
+     "text": "Rebuilt this site as the places of <a href=\"https://en.wikipedia.org/wiki/Blade_Runner_2049\" target=\"_blank\" rel=\"noopener\">Blade Runner 2049</a>.",
+     "entry": "/blog/daily-2026-12-27/"
     },
     {
      "day": "31",
@@ -4754,41 +5182,49 @@
     {
      "name": "Yutaka Yamada",
      "count": 358,
+     "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 100
     },
     {
      "name": "Hiroyuki Sawano",
      "count": 36,
+     "url": "https://www.youtube.com/channel/UCbJM_Y06iuUOl3hVPqYcvng",
      "part": 10
     },
     {
      "name": "Signalis soundtrack",
      "count": 12,
+     "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 3
     },
     {
      "name": "Catherine Moan",
      "count": 11,
+     "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
      "part": 3
     },
     {
      "name": "NieR soundtrack",
      "count": 9,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 3
     },
     {
      "name": "Universe Nekoko",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UC-NIZ7gKLKIw-gX4eiafNWQ",
      "part": 1
     },
     {
      "name": "Lofi and ambient mixes",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 1
     },
     {
      "name": "tiny yawn",
      "count": 3,
+     "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 1
     }
    ],
@@ -4797,48 +5233,64 @@
      "name": "Kyuma Theme",
      "by": "Alice in Borderland",
      "count": 10,
+     "url": "https://www.youtube.com/watch?v=g8obfTSfsa4",
+     "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 100
     },
     {
      "name": "YOUR SMILE",
      "by": "Yutaka Yamada",
      "count": 8,
+     "url": "https://www.youtube.com/watch?v=1GLijtnuo9I",
+     "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 80
     },
     {
      "name": "BEYOND THE MIST",
      "by": "Yutaka Yamada",
      "count": 8,
+     "url": "https://www.youtube.com/watch?v=sv0L00x_ffI",
+     "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 80
     },
     {
      "name": "SOULBOUND",
      "by": "Yutaka Yamada",
      "count": 8,
+     "url": "https://www.youtube.com/watch?v=uGvHCg-uVmQ",
+     "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 80
     },
     {
      "name": "Grey to Blue",
      "by": "Mare",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=Ki7g_P6TxKU",
+     "home": "https://en.wikipedia.org/wiki/Mare_(TV_series)",
      "part": 70
     },
     {
      "name": "PF Yume",
      "by": "Mare, my own remake",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=QgVzlSDGQ_8",
+     "home": "https://en.wikipedia.org/wiki/Mare_(TV_series)",
      "part": 70
     },
     {
      "name": "THE LOOKING GLASS",
      "by": "Yutaka Yamada",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=PeCZVnGDsZ4",
+     "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 70
     },
     {
      "name": "ETERNITY OF REALITY",
      "by": "Yutaka Yamada",
      "count": 7,
+     "url": "https://www.youtube.com/watch?v=LI3698syVHg",
+     "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 70
     }
    ],
@@ -4846,41 +5298,49 @@
     {
      "name": "Joe Bartolozzi",
      "count": 60,
+     "url": "https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg",
      "part": 100
     },
     {
      "name": "The Fisher-Zhangs in China",
      "count": 40,
+     "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
      "part": 67
     },
     {
      "name": "Chixk",
      "count": 30,
+     "url": "https://www.youtube.com/channel/UCJ-EIs5pH7ZMA3pMjEAbqyQ",
      "part": 50
     },
     {
      "name": "Netflix Japan",
      "count": 25,
+     "url": "https://www.youtube.com/channel/UCv2ejD5B1xOYtGB2cf80B8g",
      "part": 42
     },
     {
      "name": "ScoopCast",
      "count": 20,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
      "part": 33
     },
     {
      "name": "Ludwin",
      "count": 18,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
      "part": 30
     },
     {
      "name": "Ludwig",
      "count": 16,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 27
     },
     {
      "name": "シネマトゥデイ",
      "count": 15,
+     "url": "https://www.youtube.com/channel/UCRxDTCmIjgli-Xgh2KPE9dA",
      "part": 25
     }
    ],
@@ -4889,7 +5349,8 @@
     "day": 3,
     "videos": 155
    },
-   "written": 15
+   "written": 15,
+   "source": "/blog/daily-2026-12-22/"
   }
  ],
  "total": {
@@ -5683,76 +6144,91 @@
   {
    "name": "Hitsujibungaku",
    "count": 669,
+   "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
    "part": 100
   },
   {
    "name": "Yutaka Yamada",
    "count": 385,
+   "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
    "part": 58
   },
   {
    "name": "Lofi and ambient mixes",
    "count": 347,
+   "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
    "part": 52
   },
   {
    "name": "Signalis soundtrack",
    "count": 324,
+   "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
    "part": 48
   },
   {
    "name": "tiny yawn",
    "count": 219,
+   "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
    "part": 33
   },
   {
    "name": "NieR soundtrack",
    "count": 183,
+   "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
    "part": 27
   },
   {
    "name": "toe",
    "count": 107,
+   "url": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
    "part": 16
   },
   {
    "name": "Primer",
    "count": 105,
+   "url": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
    "part": 16
   },
   {
    "name": "Catherine Moan",
    "count": 70,
+   "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
    "part": 10
   },
   {
    "name": "haruka nakamura",
    "count": 64,
+   "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
    "part": 10
   },
   {
    "name": "Daughter",
    "count": 58,
+   "url": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
    "part": 9
   },
   {
    "name": "Yume 2kki soundtrack",
    "count": 53,
+   "url": "https://www.youtube.com/channel/UCdY7cc_p2GZi1YxLvZ-F8jA",
    "part": 8
   },
   {
    "name": "n-buna / Yorushika",
    "count": 41,
+   "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
    "part": 6
   },
   {
    "name": "Hiroyuki Sawano",
    "count": 40,
+   "url": "https://www.youtube.com/channel/UCbJM_Y06iuUOl3hVPqYcvng",
    "part": 6
   },
   {
    "name": "終日柄",
    "count": 40,
+   "url": "https://www.youtube.com/channel/UCgCTsL9G4uTjzATNY2A0l0Q",
    "part": 6
   }
  ],
@@ -5760,76 +6236,91 @@
   {
    "name": "Ludwig",
    "count": 565,
+   "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
    "part": 100
   },
   {
    "name": "The PrimeTime",
    "count": 538,
+   "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
    "part": 95
   },
   {
    "name": "Joe Bartolozzi",
    "count": 412,
+   "url": "https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg",
    "part": 73
   },
   {
    "name": "The Fisher-Zhangs in China",
    "count": 262,
+   "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
    "part": 46
   },
   {
    "name": "ScoopCast",
    "count": 240,
+   "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
    "part": 42
   },
   {
    "name": "Asmongold TV",
    "count": 235,
+   "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
    "part": 42
   },
   {
    "name": "Ludwin",
    "count": 221,
+   "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
    "part": 39
   },
   {
    "name": "Theo - t3․gg",
    "count": 199,
+   "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
    "part": 35
   },
   {
    "name": "Big A",
    "count": 188,
+   "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
    "part": 33
   },
   {
    "name": "The Rest Is Science",
    "count": 184,
+   "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
    "part": 33
   },
   {
    "name": "Tanuki",
    "count": 181,
+   "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
    "part": 32
   },
   {
    "name": "ConnorClips",
    "count": 179,
+   "url": "https://www.youtube.com/channel/UCUc69bOG6m-ujSkI8KWSQoA",
    "part": 32
   },
   {
    "name": "Tokyo Sims",
    "count": 165,
+   "url": "https://www.youtube.com/channel/UC1OladBAODagynp3m5gYRLw",
    "part": 29
   },
   {
    "name": "Joey Bizinger",
    "count": 121,
+   "url": "https://www.youtube.com/channel/UCxgJZxXviSbPbEMrsO6DpuQ",
    "part": 21
   },
   {
    "name": "HealthyGamerGG",
    "count": 117,
+   "url": "https://www.youtube.com/channel/UClHVl2N3jPEbkNJVx-ItQIQ",
    "part": 21
   }
  ],
@@ -5838,90 +6329,120 @@
    "name": "Goodbye",
    "by": "toe",
    "count": 48,
+   "url": "https://www.youtube.com/watch?v=e1pZIfretEs",
+   "home": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
    "part": 100
   },
   {
    "name": "Rituals",
    "by": "Signalis",
    "count": 46,
+   "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
+   "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
    "part": 96
   },
   {
    "name": "3000 Cycles",
    "by": "Signalis",
    "count": 40,
+   "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
+   "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
    "part": 83
   },
   {
    "name": "Train Ride",
    "by": "Signalis",
    "count": 38,
+   "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
+   "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
    "part": 79
   },
   {
    "name": "Fortress of Lies",
    "by": "NieR: Automata",
    "count": 27,
+   "url": "https://www.youtube.com/watch?v=xKrNDV4yG6Q",
+   "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
    "part": 56
   },
   {
    "name": "Die Toteninsel",
    "by": "Signalis",
    "count": 26,
+   "url": "https://www.youtube.com/watch?v=zLQ6Qv393mw",
+   "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
    "part": 54
   },
   {
    "name": "Plastic Love",
    "by": "Mariya Takeuchi",
    "count": 24,
+   "url": "https://www.youtube.com/watch?v=WpQCCB0Lpik",
+   "home": "https://www.youtube.com/channel/UCFCHKsT1ZY2aLUAbWW1lJGA",
    "part": 50
   },
   {
    "name": "花筏",
    "by": "tiny yawn",
    "count": 21,
+   "url": "https://www.youtube.com/watch?v=hH7VWQRbyxo",
+   "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
    "part": 44
   },
   {
    "name": "ルート225",
    "by": "cephalo",
    "count": 20,
+   "url": "https://www.youtube.com/watch?v=5HQoswdE6iU",
+   "home": "https://www.youtube.com/channel/UC5FNz6ermSBVrz7k8ozeVSQ",
    "part": 42
   },
   {
    "name": "Step",
    "by": "Hitsujibungaku",
    "count": 20,
+   "url": "https://www.youtube.com/watch?v=Vo5RnZszs_g",
+   "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
    "part": 42
   },
   {
    "name": "YOUTH",
    "by": "tiny yawn",
    "count": 19,
+   "url": "https://www.youtube.com/watch?v=g3NXFtx8cig",
+   "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
    "part": 40
   },
   {
    "name": "Ariane’s Theme",
    "by": "Signalis",
    "count": 19,
+   "url": "https://www.youtube.com/watch?v=M7WnNzEWHvM",
+   "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
    "part": 40
   },
   {
    "name": "No Magic",
    "by": "Catherine Moan",
    "count": 18,
+   "url": "https://www.youtube.com/watch?v=7hEKYvJvPOg",
+   "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
    "part": 38
   },
   {
    "name": "lofi hip hop radio",
    "by": "mix",
    "count": 18,
+   "url": "https://www.youtube.com/watch?v=X4VbdwhkE10",
+   "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
    "part": 38
   },
   {
    "name": "青い、濃い、橙色の日",
    "by": "MASS OF THE FERMENTING DREGS",
    "count": 18,
+   "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
+   "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
    "part": 38
   }
  ]
