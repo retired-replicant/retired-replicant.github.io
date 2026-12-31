@@ -51,7 +51,9 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .rank small { display: block; font-size: 1rem; color: var(--quiet); }
   .rank b { font: 400 1.25rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
 
-  .full :is(.kanji, .day, .events b, .table) a { text-decoration-color: transparent; }
+  .full a { text-decoration: none; }
+  .full :is(.events span, .records, cite) a, .full .play { color: var(--accent); }
+  .full :is(.events span, .records, cite) a:hover, .full .play:hover { color: var(--ink); }
   .day a { display: block; height: 100%; }
   .kanji { font: 400 clamp(1.75rem, 3.6vw, 3.25rem)/1.25 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; letter-spacing: .08em; line-break: anywhere; word-break: break-all; }
   .full blockquote { margin: 0; font: 300 clamp(2rem, 5.5vw, 5rem)/1.12 var(--display); text-wrap: balance; }

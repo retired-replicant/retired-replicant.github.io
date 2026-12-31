@@ -62,7 +62,9 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .days .months { margin-top: .5rem; }
 
   .band { display: grid; gap: 1.25rem; }
-  .band p a { text-decoration-color: transparent; }
+  .beat a { text-decoration: none; }
+  .beat .aside a { color: var(--accent); }
+  .beat .aside a:hover { color: var(--ink); }
   .band p { margin: 0; font: 300 min(15cqw, 17cqh)/1 var(--display), sans-serif; letter-spacing: .02em; color: var(--accent); }
   .now .band p { animation: appear 1.6s .5s both; }
   .plays { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(.2rem, .8cqw, .75rem); align-items: end; height: min(27cqh, 15rem); font-size: 1rem; line-height: 1.4; text-align: center; font-variant-numeric: tabular-nums; }
