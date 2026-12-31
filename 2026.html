@@ -2,7 +2,7 @@
 layout: base
 title: "2026"
 permalink: /2026/
-ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
+ost: "https://www.youtube.com/watch?v=WpQCCB0Lpik"
 ---
 {%- assign year = site.data.year2026 -%}
 {%- assign letters = "M,T,W,T,F,S,S" | split: "," -%}
@@ -22,6 +22,9 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .full .blue .scene { background: linear-gradient(105deg, rgb(10 23 48 / .6), rgb(10 23 48 / .1) 70%), linear-gradient(#4a8fe6, #1c4f9c 55%, #0a1730), url('{{ "/assets/art/snow.webp" | relative_url }}') 62% 100% / cover; background-blend-mode: normal, multiply, normal; }
   .scene :is(h1, h2) { font-size: clamp(4.5rem, 17vw, 17rem); font-weight: 300; line-height: .85; letter-spacing: -.04em; margin-left: -.04em; }
   .scene p { max-width: 16em; font: 300 clamp(1.75rem, 4.2vw, 3.5rem)/1.15 var(--display); text-wrap: balance; }
+  .top-song { display: inline-block; margin-top: 1.75rem; font: 400 1.375rem/1.35 var(--display); }
+  .top-song:hover { color: inherit; opacity: .75; }
+  .top-song small { display: block; font-size: 1.0625rem; }
   .full .haze .scene p { color: #fbe6c6; }
 
   .facts { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3.5rem, 7vw, 6rem) clamp(2rem, 4vw, 4rem); max-width: 96rem; padding: clamp(3.5rem, 8vw, 7rem) var(--gutter); }
@@ -83,10 +86,15 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 
 <div class="full">
   {% for month in year.months %}
-  <section class="{{ month.place }}" id="{{ month.id }}" aria-labelledby="{{ month.id }}-name">
+  {%- assign songs = month.songs | where_exp: "song", "song.by != 'mix'" -%}
+  {%- assign top = songs.first %}
+  <section class="{{ month.place }}" id="{{ month.id }}" data-song="{{ top.url | split: 'v=' | last }}" aria-labelledby="{{ month.id }}-name">
     <div class="scene">
       {% if forloop.first %}<h1 id="{{ month.id }}-name">{{ month.name }}</h1>{% else %}<h2 id="{{ month.id }}-name">{{ month.name }}</h2>{% endif %}
-      <p>{{ month.headline }}</p>
+      <div>
+        <p>{{ month.headline }}</p>
+        <a class="top-song" href="{{ top.url }}" target="_blank" rel="noopener"><small>My most played song of {{ month.name }}</small>{{ top.name }}, {{ top.by }}</a>
+      </div>
     </div>
     <div class="facts">
       <div class="events wide">
@@ -181,7 +189,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   </section>
   {% endfor %}
 
-  <section class="blue" id="year" aria-labelledby="year-name">
+  <section class="blue" id="year" data-song="Ki7g_P6TxKU" aria-labelledby="year-name">
     <div class="scene">
       <h2 id="year-name">2026</h2>
       <p>The whole year, from grey to blue.</p>
@@ -246,14 +254,18 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 </div>
 
 <script>
-  // The bar shows the month on the screen, in the colours of its place
+  // The bar shows the month on the screen, in the colours of its place. The music of the page is the top song of that month.
   (() => {
+    let timer;
     const jump = document.querySelector('.jump');
     const seen = new IntersectionObserver((entries) => {
       for (const { isIntersecting, target } of entries) {
         if (!isIntersecting) continue;
         jump.className = `jump ${target.className}`;
         for (const link of jump.children) link.toggleAttribute('aria-current', link.hash === `#${target.id}`);
+        // A quick scroll past a month does not start its song
+        clearTimeout(timer);
+        timer = setTimeout(() => { if (target.isConnected) document.querySelector('.sound').dataset.video = target.dataset.song; }, 800);
       }
     }, { rootMargin: '-50% 0px' });
     document.querySelectorAll('.full > section').forEach((section) => seen.observe(section));

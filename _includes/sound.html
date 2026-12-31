@@ -173,7 +173,9 @@
       play();
     };
     tune();
-    new MutationObserver(tune).observe(document.body, { attributeFilter: ['class'] });
+    const watch = new MutationObserver(tune);
+    watch.observe(document.body, { attributeFilter: ['class'] });
+    watch.observe(box, { attributeFilter: ['data-video'] }); // The 2026 page has a song for each month
 
     // Puts another page of the site into this one, so the player is never reloaded. If that fails, the browser opens the page.
     let here = location.pathname;
