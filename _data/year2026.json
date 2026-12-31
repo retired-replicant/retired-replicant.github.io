@@ -1,0 +1,5086 @@
+{
+ "months": [
+  {
+   "id": "january",
+   "name": "January",
+   "place": "haze",
+   "headline": "Hopeful, anxious, and awake past midnight.",
+   "quote": "It would be better if I am able to stay hopeful for long enough.",
+   "quoted": "1 January",
+   "start": 4,
+   "days": [
+    {
+     "n": 1,
+     "learned": 1,
+     "watched": 71,
+     "videos": 205,
+     "wrote": true
+    },
+    {
+     "n": 2,
+     "learned": 0,
+     "watched": 25,
+     "videos": 73,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 2,
+     "watched": 29,
+     "videos": 83,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 65,
+     "videos": 187,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 56,
+     "videos": 162,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 1,
+     "watched": 28,
+     "videos": 80,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 2,
+     "watched": 45,
+     "videos": 130,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 1,
+     "watched": 1,
+     "videos": 2,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 0,
+     "watched": 2,
+     "videos": 7,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 3,
+     "watched": 52,
+     "videos": 149,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 2,
+     "watched": 65,
+     "videos": 188,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 2,
+     "watched": 98,
+     "videos": 284,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 2,
+     "watched": 68,
+     "videos": 197,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 2,
+     "watched": 68,
+     "videos": 196,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 2,
+     "watched": 53,
+     "videos": 153,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 2,
+     "watched": 63,
+     "videos": 182,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 2,
+     "watched": 51,
+     "videos": 146,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 4,
+     "watched": 43,
+     "videos": 123,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 0,
+     "watched": 27,
+     "videos": 78,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 3,
+     "watched": 1,
+     "videos": 2,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 2,
+     "watched": 48,
+     "videos": 138,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 2,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 3,
+     "watched": 8,
+     "videos": 24,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 1,
+     "watched": 98,
+     "videos": 284,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 2,
+     "watched": 55,
+     "videos": 159,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 3,
+     "watched": 80,
+     "videos": 232,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 2,
+     "watched": 22,
+     "videos": 63,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 3,
+     "watched": 33,
+     "videos": 95,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 0,
+     "watched": 28,
+     "videos": 81,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 2,
+     "watched": 51,
+     "videos": 148,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 0,
+     "watched": 56,
+     "videos": 161,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "1",
+     "text": "The first song of the year, at 00:51: Tasogare no BAY CITY by Junko Yagami."
+    },
+    {
+     "day": "1",
+     "text": "The first entry: “hopeful yet anxious”."
+    },
+    {
+     "day": "4",
+     "text": "WaniKani level 12."
+    },
+    {
+     "day": "5",
+     "text": "First listen to tiny yawn. They became one of the bands of the year."
+    },
+    {
+     "day": "10",
+     "text": "Back into Expedition 33. Two days later I watched 36 videos about it in one day."
+    },
+    {
+     "day": "20",
+     "text": "WaniKani level 13."
+    }
+   ],
+   "stats": {
+    "videos": 4049,
+    "songs": 315,
+    "messages": 6,
+    "comments": 94,
+    "tasks": 30,
+    "entries": 1,
+    "words": 40,
+    "kanji": 74,
+    "vocabulary": 269,
+    "burned": 80,
+    "late": 413,
+    "japanese": 26,
+    "making": 15
+   },
+   "artists": [
+    {
+     "name": "tiny yawn",
+     "count": 65,
+     "part": 100
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 40,
+     "part": 62
+    },
+    {
+     "name": "haruka nakamura",
+     "count": 19,
+     "part": 29
+    },
+    {
+     "name": "Mariya Takeuchi",
+     "count": 17,
+     "part": 26
+    },
+    {
+     "name": "nectry",
+     "count": 14,
+     "part": 22
+    }
+   ],
+   "songs": [
+    {
+     "name": "Plastic Love (live)",
+     "by": "Mariya Takeuchi",
+     "count": 14
+    },
+    {
+     "name": "how i got home",
+     "by": "nectry & dvw logic",
+     "count": 13
+    },
+    {
+     "name": "ゆらゆら",
+     "by": "YeYe",
+     "count": 10
+    },
+    {
+     "name": "花筏",
+     "by": "tiny yawn",
+     "count": 8
+    },
+    {
+     "name": "Rituals (Vineta)",
+     "by": "Signalis",
+     "count": 7
+    }
+   ],
+   "channels": [
+    {
+     "name": "Tokyo Sims",
+     "count": 82,
+     "part": 100
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 67,
+     "part": 82
+    },
+    {
+     "name": "Ludwig",
+     "count": 62,
+     "part": 76
+    },
+    {
+     "name": "TraxNYC Diamond Jewelry",
+     "count": 60,
+     "part": 73
+    },
+    {
+     "name": "Sambucha",
+     "count": 53,
+     "part": 65
+    }
+   ],
+   "kanji": "拾波神追共秒育昔良戦流待意彼島消倍息根動商疲階寒族員深童都章暑第庭湯歯温登植着期悪港祭泉短僕合野勉旅球俺暗整様問想橋士標緑詩練銀館題鏡然選賞皆殺疑料"
+  },
+  {
+   "id": "february",
+   "name": "February",
+   "place": "neon",
+   "headline": "A work app went out, and a band came in.",
+   "quote": "",
+   "quoted": "",
+   "start": 7,
+   "days": [
+    {
+     "n": 1,
+     "learned": 3,
+     "watched": 94,
+     "videos": 271,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 1,
+     "watched": 46,
+     "videos": 134,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 4,
+     "watched": 54,
+     "videos": 157,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 52,
+     "videos": 150,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 46,
+     "videos": 134,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 2,
+     "watched": 65,
+     "videos": 188,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 2,
+     "watched": 100,
+     "videos": 289,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 0,
+     "watched": 66,
+     "videos": 191,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 2,
+     "watched": 62,
+     "videos": 179,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 4,
+     "watched": 61,
+     "videos": 177,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 3,
+     "watched": 28,
+     "videos": 81,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 1,
+     "watched": 71,
+     "videos": 204,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 0,
+     "watched": 18,
+     "videos": 53,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 1,
+     "watched": 51,
+     "videos": 148,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 3,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 1,
+     "watched": 40,
+     "videos": 115,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 3,
+     "watched": 2,
+     "videos": 5,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 2,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 1,
+     "watched": 6,
+     "videos": 17,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 0,
+     "watched": 6,
+     "videos": 16,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 2,
+     "watched": 23,
+     "videos": 66,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 2,
+     "watched": 23,
+     "videos": 67,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 0,
+     "watched": 31,
+     "videos": 89,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 3,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 3,
+     "watched": 39,
+     "videos": 113,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 2,
+     "watched": 40,
+     "videos": 115,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 2,
+     "watched": 58,
+     "videos": 169,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 0,
+     "watched": 28,
+     "videos": 81,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "1",
+     "text": "Sent a work app to the App Store."
+    },
+    {
+     "day": "1",
+     "text": "Found the band 終日柄. “Node” was the song of the month."
+    },
+    {
+     "day": "3",
+     "text": "WaniKani level 14."
+    },
+    {
+     "day": "7",
+     "text": "289 videos in one day, the most of the year."
+    },
+    {
+     "day": "11",
+     "text": "A live video of Hitsujibungaku at 22:06. I knew them already, but this time they stayed."
+    },
+    {
+     "day": "18",
+     "text": "WaniKani level 15."
+    },
+    {
+     "day": "27",
+     "text": "A long day of Signalis music."
+    }
+   ],
+   "stats": {
+    "videos": 3344,
+    "songs": 227,
+    "messages": 9,
+    "comments": 102,
+    "tasks": 55,
+    "entries": 0,
+    "words": 0,
+    "kanji": 56,
+    "vocabulary": 216,
+    "burned": 222,
+    "late": 290,
+    "japanese": 23,
+    "making": 10
+   },
+   "artists": [
+    {
+     "name": "tiny yawn",
+     "count": 42,
+     "part": 100
+    },
+    {
+     "name": "終日柄",
+     "count": 36,
+     "part": 86
+    },
+    {
+     "name": "Hitsujibungaku",
+     "count": 26,
+     "part": 62
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 19,
+     "part": 45
+    },
+    {
+     "name": "Laura day romance",
+     "count": 16,
+     "part": 38
+    }
+   ],
+   "songs": [
+    {
+     "name": "Node",
+     "by": "終日柄",
+     "count": 16
+    },
+    {
+     "name": "春が降る",
+     "by": "終日柄",
+     "count": 14
+    },
+    {
+     "name": "Rituals (Vineta)",
+     "by": "Signalis",
+     "count": 11
+    },
+    {
+     "name": "ルート225",
+     "by": "cephalo",
+     "count": 9
+    },
+    {
+     "name": "花筏",
+     "by": "tiny yawn",
+     "count": 7
+    }
+   ],
+   "channels": [
+    {
+     "name": "Ludwig",
+     "count": 89,
+     "part": 100
+    },
+    {
+     "name": "Matt Shoe Vlogs",
+     "count": 71,
+     "part": 80
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 70,
+     "part": 79
+    },
+    {
+     "name": "AsamaPOV",
+     "count": 54,
+     "part": 61
+    },
+    {
+     "name": "Tokyo Sims",
+     "count": 52,
+     "part": 58
+    }
+   ],
+   "kanji": "熱輪感缶駅器億養謝課情宿協卒参苺例束望周希念季折固芸完基願性格能頑妥狼約的骨残囲雰松井閉材寺春晴昼岩秋式匹信列舐"
+  },
+  {
+   "id": "march",
+   "name": "March",
+   "place": "gold",
+   "headline": "I found my words again. Then Shogun took them.",
+   "quote": "My fence also gets built again.",
+   "quoted": "31 March",
+   "start": 7,
+   "days": [
+    {
+     "n": 1,
+     "learned": 1,
+     "watched": 34,
+     "videos": 98,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 4,
+     "watched": 40,
+     "videos": 115,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 2,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 4,
+     "watched": 16,
+     "videos": 47,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 87,
+     "videos": 251,
+     "wrote": true
+    },
+    {
+     "n": 6,
+     "learned": 2,
+     "watched": 27,
+     "videos": 78,
+     "wrote": true
+    },
+    {
+     "n": 7,
+     "learned": 2,
+     "watched": 26,
+     "videos": 74,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 4,
+     "watched": 27,
+     "videos": 77,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 0,
+     "watched": 32,
+     "videos": 93,
+     "wrote": true
+    },
+    {
+     "n": 10,
+     "learned": 2,
+     "watched": 29,
+     "videos": 84,
+     "wrote": true
+    },
+    {
+     "n": 11,
+     "learned": 4,
+     "watched": 11,
+     "videos": 33,
+     "wrote": true
+    },
+    {
+     "n": 12,
+     "learned": 3,
+     "watched": 21,
+     "videos": 62,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 3,
+     "watched": 17,
+     "videos": 48,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 2,
+     "watched": 33,
+     "videos": 95,
+     "wrote": true
+    },
+    {
+     "n": 15,
+     "learned": 0,
+     "watched": 12,
+     "videos": 34,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 3,
+     "watched": 18,
+     "videos": 53,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 2,
+     "watched": 19,
+     "videos": 56,
+     "wrote": true
+    },
+    {
+     "n": 18,
+     "learned": 0,
+     "watched": 18,
+     "videos": 52,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 4,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 2,
+     "watched": 33,
+     "videos": 95,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 1,
+     "watched": 14,
+     "videos": 41,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 3,
+     "watched": 32,
+     "videos": 92,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 0,
+     "watched": 25,
+     "videos": 73,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 4,
+     "watched": 21,
+     "videos": 60,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 2,
+     "watched": 34,
+     "videos": 99,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 0,
+     "watched": 38,
+     "videos": 111,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 3,
+     "watched": 32,
+     "videos": 92,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 0,
+     "watched": 11,
+     "videos": 33,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 4,
+     "watched": 39,
+     "videos": 113,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 2,
+     "watched": 2,
+     "videos": 7,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 2,
+     "watched": 30,
+     "videos": 88,
+     "wrote": true
+    }
+   ],
+   "events": [
+    {
+     "day": "4",
+     "text": "WaniKani level 16."
+    },
+    {
+     "day": "5",
+     "text": "Wrote for the first time since New Year. Put a countdown on my desktop, with a button to write."
+    },
+    {
+     "day": "6",
+     "text": "300 days left. I wished for a habit of writing, and for more Japanese."
+    },
+    {
+     "day": "10",
+     "text": "The operating systems book was almost finished."
+    },
+    {
+     "day": "16",
+     "text": "WaniKani level 17. Started to write a bootloader."
+    },
+    {
+     "day": "17",
+     "text": "The soundtrack of Flavors of Youth."
+    },
+    {
+     "day": "30",
+     "text": "Finished Shogun, sick with a cold."
+    },
+    {
+     "day": "31",
+     "text": "1,142 words about it. Watched 61 videos about it on the same day."
+    }
+   ],
+   "stats": {
+    "videos": 2367,
+    "songs": 346,
+    "messages": 114,
+    "comments": 170,
+    "tasks": 53,
+    "entries": 8,
+    "words": 1824,
+    "kanji": 90,
+    "vocabulary": 279,
+    "burned": 401,
+    "late": 279,
+    "japanese": 25,
+    "making": 9
+   },
+   "artists": [
+    {
+     "name": "dreamscape (playlists)",
+     "count": 59,
+     "part": 100
+    },
+    {
+     "name": "katawara",
+     "count": 24,
+     "part": 41
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 21,
+     "part": 36
+    },
+    {
+     "name": "Hitsujibungaku",
+     "count": 20,
+     "part": 34
+    },
+    {
+     "name": "haruka nakamura",
+     "count": 14,
+     "part": 24
+    }
+   ],
+   "songs": [
+    {
+     "name": "春よ",
+     "by": "katawara",
+     "count": 8
+    },
+    {
+     "name": "Light this summer",
+     "by": "haruka nakamura",
+     "count": 4
+    },
+    {
+     "name": "Step",
+     "by": "Hitsujibungaku",
+     "count": 4
+    },
+    {
+     "name": "weakness",
+     "by": "Antent",
+     "count": 3
+    },
+    {
+     "name": "Farewell",
+     "by": "Antent",
+     "count": 3
+    }
+   ],
+   "channels": [
+    {
+     "name": "The PrimeTime",
+     "count": 87,
+     "part": 100
+    },
+    {
+     "name": "Ludwig",
+     "count": 58,
+     "part": 67
+    },
+    {
+     "name": "The Fisher-Zhangs in China",
+     "count": 52,
+     "part": 60
+    },
+    {
+     "name": "ScoopCast",
+     "count": 39,
+     "part": 45
+    },
+    {
+     "name": "ImGoochy",
+     "count": 39,
+     "part": 45
+    }
+   ],
+   "kanji": "計夫術泣単昨変司坂英区技帰毒晩飯払浅猫陽仏紀軍勇法丈福幸曜品書門真係治箱守急典険専笑関荷危存辞弁政証留阪企冒冗面浴府園遠鼻側原識塩堂兵渉底梅常敗細恋愛因干果席喜署覚詳是薬官悲無幻非"
+  },
+  {
+   "id": "april",
+   "name": "April",
+   "place": "snow",
+   "headline": "I wrote more often than in any other month, and the colours went out.",
+   "quote": "Only if there was a pocket outside of time I could create.",
+   "quoted": "1 April",
+   "start": 3,
+   "days": [
+    {
+     "n": 1,
+     "learned": 3,
+     "watched": 37,
+     "videos": 106,
+     "wrote": true
+    },
+    {
+     "n": 2,
+     "learned": 2,
+     "watched": 38,
+     "videos": 111,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 2,
+     "watched": 28,
+     "videos": 82,
+     "wrote": true
+    },
+    {
+     "n": 4,
+     "learned": 4,
+     "watched": 20,
+     "videos": 58,
+     "wrote": true
+    },
+    {
+     "n": 5,
+     "learned": 3,
+     "watched": 26,
+     "videos": 74,
+     "wrote": true
+    },
+    {
+     "n": 6,
+     "learned": 3,
+     "watched": 27,
+     "videos": 77,
+     "wrote": true
+    },
+    {
+     "n": 7,
+     "learned": 1,
+     "watched": 32,
+     "videos": 93,
+     "wrote": true
+    },
+    {
+     "n": 8,
+     "learned": 1,
+     "watched": 42,
+     "videos": 122,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 4,
+     "watched": 23,
+     "videos": 67,
+     "wrote": true
+    },
+    {
+     "n": 10,
+     "learned": 4,
+     "watched": 40,
+     "videos": 115,
+     "wrote": true
+    },
+    {
+     "n": 11,
+     "learned": 2,
+     "watched": 31,
+     "videos": 89,
+     "wrote": true
+    },
+    {
+     "n": 12,
+     "learned": 3,
+     "watched": 44,
+     "videos": 126,
+     "wrote": true
+    },
+    {
+     "n": 13,
+     "learned": 0,
+     "watched": 42,
+     "videos": 121,
+     "wrote": true
+    },
+    {
+     "n": 14,
+     "learned": 4,
+     "watched": 29,
+     "videos": 83,
+     "wrote": true
+    },
+    {
+     "n": 15,
+     "learned": 3,
+     "watched": 25,
+     "videos": 73,
+     "wrote": true
+    },
+    {
+     "n": 16,
+     "learned": 3,
+     "watched": 21,
+     "videos": 60,
+     "wrote": true
+    },
+    {
+     "n": 17,
+     "learned": 1,
+     "watched": 19,
+     "videos": 56,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 2,
+     "watched": 16,
+     "videos": 47,
+     "wrote": true
+    },
+    {
+     "n": 19,
+     "learned": 2,
+     "watched": 15,
+     "videos": 43,
+     "wrote": true
+    },
+    {
+     "n": 20,
+     "learned": 3,
+     "watched": 4,
+     "videos": 12,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 1,
+     "watched": 21,
+     "videos": 60,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 1,
+     "watched": 21,
+     "videos": 62,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 3,
+     "watched": 25,
+     "videos": 71,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 1,
+     "watched": 27,
+     "videos": 77,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 1,
+     "watched": 28,
+     "videos": 82,
+     "wrote": true
+    },
+    {
+     "n": 26,
+     "learned": 4,
+     "watched": 11,
+     "videos": 33,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 2,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 2,
+     "watched": 26,
+     "videos": 75,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 4,
+     "watched": 22,
+     "videos": 63,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 1,
+     "watched": 27,
+     "videos": 77,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "1",
+     "text": "A new song helped. Also found MASS OF THE FERMENTING DREGS."
+    },
+    {
+     "day": "3",
+     "text": "WaniKani level 18. Started to write through the day, not only at the end."
+    },
+    {
+     "day": "5",
+     "text": "“I would rate this day as 8/10.”"
+    },
+    {
+     "day": "11",
+     "text": "Sat and looked at a wall for 50 minutes. No goal."
+    },
+    {
+     "day": "12",
+     "text": "Woke at 6. Read, worked, cleaned the desk."
+    },
+    {
+     "day": "14",
+     "text": "Woke to a whole system down at 8."
+    },
+    {
+     "day": "15",
+     "text": "WaniKani level 19."
+    },
+    {
+     "day": "25",
+     "text": "“I have stopped seeing the colors in life.”"
+    },
+    {
+     "day": "26",
+     "text": "WaniKani level 20."
+    },
+    {
+     "day": "27",
+     "text": "Opened a new project: my own operating system."
+    }
+   ],
+   "stats": {
+    "videos": 2273,
+    "songs": 425,
+    "messages": 17,
+    "comments": 219,
+    "tasks": 1,
+    "entries": 17,
+    "words": 3352,
+    "kanji": 70,
+    "vocabulary": 329,
+    "burned": 369,
+    "late": 169,
+    "japanese": 29,
+    "making": 10
+   },
+   "artists": [
+    {
+     "name": "Hitsujibungaku",
+     "count": 171,
+     "part": 100
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 23,
+     "part": 13
+    },
+    {
+     "name": "MASS OF THE FERMENTING DREGS",
+     "count": 16,
+     "part": 9
+    },
+    {
+     "name": "Yuragi",
+     "count": 14,
+     "part": 8
+    },
+    {
+     "name": "tricot",
+     "count": 13,
+     "part": 8
+    }
+   ],
+   "songs": [
+    {
+     "name": "マフラー",
+     "by": "Hitsujibungaku",
+     "count": 7
+    },
+    {
+     "name": "Step",
+     "by": "Hitsujibungaku",
+     "count": 6
+    },
+    {
+     "name": "Hi No Ataru Basyo Ni Kiteyo",
+     "by": "Universe Nekoko",
+     "count": 6
+    },
+    {
+     "name": "青い、濃い、橙色の日",
+     "by": "MASS OF THE FERMENTING DREGS",
+     "count": 5
+    },
+    {
+     "name": "ミルク",
+     "by": "Hitsujibungaku",
+     "count": 5
+    }
+   ],
+   "channels": [
+    {
+     "name": "ConnorClips",
+     "count": 63,
+     "part": 100
+    },
+    {
+     "name": "Ludwig",
+     "count": 61,
+     "part": 97
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 58,
+     "part": 92
+    },
+    {
+     "name": "Asmongold TV",
+     "count": 33,
+     "part": 52
+    },
+    {
+     "name": "Theo - t3․gg",
+     "count": 31,
+     "part": 49
+    }
+   ],
+   "kanji": "結警察説劇忘繋汽可禅種告枚等達喫弓苛禁訓座類煙句飴叩喉報借焼脳胸洗許僧静芋加冊昆忙布節宇財歴易減順容舌団得改絡暴連善埋徒閥続史混乱詞履若宙笛"
+  },
+  {
+   "id": "may",
+   "name": "May",
+   "place": "farm",
+   "headline": "A hard turn at home. Then silence.",
+   "quote": "Days are just passing somehow.",
+   "quoted": "18 May",
+   "start": 5,
+   "days": [
+    {
+     "n": 1,
+     "learned": 2,
+     "watched": 17,
+     "videos": 48,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 0,
+     "watched": 54,
+     "videos": 157,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 4,
+     "watched": 27,
+     "videos": 77,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 18,
+     "videos": 52,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 3,
+     "watched": 18,
+     "videos": 51,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 0,
+     "watched": 42,
+     "videos": 121,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 2,
+     "watched": 19,
+     "videos": 56,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 2,
+     "watched": 19,
+     "videos": 56,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 2,
+     "watched": 10,
+     "videos": 28,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 2,
+     "watched": 25,
+     "videos": 73,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 3,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 2,
+     "watched": 24,
+     "videos": 68,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 3,
+     "watched": 9,
+     "videos": 25,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 0,
+     "watched": 21,
+     "videos": 60,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 4,
+     "watched": 49,
+     "videos": 142,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 2,
+     "watched": 18,
+     "videos": 51,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 2,
+     "watched": 15,
+     "videos": 44,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 2,
+     "watched": 17,
+     "videos": 49,
+     "wrote": true
+    },
+    {
+     "n": 19,
+     "learned": 3,
+     "watched": 32,
+     "videos": 92,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 1,
+     "watched": 24,
+     "videos": 70,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 3,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 2,
+     "watched": 23,
+     "videos": 67,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 2,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 3,
+     "watched": 26,
+     "videos": 75,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 1,
+     "watched": 15,
+     "videos": 42,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 4,
+     "watched": 99,
+     "videos": 285,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 2,
+     "watched": 27,
+     "videos": 77,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 1,
+     "watched": 25,
+     "videos": 73,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 4,
+     "watched": 35,
+     "videos": 102,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 3,
+     "watched": 14,
+     "videos": 41,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 3,
+     "watched": 29,
+     "videos": 83,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "3",
+     "text": "The bootloader works."
+    },
+    {
+     "day": "9",
+     "text": "WaniKani level 21."
+    },
+    {
+     "day": "18",
+     "text": "The last entry for 191 days."
+    },
+    {
+     "day": "21",
+     "text": "WaniKani level 22."
+    },
+    {
+     "day": "26",
+     "text": "285 videos in one day, with 21 songs by Kensuke Ushio."
+    }
+   ],
+   "stats": {
+    "videos": 2313,
+    "songs": 380,
+    "messages": 140,
+    "comments": 157,
+    "tasks": 4,
+    "entries": 1,
+    "words": 226,
+    "kanji": 94,
+    "vocabulary": 285,
+    "burned": 362,
+    "late": 234,
+    "japanese": 28,
+    "making": 5
+   },
+   "artists": [
+    {
+     "name": "Hitsujibungaku",
+     "count": 67,
+     "part": 100
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 32,
+     "part": 48
+    },
+    {
+     "name": "kensuke ushio",
+     "count": 24,
+     "part": 36
+    },
+    {
+     "name": "harachan",
+     "count": 20,
+     "part": 30
+    },
+    {
+     "name": "toe",
+     "count": 16,
+     "part": 24
+    }
+   ],
+   "songs": [
+    {
+     "name": "Yokohama",
+     "by": "harachan",
+     "count": 10
+    },
+    {
+     "name": "Paradise",
+     "by": "harachan",
+     "count": 9
+    },
+    {
+     "name": "Goodbye",
+     "by": "toe",
+     "count": 7
+    },
+    {
+     "name": "Sonny Boy Rhapsody",
+     "by": "Sonny Boy",
+     "count": 6
+    },
+    {
+     "name": "Going to Japan",
+     "by": "harachan & Dōgen",
+     "count": 6
+    }
+   ],
+   "channels": [
+    {
+     "name": "The PrimeTime",
+     "count": 85,
+     "part": 100
+    },
+    {
+     "name": "Ludwig",
+     "count": 73,
+     "part": 86
+    },
+    {
+     "name": "Asmongold TV",
+     "count": 26,
+     "part": 31
+    },
+    {
+     "name": "Flying Beast",
+     "count": 26,
+     "part": 31
+    },
+    {
+     "name": "Big A",
+     "count": 24,
+     "part": 28
+    }
+   ],
+   "kanji": "機難困害余個圧裕確在刺産論尾被尻械夢臭妻厚震防罪飛経嫌犯倒率災議貰餌査件権委制叶派挙総設祈任素批断省岡義際建増検済税敵責条羨務資判認価勢過脱誕置領罰降示各坊応藤観値吸策姿副提諦域更袖賀営案"
+  },
+  {
+   "id": "june",
+   "name": "June",
+   "place": "sea",
+   "headline": "I stopped writing, and talked to strangers.",
+   "quote": "Tough, somehow surviving the rainy season.",
+   "quoted": "looking back",
+   "start": 1,
+   "days": [
+    {
+     "n": 1,
+     "learned": 2,
+     "watched": 19,
+     "videos": 54,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 3,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 3,
+     "watched": 22,
+     "videos": 65,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 33,
+     "videos": 94,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 23,
+     "videos": 66,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 3,
+     "watched": 16,
+     "videos": 47,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 1,
+     "watched": 20,
+     "videos": 57,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 2,
+     "watched": 22,
+     "videos": 64,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 4,
+     "watched": 23,
+     "videos": 67,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 2,
+     "watched": 33,
+     "videos": 95,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 1,
+     "watched": 19,
+     "videos": 56,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 4,
+     "watched": 18,
+     "videos": 51,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 2,
+     "watched": 23,
+     "videos": 66,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 2,
+     "watched": 35,
+     "videos": 100,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 2,
+     "watched": 30,
+     "videos": 86,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 2,
+     "watched": 17,
+     "videos": 48,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 1,
+     "watched": 25,
+     "videos": 71,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 3,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 4,
+     "watched": 22,
+     "videos": 65,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 3,
+     "watched": 39,
+     "videos": 114,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 2,
+     "watched": 30,
+     "videos": 87,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 1,
+     "watched": 24,
+     "videos": 68,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 0,
+     "watched": 27,
+     "videos": 78,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 4,
+     "watched": 20,
+     "videos": 57,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 4,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 2,
+     "watched": 18,
+     "videos": 52,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 2,
+     "watched": 27,
+     "videos": 77,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 1,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 3,
+     "watched": 26,
+     "videos": 76,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 3,
+     "watched": 23,
+     "videos": 66,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "2",
+     "text": "WaniKani level 23. It took 10 days, one of the two fastest of the year."
+    },
+    {
+     "day": "13",
+     "text": "WaniKani level 24."
+    },
+    {
+     "day": "24",
+     "text": "WaniKani level 25, and more than 200 chat messages in one live stream."
+    },
+    {
+     "day": "30",
+     "text": "1,565 live chat messages this month. In January there were 6."
+    },
+    {
+     "day": "30",
+     "text": "Japanese on 29 of 30 days."
+    }
+   ],
+   "stats": {
+    "videos": 2002,
+    "songs": 225,
+    "messages": 1565,
+    "comments": 213,
+    "tasks": 3,
+    "entries": 0,
+    "words": 0,
+    "kanji": 86,
+    "vocabulary": 329,
+    "burned": 243,
+    "late": 111,
+    "japanese": 29,
+    "making": 9
+   },
+   "artists": [
+    {
+     "name": "Signalis soundtrack",
+     "count": 45,
+     "part": 100
+    },
+    {
+     "name": "toe",
+     "count": 42,
+     "part": 93
+    },
+    {
+     "name": "Daughter",
+     "count": 15,
+     "part": 33
+    },
+    {
+     "name": "Hitsujibungaku",
+     "count": 13,
+     "part": 29
+    },
+    {
+     "name": "backvergnuegen",
+     "count": 8,
+     "part": 18
+    }
+   ],
+   "songs": [
+    {
+     "name": "Goodbye",
+     "by": "toe",
+     "count": 11
+    },
+    {
+     "name": "Ariane’s Theme",
+     "by": "Signalis",
+     "count": 10
+    },
+    {
+     "name": "LONELINESS WILL SHINE",
+     "by": "toe",
+     "count": 9
+    },
+    {
+     "name": "Die Toteninsel",
+     "by": "Signalis",
+     "count": 6
+    },
+    {
+     "name": "Train Ride",
+     "by": "Signalis",
+     "count": 5
+    }
+   ],
+   "channels": [
+    {
+     "name": "The PrimeTime",
+     "count": 68,
+     "part": 100
+    },
+    {
+     "name": "Asmongold TV",
+     "count": 59,
+     "part": 87
+    },
+    {
+     "name": "Ludwig",
+     "count": 50,
+     "part": 74
+    },
+    {
+     "name": "The Rest Is Science",
+     "count": 41,
+     "part": 60
+    },
+    {
+     "name": "VISHisLive",
+     "count": 38,
+     "part": 56
+    }
+   ],
+   "kanji": "費援寝統宮築衣評態状痒割崎紫裁職護師則演律準優沢看備張宅乳呼施現贅棚収城秀俳停導革鬼幹痛突肩届腹審管腰腕層狭規環型差触境庁祝載視質武供述株展販製額輸担燃違量渡訴況与含景票涼"
+  },
+  {
+   "id": "july",
+   "name": "July",
+   "place": "gold",
+   "headline": "The lessons stopped too.",
+   "quote": "",
+   "quoted": "",
+   "start": 3,
+   "days": [
+    {
+     "n": 1,
+     "learned": 1,
+     "watched": 26,
+     "videos": 74,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 1,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 1,
+     "watched": 9,
+     "videos": 25,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 20,
+     "videos": 57,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 33,
+     "videos": 96,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 3,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 2,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 2,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 3,
+     "watched": 60,
+     "videos": 173,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 3,
+     "watched": 24,
+     "videos": 69,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 3,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 0,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 3,
+     "watched": 10,
+     "videos": 30,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 0,
+     "watched": 21,
+     "videos": 62,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 2,
+     "watched": 25,
+     "videos": 71,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 2,
+     "watched": 21,
+     "videos": 61,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 0,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 0,
+     "watched": 19,
+     "videos": 54,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 0,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 0,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 0,
+     "watched": 19,
+     "videos": 54,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 0,
+     "watched": 22,
+     "videos": 64,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 0,
+     "watched": 21,
+     "videos": 62,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 0,
+     "watched": 22,
+     "videos": 63,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 0,
+     "watched": 22,
+     "videos": 65,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 0,
+     "watched": 16,
+     "videos": 45,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 0,
+     "watched": 23,
+     "videos": 67,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 0,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 0,
+     "watched": 25,
+     "videos": 73,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 0,
+     "watched": 31,
+     "videos": 91,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 0,
+     "watched": 13,
+     "videos": 39,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "6",
+     "text": "Call of Silence, sung by SennaRin."
+    },
+    {
+     "day": "13",
+     "text": "WaniKani level 26, and the last new lessons until October. I would stay on it for 97 days."
+    },
+    {
+     "day": "16",
+     "text": "Fifteen songs by Ichiko Aoba."
+    },
+    {
+     "day": "31",
+     "text": "Another 1,061 messages to strangers."
+    }
+   ],
+   "stats": {
+    "videos": 1836,
+    "songs": 177,
+    "messages": 1061,
+    "comments": 211,
+    "tasks": 1,
+    "entries": 0,
+    "words": 0,
+    "kanji": 29,
+    "vocabulary": 122,
+    "burned": 174,
+    "late": 169,
+    "japanese": 14,
+    "making": 8
+   },
+   "artists": [
+    {
+     "name": "Ichiko Aoba",
+     "count": 15,
+     "part": 100
+    },
+    {
+     "name": "haruka nakamura",
+     "count": 13,
+     "part": 87
+    },
+    {
+     "name": "Lofi Girl",
+     "count": 9,
+     "part": 60
+    },
+    {
+     "name": "Keigo Hoashi",
+     "count": 9,
+     "part": 60
+    },
+    {
+     "name": "NieR soundtrack",
+     "count": 9,
+     "part": 60
+    }
+   ],
+   "songs": [
+    {
+     "name": "lofi radio",
+     "by": "Lofi Girl",
+     "count": 7
+    },
+    {
+     "name": "Inori",
+     "by": "Keiichi Okabe",
+     "count": 6
+    },
+    {
+     "name": "Yui no Ketsui",
+     "by": "Oregairu",
+     "count": 4
+    },
+    {
+     "name": "Silence",
+     "by": "n-buna",
+     "count": 4
+    },
+    {
+     "name": "Train Ride",
+     "by": "Signalis",
+     "count": 3
+    }
+   ],
+   "channels": [
+    {
+     "name": "Ludwig",
+     "count": 49,
+     "part": 100
+    },
+    {
+     "name": "Asmongold TV",
+     "count": 30,
+     "part": 61
+    },
+    {
+     "name": "Chris Norlund",
+     "count": 29,
+     "part": 59
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 28,
+     "part": 57
+    },
+    {
+     "name": "Faye D'Souza",
+     "count": 25,
+     "part": 51
+    }
+   ],
+   "kanji": "鮮響訟逮豊捜慣栄候抜影巻捕効絶構限補絞満肥隠輩給属莫模掛替"
+  },
+  {
+   "id": "august",
+   "name": "August",
+   "place": "sea",
+   "headline": "The quietest month. Old worlds kept me company.",
+   "quote": "",
+   "quoted": "",
+   "start": 6,
+   "days": [
+    {
+     "n": 1,
+     "learned": 0,
+     "watched": 15,
+     "videos": 43,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 0,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 0,
+     "watched": 12,
+     "videos": 36,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 0,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 0,
+     "watched": 10,
+     "videos": 28,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 0,
+     "watched": 11,
+     "videos": 32,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 0,
+     "watched": 17,
+     "videos": 49,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 0,
+     "watched": 19,
+     "videos": 54,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 0,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 0,
+     "watched": 17,
+     "videos": 48,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 0,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 0,
+     "watched": 9,
+     "videos": 26,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 3,
+     "watched": 6,
+     "videos": 16,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 0,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 0,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 0,
+     "watched": 11,
+     "videos": 33,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 0,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 0,
+     "watched": 13,
+     "videos": 39,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 0,
+     "watched": 26,
+     "videos": 76,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 0,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 0,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 0,
+     "watched": 16,
+     "videos": 47,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 0,
+     "watched": 47,
+     "videos": 135,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 0,
+     "watched": 31,
+     "videos": 91,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 0,
+     "watched": 24,
+     "videos": 70,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 0,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 0,
+     "watched": 20,
+     "videos": 59,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 0,
+     "watched": 10,
+     "videos": 29,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 0,
+     "watched": 15,
+     "videos": 43,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 0,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 0,
+     "watched": 18,
+     "videos": 51,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "2",
+     "text": "Back to my task list. Set up a new code editor."
+    },
+    {
+     "day": "9",
+     "text": "A new portfolio."
+    },
+    {
+     "day": "13",
+     "text": "One single day of progress in Japanese. Then 36 days with none."
+    },
+    {
+     "day": "23",
+     "text": "Back to Expedition 33, and its music for three days."
+    },
+    {
+     "day": "25",
+     "text": "Put a countdown to the end of the year on my phone."
+    },
+    {
+     "day": "31",
+     "text": "NieR: Automata played in the background all month."
+    }
+   ],
+   "stats": {
+    "videos": 1480,
+    "songs": 200,
+    "messages": 410,
+    "comments": 139,
+    "tasks": 27,
+    "entries": 0,
+    "words": 0,
+    "kanji": 0,
+    "vocabulary": 0,
+    "burned": 53,
+    "late": 108,
+    "japanese": 1,
+    "making": 11
+   },
+   "artists": [
+    {
+     "name": "Signalis soundtrack",
+     "count": 45,
+     "part": 100
+    },
+    {
+     "name": "Expedition 33 soundtrack",
+     "count": 15,
+     "part": 33
+    },
+    {
+     "name": "Lofi Girl",
+     "count": 13,
+     "part": 29
+    },
+    {
+     "name": "Keiichi Okabe",
+     "count": 6,
+     "part": 13
+    },
+    {
+     "name": "NieR ambience",
+     "count": 5,
+     "part": 11
+    }
+   ],
+   "songs": [
+    {
+     "name": "Ruins of the city",
+     "by": "NieR ambience",
+     "count": 7
+    },
+    {
+     "name": "lofi radio",
+     "by": "Lofi Girl",
+     "count": 6
+    },
+    {
+     "name": "Fortress of Lies",
+     "by": "NieR ambience",
+     "count": 5
+    },
+    {
+     "name": "VHOLUME",
+     "by": "1000 Eyes",
+     "count": 5
+    },
+    {
+     "name": "Ariane’s Theme",
+     "by": "Signalis",
+     "count": 4
+    }
+   ],
+   "channels": [
+    {
+     "name": "Nomad Shubham",
+     "count": 62,
+     "part": 100
+    },
+    {
+     "name": "Ludwin",
+     "count": 44,
+     "part": 71
+    },
+    {
+     "name": "Ludwig",
+     "count": 34,
+     "part": 55
+    },
+    {
+     "name": "ScoopCast",
+     "count": 33,
+     "part": 53
+    },
+    {
+     "name": "LikeDatOnly",
+     "count": 25,
+     "part": 40
+    }
+   ],
+   "kanji": ""
+  },
+  {
+   "id": "september",
+   "name": "September",
+   "place": "farm",
+   "headline": "One band, and a way back.",
+   "quote": "",
+   "quoted": "",
+   "start": 2,
+   "days": [
+    {
+     "n": 1,
+     "learned": 0,
+     "watched": 25,
+     "videos": 72,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 0,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 0,
+     "watched": 10,
+     "videos": 29,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 0,
+     "watched": 19,
+     "videos": 55,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 0,
+     "watched": 34,
+     "videos": 99,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 0,
+     "watched": 20,
+     "videos": 57,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 0,
+     "watched": 27,
+     "videos": 79,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 0,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 0,
+     "watched": 14,
+     "videos": 41,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 0,
+     "watched": 5,
+     "videos": 15,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 0,
+     "watched": 29,
+     "videos": 84,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 0,
+     "watched": 39,
+     "videos": 112,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 0,
+     "watched": 10,
+     "videos": 28,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 0,
+     "watched": 18,
+     "videos": 52,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 0,
+     "watched": 21,
+     "videos": 62,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 0,
+     "watched": 12,
+     "videos": 36,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 0,
+     "watched": 21,
+     "videos": 61,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 0,
+     "watched": 9,
+     "videos": 27,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 2,
+     "watched": 16,
+     "videos": 47,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 1,
+     "watched": 11,
+     "videos": 32,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 0,
+     "watched": 12,
+     "videos": 36,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 1,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 3,
+     "watched": 24,
+     "videos": 68,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 3,
+     "watched": 8,
+     "videos": 22,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 2,
+     "watched": 16,
+     "videos": 46,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 3,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 1,
+     "watched": 16,
+     "videos": 47,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 4,
+     "watched": 28,
+     "videos": 80,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 4,
+     "watched": 17,
+     "videos": 48,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 3,
+     "watched": 13,
+     "videos": 38,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "7",
+     "text": "43 songs by Hitsujibungaku."
+    },
+    {
+     "day": "9",
+     "text": "Found Joe Bart Philosophy. It would lead to my voice logs."
+    },
+    {
+     "day": "12",
+     "text": "75 plays of Hitsujibungaku in one day."
+    },
+    {
+     "day": "19",
+     "text": "Back to Japanese, after 36 days."
+    },
+    {
+     "day": "26",
+     "text": "Started Link Click again."
+    },
+    {
+     "day": "30",
+     "text": "181 videos of Joe Bartolozzi this month."
+    }
+   ],
+   "stats": {
+    "videos": 1543,
+    "songs": 335,
+    "messages": 33,
+    "comments": 108,
+    "tasks": 34,
+    "entries": 0,
+    "words": 0,
+    "kanji": 0,
+    "vocabulary": 1,
+    "burned": 452,
+    "late": 80,
+    "japanese": 11,
+    "making": 19
+   },
+   "artists": [
+    {
+     "name": "Hitsujibungaku",
+     "count": 217,
+     "part": 100
+    },
+    {
+     "name": "resxt. (ambience)",
+     "count": 15,
+     "part": 7
+    },
+    {
+     "name": "Lofi Girl",
+     "count": 10,
+     "part": 5
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 9,
+     "part": 4
+    },
+    {
+     "name": "Ambient Cinematics",
+     "count": 3,
+     "part": 1
+    }
+   ],
+   "songs": [
+    {
+     "name": "meditating with aki and himeno",
+     "by": "resxt.",
+     "count": 8
+    },
+    {
+     "name": "Shirakawa yofune",
+     "by": "Hitsujibungaku",
+     "count": 6
+    },
+    {
+     "name": "time moves too quickly...",
+     "by": "resxt.",
+     "count": 5
+    },
+    {
+     "name": "ミルク",
+     "by": "Hitsujibungaku",
+     "count": 4
+    },
+    {
+     "name": "Burning",
+     "by": "Hitsujibungaku",
+     "count": 4
+    }
+   ],
+   "channels": [
+    {
+     "name": "Joe Bartolozzi",
+     "count": 181,
+     "part": 100
+    },
+    {
+     "name": "The Fisher-Zhangs in China",
+     "count": 55,
+     "part": 30
+    },
+    {
+     "name": "Farrell McGuire",
+     "count": 34,
+     "part": 19
+    },
+    {
+     "name": "Ludwig",
+     "count": 30,
+     "part": 17
+    },
+    {
+     "name": "Joe Bart Philosophy",
+     "count": 28,
+     "part": 15
+    }
+   ],
+   "kanji": ""
+  },
+  {
+   "id": "october",
+   "name": "October",
+   "place": "neon",
+   "headline": "Everything started to move.",
+   "quote": "",
+   "quoted": "",
+   "start": 4,
+   "days": [
+    {
+     "n": 1,
+     "learned": 4,
+     "watched": 12,
+     "videos": 34,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 1,
+     "watched": 15,
+     "videos": 42,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 4,
+     "watched": 9,
+     "videos": 26,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 4,
+     "watched": 13,
+     "videos": 38,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 15,
+     "videos": 43,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 2,
+     "watched": 13,
+     "videos": 39,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 1,
+     "watched": 25,
+     "videos": 71,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 2,
+     "watched": 13,
+     "videos": 38,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 3,
+     "watched": 19,
+     "videos": 54,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 2,
+     "watched": 13,
+     "videos": 38,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 3,
+     "watched": 6,
+     "videos": 17,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 2,
+     "watched": 27,
+     "videos": 79,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 3,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 2,
+     "watched": 11,
+     "videos": 32,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 2,
+     "watched": 21,
+     "videos": 62,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 3,
+     "watched": 6,
+     "videos": 17,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 2,
+     "watched": 18,
+     "videos": 51,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 2,
+     "watched": 18,
+     "videos": 52,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 0,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 2,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 2,
+     "watched": 27,
+     "videos": 79,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 3,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 2,
+     "watched": 18,
+     "videos": 51,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 2,
+     "watched": 16,
+     "videos": 46,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 2,
+     "watched": 27,
+     "videos": 78,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 1,
+     "watched": 26,
+     "videos": 74,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 3,
+     "watched": 22,
+     "videos": 64,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 4,
+     "watched": 15,
+     "videos": 43,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 2,
+     "watched": 33,
+     "videos": 95,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 0,
+     "watched": 22,
+     "videos": 65,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 2,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "1",
+     "text": "102 Japanese items learned for good in one day. On the 4th, 126."
+    },
+    {
+     "day": "4",
+     "text": "A Scene at the Sea, a silent film about a surfer. Its music for days."
+    },
+    {
+     "day": "12",
+     "text": "Started an app for reading Japanese. The Link Click soundtrack played all day."
+    },
+    {
+     "day": "17",
+     "text": "Dispatch, and through it the band Primer."
+    },
+    {
+     "day": "18",
+     "text": "Finished WaniKani level 26, after 97 days. Found Catherine Moan the same evening."
+    },
+    {
+     "day": "31",
+     "text": "596 Japanese items learned for good, the most of the year."
+    }
+   ],
+   "stats": {
+    "videos": 1566,
+    "songs": 581,
+    "messages": 198,
+    "comments": 179,
+    "tasks": 41,
+    "entries": 0,
+    "words": 0,
+    "kanji": 57,
+    "vocabulary": 217,
+    "burned": 596,
+    "late": 125,
+    "japanese": 29,
+    "making": 29
+   },
+   "artists": [
+    {
+     "name": "Hitsujibungaku",
+     "count": 140,
+     "part": 100
+    },
+    {
+     "name": "Primer",
+     "count": 78,
+     "part": 56
+    },
+    {
+     "name": "Tenmon",
+     "count": 28,
+     "part": 20
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 22,
+     "part": 16
+    },
+    {
+     "name": "A Scene at the Sea soundtrack",
+     "count": 21,
+     "part": 15
+    }
+   ],
+   "songs": [
+    {
+     "name": "Warning",
+     "by": "Primer",
+     "count": 8
+    },
+    {
+     "name": "The Winner",
+     "by": "Primer",
+     "count": 7
+    },
+    {
+     "name": "Just a Clown",
+     "by": "Primer",
+     "count": 7
+    },
+    {
+     "name": "Pavement 2",
+     "by": "Catherine Moan",
+     "count": 6
+    },
+    {
+     "name": "3000 Cycles (Key of Love)",
+     "by": "Signalis",
+     "count": 6
+    }
+   ],
+   "channels": [
+    {
+     "name": "Joe Bartolozzi",
+     "count": 123,
+     "part": 100
+    },
+    {
+     "name": "The Fisher-Zhangs in China",
+     "count": 49,
+     "part": 40
+    },
+    {
+     "name": "ConnorClips",
+     "count": 40,
+     "part": 33
+    },
+    {
+     "name": "Ludwin",
+     "count": 29,
+     "part": 24
+    },
+    {
+     "name": "ScoopCast",
+     "count": 21,
+     "part": 17
+    }
+   ],
+   "kanji": "捻往較居授挫拭復貯筆我針鉛造従故激討徴郵怪菓振河独汗靴再獣接系垂占励印創障織就退暇悩訪惑段誘睡怒症迷昇極迫郎締健憧"
+  },
+  {
+   "id": "november",
+   "name": "November",
+   "place": "haze",
+   "headline": "I built all month. Then I found my voice.",
+   "quote": "If the current is a 4K video, then the past is a blurry image.",
+   "quoted": "26 November",
+   "start": 7,
+   "days": [
+    {
+     "n": 1,
+     "learned": 2,
+     "watched": 11,
+     "videos": 32,
+     "wrote": false
+    },
+    {
+     "n": 2,
+     "learned": 0,
+     "watched": 10,
+     "videos": 30,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 3,
+     "watched": 12,
+     "videos": 35,
+     "wrote": false
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 16,
+     "videos": 46,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 2,
+     "watched": 11,
+     "videos": 33,
+     "wrote": false
+    },
+    {
+     "n": 6,
+     "learned": 2,
+     "watched": 17,
+     "videos": 50,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 3,
+     "watched": 17,
+     "videos": 48,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 1,
+     "watched": 21,
+     "videos": 61,
+     "wrote": false
+    },
+    {
+     "n": 9,
+     "learned": 0,
+     "watched": 10,
+     "videos": 30,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 1,
+     "watched": 9,
+     "videos": 25,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 2,
+     "watched": 14,
+     "videos": 41,
+     "wrote": false
+    },
+    {
+     "n": 12,
+     "learned": 2,
+     "watched": 11,
+     "videos": 32,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 2,
+     "watched": 8,
+     "videos": 23,
+     "wrote": false
+    },
+    {
+     "n": 14,
+     "learned": 0,
+     "watched": 9,
+     "videos": 26,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 4,
+     "watched": 20,
+     "videos": 58,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 2,
+     "watched": 15,
+     "videos": 42,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 1,
+     "watched": 11,
+     "videos": 32,
+     "wrote": false
+    },
+    {
+     "n": 18,
+     "learned": 0,
+     "watched": 11,
+     "videos": 33,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 1,
+     "watched": 11,
+     "videos": 31,
+     "wrote": false
+    },
+    {
+     "n": 20,
+     "learned": 0,
+     "watched": 10,
+     "videos": 28,
+     "wrote": false
+    },
+    {
+     "n": 21,
+     "learned": 1,
+     "watched": 16,
+     "videos": 46,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 0,
+     "watched": 13,
+     "videos": 37,
+     "wrote": false
+    },
+    {
+     "n": 23,
+     "learned": 1,
+     "watched": 19,
+     "videos": 54,
+     "wrote": false
+    },
+    {
+     "n": 24,
+     "learned": 2,
+     "watched": 18,
+     "videos": 52,
+     "wrote": false
+    },
+    {
+     "n": 25,
+     "learned": 1,
+     "watched": 13,
+     "videos": 38,
+     "wrote": false
+    },
+    {
+     "n": 26,
+     "learned": 2,
+     "watched": 7,
+     "videos": 20,
+     "wrote": true
+    },
+    {
+     "n": 27,
+     "learned": 2,
+     "watched": 4,
+     "videos": 13,
+     "wrote": false
+    },
+    {
+     "n": 28,
+     "learned": 2,
+     "watched": 5,
+     "videos": 15,
+     "wrote": false
+    },
+    {
+     "n": 29,
+     "learned": 2,
+     "watched": 13,
+     "videos": 37,
+     "wrote": true
+    },
+    {
+     "n": 30,
+     "learned": 2,
+     "watched": 12,
+     "videos": 35,
+     "wrote": true
+    }
+   ],
+   "events": [
+    {
+     "day": "3",
+     "text": "Finished WaniKani level 27."
+    },
+    {
+     "day": "8",
+     "text": "The app got its first onboarding."
+    },
+    {
+     "day": "15",
+     "text": "The busiest weeks of making in the whole year."
+    },
+    {
+     "day": "26",
+     "text": "Awake until 3. Made green tea and recorded my first voice log."
+    },
+    {
+     "day": "26",
+     "text": "Finished WaniKani level 28."
+    },
+    {
+     "day": "29",
+     "text": "Finished Alice in Borderland, all three seasons in a few days."
+    },
+    {
+     "day": "30",
+     "text": "“Why does experiencing stories make me lose my purpose for a short while?”"
+    }
+   ],
+   "stats": {
+    "videos": 1083,
+    "songs": 292,
+    "messages": 177,
+    "comments": 163,
+    "tasks": 46,
+    "entries": 4,
+    "words": 6908,
+    "kanji": 44,
+    "vocabulary": 173,
+    "burned": 162,
+    "late": 71,
+    "japanese": 24,
+    "making": 100
+   },
+   "artists": [
+    {
+     "name": "tiny yawn",
+     "count": 65,
+     "part": 100
+    },
+    {
+     "name": "Primer",
+     "count": 24,
+     "part": 37
+    },
+    {
+     "name": "Catherine Moan",
+     "count": 21,
+     "part": 32
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 14,
+     "part": 22
+    },
+    {
+     "name": "NieR ambience",
+     "count": 9,
+     "part": 14
+    }
+   ],
+   "songs": [
+    {
+     "name": "sparkler",
+     "by": "tiny yawn",
+     "count": 9
+    },
+    {
+     "name": "Fortress of Lies",
+     "by": "NieR ambience",
+     "count": 8
+    },
+    {
+     "name": "No Magic",
+     "by": "Catherine Moan",
+     "count": 7
+    },
+    {
+     "name": "DAWN",
+     "by": "tiny yawn",
+     "count": 5
+    },
+    {
+     "name": "Warning",
+     "by": "Primer",
+     "count": 4
+    }
+   ],
+   "channels": [
+    {
+     "name": "Joe Bartolozzi",
+     "count": 47,
+     "part": 100
+    },
+    {
+     "name": "The Fisher-Zhangs in China",
+     "count": 40,
+     "part": 85
+    },
+    {
+     "name": "Ludwig",
+     "count": 26,
+     "part": 55
+    },
+    {
+     "name": "Joe Bart Philosophy",
+     "count": 19,
+     "part": 40
+    },
+    {
+     "name": "Big A Bonus",
+     "count": 18,
+     "part": 38
+    }
+   ],
+   "kanji": "貸眠康端途招濃屈処清稚幼庫児修凍券潔移録隊精衆冷微沼傘婦益程並妙撃憲頬麗浜巨逆奇揃攻博綺"
+  },
+  {
+   "id": "december",
+   "name": "December",
+   "place": "blue",
+   "headline": "I lost a world, and named the day Rebirth.",
+   "quote": "We’ll have to walk it till the end, or till however much we are allowed.",
+   "quoted": "22 December",
+   "start": 2,
+   "days": [
+    {
+     "n": 1,
+     "learned": 2,
+     "watched": 37,
+     "videos": 106,
+     "wrote": true
+    },
+    {
+     "n": 2,
+     "learned": 2,
+     "watched": 14,
+     "videos": 41,
+     "wrote": false
+    },
+    {
+     "n": 3,
+     "learned": 1,
+     "watched": 54,
+     "videos": 155,
+     "wrote": true
+    },
+    {
+     "n": 4,
+     "learned": 2,
+     "watched": 39,
+     "videos": 113,
+     "wrote": false
+    },
+    {
+     "n": 5,
+     "learned": 3,
+     "watched": 18,
+     "videos": 53,
+     "wrote": true
+    },
+    {
+     "n": 6,
+     "learned": 2,
+     "watched": 49,
+     "videos": 142,
+     "wrote": false
+    },
+    {
+     "n": 7,
+     "learned": 1,
+     "watched": 12,
+     "videos": 34,
+     "wrote": false
+    },
+    {
+     "n": 8,
+     "learned": 1,
+     "watched": 28,
+     "videos": 80,
+     "wrote": true
+    },
+    {
+     "n": 9,
+     "learned": 1,
+     "watched": 7,
+     "videos": 20,
+     "wrote": false
+    },
+    {
+     "n": 10,
+     "learned": 1,
+     "watched": 3,
+     "videos": 10,
+     "wrote": false
+    },
+    {
+     "n": 11,
+     "learned": 2,
+     "watched": 13,
+     "videos": 39,
+     "wrote": true
+    },
+    {
+     "n": 12,
+     "learned": 3,
+     "watched": 15,
+     "videos": 43,
+     "wrote": false
+    },
+    {
+     "n": 13,
+     "learned": 4,
+     "watched": 4,
+     "videos": 13,
+     "wrote": true
+    },
+    {
+     "n": 14,
+     "learned": 2,
+     "watched": 3,
+     "videos": 9,
+     "wrote": false
+    },
+    {
+     "n": 15,
+     "learned": 1,
+     "watched": 10,
+     "videos": 28,
+     "wrote": false
+    },
+    {
+     "n": 16,
+     "learned": 2,
+     "watched": 20,
+     "videos": 57,
+     "wrote": false
+    },
+    {
+     "n": 17,
+     "learned": 3,
+     "watched": 8,
+     "videos": 23,
+     "wrote": true
+    },
+    {
+     "n": 18,
+     "learned": 2,
+     "watched": 14,
+     "videos": 40,
+     "wrote": false
+    },
+    {
+     "n": 19,
+     "learned": 2,
+     "watched": 6,
+     "videos": 17,
+     "wrote": true
+    },
+    {
+     "n": 20,
+     "learned": 1,
+     "watched": 5,
+     "videos": 15,
+     "wrote": true
+    },
+    {
+     "n": 21,
+     "learned": 2,
+     "watched": 6,
+     "videos": 17,
+     "wrote": false
+    },
+    {
+     "n": 22,
+     "learned": 3,
+     "watched": 5,
+     "videos": 14,
+     "wrote": true
+    },
+    {
+     "n": 23,
+     "learned": 2,
+     "watched": 13,
+     "videos": 38,
+     "wrote": true
+    },
+    {
+     "n": 24,
+     "learned": 1,
+     "watched": 9,
+     "videos": 25,
+     "wrote": true
+    },
+    {
+     "n": 25,
+     "learned": 2,
+     "watched": 12,
+     "videos": 35,
+     "wrote": true
+    },
+    {
+     "n": 26,
+     "learned": 0,
+     "watched": 7,
+     "videos": 20,
+     "wrote": false
+    },
+    {
+     "n": 27,
+     "learned": 0,
+     "watched": 15,
+     "videos": 42,
+     "wrote": true
+    },
+    {
+     "n": 28,
+     "learned": 3,
+     "watched": 20,
+     "videos": 58,
+     "wrote": true
+    },
+    {
+     "n": 29,
+     "learned": 3,
+     "watched": 13,
+     "videos": 38,
+     "wrote": false
+    },
+    {
+     "n": 30,
+     "learned": 2,
+     "watched": 12,
+     "videos": 34,
+     "wrote": false
+    },
+    {
+     "n": 31,
+     "learned": 0,
+     "watched": 0,
+     "videos": 1,
+     "wrote": false
+    }
+   ],
+   "events": [
+    {
+     "day": "3",
+     "text": "112 songs by Yutaka Yamada in one day."
+    },
+    {
+     "day": "8",
+     "text": "Finished Alice in Borderland season 2 again, this time with Japanese subtitles."
+    },
+    {
+     "day": "10",
+     "text": "Finished WaniKani level 29. Level 30 is halfway."
+    },
+    {
+     "day": "11",
+     "text": "Named the day Rebirth Day. Started Mare, one episode at a time."
+    },
+    {
+     "day": "21",
+     "text": "WaniKani level 31."
+    },
+    {
+     "day": "22",
+     "text": "Two voice logs in one day. Rebuilt a song from Mare that was never released."
+    },
+    {
+     "day": "24",
+     "text": "Collected my degree. Met an old friend. Recorded 6,608 words."
+    },
+    {
+     "day": "27",
+     "text": "Rebuilt this site as the places of Blade Runner 2049."
+    },
+    {
+     "day": "31",
+     "text": "The countdown ends."
+    }
+   ],
+   "stats": {
+    "videos": 1360,
+    "songs": 462,
+    "messages": 7,
+    "comments": 307,
+    "tasks": 25,
+    "entries": 16,
+    "words": 43473,
+    "kanji": 96,
+    "vocabulary": 287,
+    "burned": 67,
+    "late": 114,
+    "japanese": 28,
+    "making": 80
+   },
+   "artists": [
+    {
+     "name": "Yutaka Yamada",
+     "count": 334,
+     "part": 100
+    },
+    {
+     "name": "Catherine Moan",
+     "count": 11,
+     "part": 3
+    },
+    {
+     "name": "Signalis soundtrack",
+     "count": 7,
+     "part": 2
+    },
+    {
+     "name": "Em-Ost II",
+     "count": 5,
+     "part": 1
+    },
+    {
+     "name": "tiny yawn",
+     "count": 3,
+     "part": 1
+    }
+   ],
+   "songs": [
+    {
+     "name": "YOUR SMILE",
+     "by": "Yutaka Yamada",
+     "count": 8
+    },
+    {
+     "name": "BEYOND THE MIST",
+     "by": "Yutaka Yamada",
+     "count": 8
+    },
+    {
+     "name": "SOULBOUND",
+     "by": "Yutaka Yamada",
+     "count": 8
+    },
+    {
+     "name": "PF Yume",
+     "by": "Mare, my own remake",
+     "count": 7
+    },
+    {
+     "name": "ETERNITY OF REALITY",
+     "by": "Yutaka Yamada",
+     "count": 7
+    }
+   ],
+   "channels": [
+    {
+     "name": "Joe Bartolozzi",
+     "count": 60,
+     "part": 100
+    },
+    {
+     "name": "The Fisher-Zhangs in China",
+     "count": 40,
+     "part": 67
+    },
+    {
+     "name": "Chixk",
+     "count": 30,
+     "part": 50
+    },
+    {
+     "name": "Netflix Japan",
+     "count": 25,
+     "part": 42
+    },
+    {
+     "name": "ScoopCast",
+     "count": 20,
+     "part": 33
+    }
+   ],
+   "kanji": "杯請閣韓雄江促積催診勧宗街娘宴略航板怖壊添烈索寄恐詰猛欧臣緊監乾玄僚督快魅渇柵婚遊適延翌懐浮預漏購符旗照灯貧飾覧越盗匂撮濡騒姪背版押乏枕帯妨巣華尋倉泥豪除鑑普棒径掃嘆似幾救均貨孫陸驚粉脈探菜富"
+  }
+ ],
+ "total": {
+  "videos": 25216,
+  "songs": 3965,
+  "messages": 3737,
+  "comments": 2062,
+  "tasks": 320,
+  "entries": 47,
+  "words": 55823,
+  "kanji": 696,
+  "vocabulary": 2507,
+  "burned": 3181,
+  "late": 2163,
+  "japanese": 267,
+  "making": 305
+ },
+ "table": [
+  {
+   "name": "Videos and songs",
+   "total": 25216,
+   "cells": [
+    {
+     "value": 4049,
+     "part": 100
+    },
+    {
+     "value": 3344,
+     "part": 83
+    },
+    {
+     "value": 2367,
+     "part": 58
+    },
+    {
+     "value": 2273,
+     "part": 56
+    },
+    {
+     "value": 2313,
+     "part": 57
+    },
+    {
+     "value": 2002,
+     "part": 49
+    },
+    {
+     "value": 1836,
+     "part": 45
+    },
+    {
+     "value": 1480,
+     "part": 37
+    },
+    {
+     "value": 1543,
+     "part": 38
+    },
+    {
+     "value": 1566,
+     "part": 39
+    },
+    {
+     "value": 1083,
+     "part": 27
+    },
+    {
+     "value": 1360,
+     "part": 34
+    }
+   ]
+  },
+  {
+   "name": "Songs, about",
+   "total": 3965,
+   "cells": [
+    {
+     "value": 315,
+     "part": 54
+    },
+    {
+     "value": 227,
+     "part": 39
+    },
+    {
+     "value": 346,
+     "part": 60
+    },
+    {
+     "value": 425,
+     "part": 73
+    },
+    {
+     "value": 380,
+     "part": 65
+    },
+    {
+     "value": 225,
+     "part": 39
+    },
+    {
+     "value": 177,
+     "part": 30
+    },
+    {
+     "value": 200,
+     "part": 34
+    },
+    {
+     "value": 335,
+     "part": 58
+    },
+    {
+     "value": 581,
+     "part": 100
+    },
+    {
+     "value": 292,
+     "part": 50
+    },
+    {
+     "value": 462,
+     "part": 80
+    }
+   ]
+  },
+  {
+   "name": "Watched after midnight",
+   "total": 2163,
+   "cells": [
+    {
+     "value": 413,
+     "part": 100
+    },
+    {
+     "value": 290,
+     "part": 70
+    },
+    {
+     "value": 279,
+     "part": 68
+    },
+    {
+     "value": 169,
+     "part": 41
+    },
+    {
+     "value": 234,
+     "part": 57
+    },
+    {
+     "value": 111,
+     "part": 27
+    },
+    {
+     "value": 169,
+     "part": 41
+    },
+    {
+     "value": 108,
+     "part": 26
+    },
+    {
+     "value": 80,
+     "part": 19
+    },
+    {
+     "value": 125,
+     "part": 30
+    },
+    {
+     "value": 71,
+     "part": 17
+    },
+    {
+     "value": 114,
+     "part": 28
+    }
+   ]
+  },
+  {
+   "name": "Live chat messages",
+   "total": 3737,
+   "cells": [
+    {
+     "value": 6,
+     "part": 0
+    },
+    {
+     "value": 9,
+     "part": 1
+    },
+    {
+     "value": 114,
+     "part": 7
+    },
+    {
+     "value": 17,
+     "part": 1
+    },
+    {
+     "value": 140,
+     "part": 9
+    },
+    {
+     "value": 1565,
+     "part": 100
+    },
+    {
+     "value": 1061,
+     "part": 68
+    },
+    {
+     "value": 410,
+     "part": 26
+    },
+    {
+     "value": 33,
+     "part": 2
+    },
+    {
+     "value": 198,
+     "part": 13
+    },
+    {
+     "value": 177,
+     "part": 11
+    },
+    {
+     "value": 7,
+     "part": 0
+    }
+   ]
+  },
+  {
+   "name": "Comments",
+   "total": 2062,
+   "cells": [
+    {
+     "value": 94,
+     "part": 31
+    },
+    {
+     "value": 102,
+     "part": 33
+    },
+    {
+     "value": 170,
+     "part": 55
+    },
+    {
+     "value": 219,
+     "part": 71
+    },
+    {
+     "value": 157,
+     "part": 51
+    },
+    {
+     "value": 213,
+     "part": 69
+    },
+    {
+     "value": 211,
+     "part": 69
+    },
+    {
+     "value": 139,
+     "part": 45
+    },
+    {
+     "value": 108,
+     "part": 35
+    },
+    {
+     "value": 179,
+     "part": 58
+    },
+    {
+     "value": 163,
+     "part": 53
+    },
+    {
+     "value": 307,
+     "part": 100
+    }
+   ]
+  },
+  {
+   "name": "Entries",
+   "total": 47,
+   "cells": [
+    {
+     "value": 1,
+     "part": 6
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 8,
+     "part": 47
+    },
+    {
+     "value": 17,
+     "part": 100
+    },
+    {
+     "value": 1,
+     "part": 6
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 4,
+     "part": 24
+    },
+    {
+     "value": 16,
+     "part": 94
+    }
+   ]
+  },
+  {
+   "name": "Words, written or spoken",
+   "total": 55823,
+   "cells": [
+    {
+     "value": 40,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 1824,
+     "part": 4
+    },
+    {
+     "value": 3352,
+     "part": 8
+    },
+    {
+     "value": 226,
+     "part": 1
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 6908,
+     "part": 16
+    },
+    {
+     "value": 43473,
+     "part": 100
+    }
+   ]
+  },
+  {
+   "name": "New kanji",
+   "total": 696,
+   "cells": [
+    {
+     "value": 74,
+     "part": 77
+    },
+    {
+     "value": 56,
+     "part": 58
+    },
+    {
+     "value": 90,
+     "part": 94
+    },
+    {
+     "value": 70,
+     "part": 73
+    },
+    {
+     "value": 94,
+     "part": 98
+    },
+    {
+     "value": 86,
+     "part": 90
+    },
+    {
+     "value": 29,
+     "part": 30
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 57,
+     "part": 59
+    },
+    {
+     "value": 44,
+     "part": 46
+    },
+    {
+     "value": 96,
+     "part": 100
+    }
+   ]
+  },
+  {
+   "name": "New Japanese words",
+   "total": 2507,
+   "cells": [
+    {
+     "value": 269,
+     "part": 82
+    },
+    {
+     "value": 216,
+     "part": 66
+    },
+    {
+     "value": 279,
+     "part": 85
+    },
+    {
+     "value": 329,
+     "part": 100
+    },
+    {
+     "value": 285,
+     "part": 87
+    },
+    {
+     "value": 329,
+     "part": 100
+    },
+    {
+     "value": 122,
+     "part": 37
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 1,
+     "part": 0
+    },
+    {
+     "value": 217,
+     "part": 66
+    },
+    {
+     "value": 173,
+     "part": 53
+    },
+    {
+     "value": 287,
+     "part": 87
+    }
+   ]
+  },
+  {
+   "name": "Items learned for good",
+   "total": 3181,
+   "cells": [
+    {
+     "value": 80,
+     "part": 13
+    },
+    {
+     "value": 222,
+     "part": 37
+    },
+    {
+     "value": 401,
+     "part": 67
+    },
+    {
+     "value": 369,
+     "part": 62
+    },
+    {
+     "value": 362,
+     "part": 61
+    },
+    {
+     "value": 243,
+     "part": 41
+    },
+    {
+     "value": 174,
+     "part": 29
+    },
+    {
+     "value": 53,
+     "part": 9
+    },
+    {
+     "value": 452,
+     "part": 76
+    },
+    {
+     "value": 596,
+     "part": 100
+    },
+    {
+     "value": 162,
+     "part": 27
+    },
+    {
+     "value": 67,
+     "part": 11
+    }
+   ]
+  },
+  {
+   "name": "Days with progress in Japanese",
+   "total": 267,
+   "cells": [
+    {
+     "value": 26,
+     "part": 90
+    },
+    {
+     "value": 23,
+     "part": 79
+    },
+    {
+     "value": 25,
+     "part": 86
+    },
+    {
+     "value": 29,
+     "part": 100
+    },
+    {
+     "value": 28,
+     "part": 97
+    },
+    {
+     "value": 29,
+     "part": 100
+    },
+    {
+     "value": 14,
+     "part": 48
+    },
+    {
+     "value": 1,
+     "part": 3
+    },
+    {
+     "value": 11,
+     "part": 38
+    },
+    {
+     "value": 29,
+     "part": 100
+    },
+    {
+     "value": 24,
+     "part": 83
+    },
+    {
+     "value": 28,
+     "part": 97
+    }
+   ]
+  },
+  {
+   "name": "Tasks finished",
+   "total": 320,
+   "cells": [
+    {
+     "value": 30,
+     "part": 55
+    },
+    {
+     "value": 55,
+     "part": 100
+    },
+    {
+     "value": 53,
+     "part": 96
+    },
+    {
+     "value": 1,
+     "part": 2
+    },
+    {
+     "value": 4,
+     "part": 7
+    },
+    {
+     "value": 3,
+     "part": 5
+    },
+    {
+     "value": 1,
+     "part": 2
+    },
+    {
+     "value": 27,
+     "part": 49
+    },
+    {
+     "value": 34,
+     "part": 62
+    },
+    {
+     "value": 41,
+     "part": 75
+    },
+    {
+     "value": 46,
+     "part": 84
+    },
+    {
+     "value": 25,
+     "part": 45
+    }
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "hour": 0,
+   "count": 1181,
+   "part": 65
+  },
+  {
+   "hour": 1,
+   "count": 608,
+   "part": 34
+  },
+  {
+   "hour": 2,
+   "count": 168,
+   "part": 9
+  },
+  {
+   "hour": 3,
+   "count": 123,
+   "part": 7
+  },
+  {
+   "hour": 4,
+   "count": 83,
+   "part": 5
+  },
+  {
+   "hour": 5,
+   "count": 83,
+   "part": 5
+  },
+  {
+   "hour": 6,
+   "count": 200,
+   "part": 11
+  },
+  {
+   "hour": 7,
+   "count": 840,
+   "part": 46
+  },
+  {
+   "hour": 8,
+   "count": 1350,
+   "part": 75
+  },
+  {
+   "hour": 9,
+   "count": 849,
+   "part": 47
+  },
+  {
+   "hour": 10,
+   "count": 790,
+   "part": 44
+  },
+  {
+   "hour": 11,
+   "count": 1067,
+   "part": 59
+  },
+  {
+   "hour": 12,
+   "count": 1202,
+   "part": 67
+  },
+  {
+   "hour": 13,
+   "count": 1270,
+   "part": 70
+  },
+  {
+   "hour": 14,
+   "count": 1346,
+   "part": 74
+  },
+  {
+   "hour": 15,
+   "count": 1288,
+   "part": 71
+  },
+  {
+   "hour": 16,
+   "count": 1614,
+   "part": 89
+  },
+  {
+   "hour": 17,
+   "count": 1777,
+   "part": 98
+  },
+  {
+   "hour": 18,
+   "count": 1381,
+   "part": 76
+  },
+  {
+   "hour": 19,
+   "count": 1807,
+   "part": 100
+  },
+  {
+   "hour": 20,
+   "count": 1680,
+   "part": 93
+  },
+  {
+   "hour": 21,
+   "count": 1537,
+   "part": 85
+  },
+  {
+   "hour": 22,
+   "count": 1444,
+   "part": 80
+  },
+  {
+   "hour": 23,
+   "count": 1528,
+   "part": 85
+  }
+ ],
+ "artists": [
+  {
+   "name": "Hitsujibungaku",
+   "count": 661,
+   "part": 100
+  },
+  {
+   "name": "Yutaka Yamada",
+   "count": 338,
+   "part": 51
+  },
+  {
+   "name": "Signalis soundtrack",
+   "count": 285,
+   "part": 43
+  },
+  {
+   "name": "tiny yawn",
+   "count": 202,
+   "part": 31
+  },
+  {
+   "name": "Primer",
+   "count": 103,
+   "part": 16
+  },
+  {
+   "name": "dreamscape (playlists)",
+   "count": 66,
+   "part": 10
+  },
+  {
+   "name": "Lofi Girl",
+   "count": 65,
+   "part": 10
+  },
+  {
+   "name": "toe",
+   "count": 63,
+   "part": 10
+  },
+  {
+   "name": "haruka nakamura",
+   "count": 61,
+   "part": 9
+  },
+  {
+   "name": "Catherine Moan",
+   "count": 48,
+   "part": 7
+  }
+ ],
+ "channels": [
+  {
+   "name": "Ludwig",
+   "count": 564,
+   "part": 100
+  },
+  {
+   "name": "The PrimeTime",
+   "count": 537,
+   "part": 95
+  },
+  {
+   "name": "Joe Bartolozzi",
+   "count": 412,
+   "part": 73
+  },
+  {
+   "name": "The Fisher-Zhangs in China",
+   "count": 262,
+   "part": 46
+  },
+  {
+   "name": "ScoopCast",
+   "count": 240,
+   "part": 43
+  },
+  {
+   "name": "Asmongold TV",
+   "count": 235,
+   "part": 42
+  },
+  {
+   "name": "Ludwin",
+   "count": 221,
+   "part": 39
+  },
+  {
+   "name": "Theo - t3․gg",
+   "count": 199,
+   "part": 35
+  },
+  {
+   "name": "Big A",
+   "count": 188,
+   "part": 33
+  },
+  {
+   "name": "The Rest Is Science",
+   "count": 184,
+   "part": 33
+  }
+ ]
+}

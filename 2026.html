@@ -4,346 +4,249 @@ title: "2026"
 permalink: /2026/
 ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 ---
+{%- assign year = site.data.year2026 -%}
+{%- assign letters = "M,T,W,T,F,S,S" | split: "," -%}
 <style>
-  body:has(.deck) { overflow: hidden; }
-  body:has(.deck) :is(.site-header, .site-footer) { display: none; }
-  body:has(.deck) .sound { top: 1rem; bottom: auto; }
-  .deck { position: fixed; inset: 0; z-index: 1; overflow: hidden; container-type: size; touch-action: pan-y; background: #170804; }
-  .deck .blue { --ground: #0a1730; --ink: #e3edfb; --quiet: #a9c0e2; --accent: #7db4ff; --line: #2c4a78; --title: #eef5ff; }
+  .full .blue { --ground: #0a1730; --ink: #e3edfb; --quiet: #a9c0e2; --accent: #7db4ff; --line: #2c4a78; --title: #eef5ff; }
+  .full section { background: var(--ground); color: var(--ink); }
+  .full :is(h1, h2, h3, p, ol, ul, dl, dd) { margin: 0; }
+  .full :is(ol, ul) { padding: 0; list-style: none; }
 
-  .beat {
-    position: absolute; inset: 0; overflow: hidden; visibility: hidden;
-    display: grid; grid-template-rows: auto minmax(0, 1fr); gap: clamp(1rem, 4cqh, 2.5rem);
-    padding: clamp(4.75rem, 13cqh, 7.5rem) var(--gutter) 6.5rem;
-    background: var(--ground) 62% 100% / cover; color: var(--title);
+  .scene { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; min-height: max(100svh, 38rem); padding: 7rem var(--gutter) 5rem; background: 62% 100% / cover; color: var(--title); }
+  .full .haze .scene { background-image: url('{{ "/assets/art/haze.webp" | relative_url }}'); }
+  .full .neon .scene { background-image: linear-gradient(90deg, rgb(8 8 26 / .75), rgb(8 8 26 / .1) 75%), url('{{ "/assets/art/neon.webp" | relative_url }}'); }
+  .full .gold .scene { background-image: linear-gradient(90deg, rgb(10 6 3 / .7), rgb(10 6 3 / 0) 70%), url('{{ "/assets/art/gold.webp" | relative_url }}'); }
+  .full .sea .scene { background-image: url('{{ "/assets/art/sea.webp" | relative_url }}'); }
+  .full .farm .scene { background-image: url('{{ "/assets/art/farm.webp" | relative_url }}'); }
+  .full .snow .scene { background-image: url('{{ "/assets/art/snow.webp" | relative_url }}'); }
+  .full .blue .scene { background: linear-gradient(105deg, rgb(10 23 48 / .6), rgb(10 23 48 / .1) 70%), linear-gradient(#4a8fe6, #1c4f9c 55%, #0a1730), url('{{ "/assets/art/snow.webp" | relative_url }}') 62% 100% / cover; background-blend-mode: normal, multiply, normal; }
+  .scene :is(h1, h2) { font-size: clamp(4.5rem, 17vw, 17rem); font-weight: 300; line-height: .85; letter-spacing: -.04em; margin-left: -.04em; }
+  .scene p { max-width: 16em; font: 300 clamp(1.75rem, 4.2vw, 3.5rem)/1.15 var(--display); text-wrap: balance; }
+  .full .haze .scene p { color: #fbe6c6; }
+
+  .facts { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3.5rem, 7vw, 6rem) clamp(2rem, 4vw, 4rem); max-width: 96rem; padding: clamp(3.5rem, 8vw, 7rem) var(--gutter); }
+  .facts > * { grid-column: span 4; }
+  .facts > .wide { grid-column: 1 / -1; } .facts > .half { grid-column: span 6; }
+  .facts > .days { grid-column: span 5; } .facts > .events { grid-column: span 7; }
+  .facts h3 { margin-bottom: 1.25rem; font-size: 1.75rem; font-weight: 300; }
+  .note { margin-top: 1rem !important; font-size: 1rem; line-height: 1.5; color: var(--quiet); }
+
+  .calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; font: 400 1.0625rem/1 var(--display); font-variant-numeric: tabular-nums; }
+  .calendar .letter { padding-bottom: .25rem; color: var(--quiet); }
+  .day { --level: 0%; position: relative; aspect-ratio: 1; padding: .5rem; background: color-mix(in srgb, var(--accent) var(--level), color-mix(in srgb, var(--ink) 7%, var(--ground))); }
+  .day.l1 { --level: 13%; } .day.l2 { --level: 26%; } .day.l3 { --level: 40%; } .day.l4 { --level: 56%; }
+  .day::after { content: ''; position: absolute; left: 0; bottom: 0; width: var(--watched); height: 3px; background: var(--ink); }
+  .day.wrote::before { content: ''; position: absolute; right: .5rem; top: .5rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--ink); }
+
+  .events li { display: grid; grid-template-columns: 3.5rem 1fr; align-items: baseline; padding: .5rem 0; font-size: 1.1875rem; line-height: 1.5; }
+  .events b { font: 300 1.75rem/1 var(--display); color: var(--accent); font-variant-numeric: tabular-nums; }
+
+  .numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 2.25rem 2rem; }
+  .numbers div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+  #year .numbers { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+  .numbers dt { font-size: 1rem; line-height: 1.4; color: var(--quiet); }
+  .numbers dd { font: 300 clamp(2.5rem, 4.5vw, 4.25rem)/1.05 var(--display); font-variant-numeric: tabular-nums; }
+
+  .rank li { position: relative; display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0 .7rem; line-height: 1.35; }
+  .rank li::after { content: ''; position: absolute; left: 0; bottom: 0; width: var(--part); height: 3px; background: var(--accent); }
+  .rank span { min-width: 0; overflow-wrap: anywhere; }
+  .rank small { display: block; font-size: 1rem; color: var(--quiet); }
+  .rank b { font: 400 1.25rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
+
+  .kanji { font: 400 clamp(1.75rem, 3.6vw, 3.25rem)/1.25 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; letter-spacing: .08em; line-break: anywhere; word-break: break-all; }
+  .full blockquote { margin: 0; font: 300 clamp(2rem, 5.5vw, 5rem)/1.12 var(--display); text-wrap: balance; }
+  .full cite { display: block; margin-top: 1.25rem; font: 400 1.0625rem/1.4 var(--text); color: var(--quiet); }
+
+  .table { overflow-x: auto; }
+  .table table { width: 100%; min-width: 64rem; border-collapse: separate; border-spacing: 3px; font: 400 1.0625rem/1.2 var(--display); font-variant-numeric: tabular-nums; }
+  .table th { padding: .5rem .5rem .5rem 0; text-align: left; font-weight: 400; }
+  .table thead th { color: var(--quiet); }
+  .table :is(td, thead th:not(:first-child)) { padding: .75rem .4rem; text-align: center; }
+  .table td { background: color-mix(in srgb, var(--accent) calc(var(--part) * .6), color-mix(in srgb, var(--ink) 5%, var(--ground))); }
+  .table td:last-child { background: none; font-size: 1.25rem; }
+  .hours { display: grid; grid-template-columns: repeat(24, 1fr); gap: clamp(2px, .5vw, 8px); align-items: end; height: 16rem; font: 400 1rem/1.5 var(--display); text-align: center; }
+  .hours div { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; }
+  .hours i { height: calc(var(--part) * .88); background: var(--accent); }
+  .records li { padding: .7rem 0; font: 300 clamp(1.375rem, 2.6vw, 2.125rem)/1.3 var(--display); }
+  .records b { font-weight: 400; color: var(--accent); }
+  .play { display: inline-block; font: 300 clamp(2rem, 5.5vw, 5rem)/1.1 var(--display); }
+
+  .jump { position: sticky; bottom: 1rem; z-index: 2; display: flex; width: fit-content; margin: 0 0 1rem 1rem; background: var(--ground); border: 1px solid var(--line); font: 400 1rem/1 var(--display); color: var(--ink); }
+  .jump a { display: grid; place-items: center; min-width: 2.1rem; height: 2.4rem; padding: 0 .4rem; text-decoration: none; }
+  .jump a[aria-current] { background: var(--accent); color: var(--ground); }
+
+  @media (max-width: 62rem) {
+    .facts > :is(*, .days, .events, .half) { grid-column: 1 / -1; }
   }
-  .beat.was { visibility: visible; }
-  .beat.now { visibility: visible; z-index: 1; animation: wipe .7s cubic-bezier(.22, 1, .36, 1) both; }
-  .back .beat.now { animation-name: wipe-back; }
-  .beat.haze { background-image: url('{{ "/assets/art/haze.webp" | relative_url }}'); }
-  .beat.snow, .beat.blue { background-image: url('{{ "/assets/art/snow.webp" | relative_url }}'); }
-  .beat.farm { background-image: linear-gradient(rgb(174 186 168 / .72) 0 0), url('{{ "/assets/art/farm.webp" | relative_url }}'); }
-  .beat.neon { background-image: linear-gradient(rgb(8 8 26 / .8) 0 0), url('{{ "/assets/art/neon.webp" | relative_url }}'); }
-  .beat.gold { background-image: linear-gradient(rgb(10 6 3 / .66) 0 0), url('{{ "/assets/art/gold.webp" | relative_url }}'); }
-  .beat.sea { background-image: linear-gradient(rgb(4 8 10 / .5) 0 0), url('{{ "/assets/art/sea.webp" | relative_url }}'); }
-  .beat > * { position: relative; min-width: 0; }
-  .say { max-width: 46rem; }
-  .beat h2 { margin: 0; font-size: clamp(1.75rem, min(4.4cqw, 7cqh), 3.75rem); font-weight: 300; line-height: 1.12; letter-spacing: -.01em; }
-  .beat .aside { max-width: 38rem; margin: .9rem 0 0; font-size: clamp(1rem, 2.4cqh, 1.1875rem); line-height: 1.5; }
-  .figure { align-self: end; }
-  .now :is(h2, .aside) { animation: rise .9s .25s cubic-bezier(.22, 1, .36, 1) both; }
-  .now .aside { animation-delay: .7s; }
-
-  .count { align-self: end; margin: 0 0 -.12em; font: 300 min(62cqh, 44cqw)/.8 var(--display); letter-spacing: -.05em; font-variant-numeric: tabular-nums; color: #f6d6a2; }
-
-  .worlds { display: grid; gap: clamp(.3rem, 1.2cqh, .8rem); max-width: 76rem; width: 100%; }
-  .world { display: grid; grid-template-columns: 11.5rem 1fr; align-items: center; gap: 1rem; font: 400 1.125rem/1.2 var(--display); }
-  .weeks { display: grid; grid-template-columns: repeat(52, 1fr); align-items: center; }
-  .weeks i { justify-self: center; width: min(1.25cqw, 1rem); aspect-ratio: 1; border-radius: 50%; background: currentColor; scale: .16; opacity: .3; }
-  .weeks .l1 { scale: .4; opacity: .7; } .weeks .l2 { scale: .6; opacity: .85; }
-  .weeks :is(.l1, .l2, .l3, .l4) { background: var(--accent); }
-  .weeks .l3 { scale: .85; opacity: 1; } .weeks .l4 { scale: 1.3; opacity: 1; box-shadow: 0 0 .9rem var(--accent); }
-  .now .weeks i { animation: appear .5s calc(.5s + var(--at) * 45ms) ease-out backwards; }
-  .months { display: grid; grid-template-columns: repeat(12, 1fr); font-size: 1rem; line-height: 1.4; }
-  .worlds .months { margin-left: 12.5rem; }
-
-  .beat.fade::before { content: ''; position: absolute; inset: 0; background: url('{{ "/assets/art/haze.webp" | relative_url }}') 62% 100% / cover; opacity: 0; }
-  .now.fade::before { animation: drain 5s 1s ease-in-out both; }
-  .fade .say { align-self: start; }
-
-  .rain { position: absolute !important; inset: -900px -63px 0 0; background: url('{{ "/assets/art/rain.webp" | relative_url }}') 0 0 / 900px; pointer-events: none; }
-  .now .rain { animation: rain 1.5s linear infinite; }
-  .days { position: relative; }
-  .days svg { display: block; width: 100%; height: min(40cqh, 24rem); fill: var(--accent); }
-  .now .days .kept { transform-origin: 0 100%; animation: grow 1.4s .6s cubic-bezier(.22, 1, .36, 1) both; }
-  .silence { position: absolute; left: 37.8%; width: 52.4%; bottom: 3.2rem; padding-top: .5rem; border-top: 1px solid var(--accent); font: 300 clamp(1.5rem, 5cqw, 4rem)/1.1 var(--display); text-align: center; }
-  .now .silence { animation: appear 1.2s 1.6s both; }
-  .days .months { margin-top: .5rem; }
-
-  .band { display: grid; gap: 1.25rem; }
-  .band p { margin: 0; font: 300 min(15cqw, 17cqh)/1 var(--display), sans-serif; letter-spacing: .02em; color: var(--accent); }
-  .now .band p { animation: appear 1.6s .5s both; }
-  .plays { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(.2rem, .8cqw, .75rem); align-items: end; height: min(27cqh, 15rem); font-size: 1rem; line-height: 1.4; text-align: center; font-variant-numeric: tabular-nums; }
-  .plays i { display: block; min-height: 1px; height: calc(var(--n) * (min(27cqh, 15rem) - 1.6rem)); background: var(--accent); }
-  .now .plays i { transform-origin: 0 100%; animation: grow 1s calc(.7s + var(--at) * 70ms) cubic-bezier(.22, 1, .36, 1) both; }
-  .band .months { gap: clamp(.2rem, .8cqw, .75rem); margin-top: -.75rem; text-align: center; }
-
-  .year { width: 100%; max-width: 84rem; }
-  .year ol { display: grid; grid-template: repeat(7, 1fr) / repeat(53, 1fr); grid-auto-flow: column; gap: clamp(2px, .28cqw, 5px); margin: 0; padding: 0; list-style: none; }
-  .year li { aspect-ratio: 1; background: var(--title); opacity: .1; }
-  .year li:first-child { grid-row: 4; }
-  .year .l1 { opacity: .35; } .year .l2 { opacity: .55; } .year .l3 { opacity: .75; } .year .l4 { opacity: 1; }
-  .year .long { background: var(--accent); }
-  .year .long.l0 { opacity: 1; background: none; box-shadow: inset 0 0 0 1px var(--accent); }
-  .now .year li { animation: appear .4s calc(.5s + var(--at) * 5ms) backwards; }
-  .year .months { margin-top: .5rem; }
-
-  .lines { position: relative; max-width: 80rem; width: 100%; }
-  .lines svg { display: block; width: 100%; height: min(42cqh, 26rem); overflow: visible; fill: none; stroke-width: 3; }
-  .lines path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
-  .watched { stroke: var(--meta); color: var(--meta); } .made { stroke: var(--accent); color: var(--accent); }
-  .now .lines svg { animation: draw 2.4s .5s cubic-bezier(.5, 0, .1, 1) both; }
-  .lines b { position: absolute; font: 400 clamp(1.25rem, 3cqw, 2rem)/1 var(--display); }
-  .lines b.watched { left: 10%; top: 0; } .lines b.made { right: 17%; top: 0; }
-  .now .lines b { animation: appear .8s 1.2s both; } .now .lines b.made { animation-delay: 2.4s; }
-  .lines .months { margin-top: .75rem; text-align: center; }
-
-  .rebirth { display: grid; gap: clamp(1rem, 4cqh, 2.5rem); color: var(--ink); }
-  .rebirth p { margin: 0; font: 300 min(38cqh, 27cqw)/.8 var(--display); letter-spacing: -.04em; color: #f6d6a2; }
-  .now .rebirth p { animation: appear 1.8s .5s both; }
-  .rebirth ul { display: flex; flex-wrap: wrap; gap: .4rem clamp(1.5rem, 5cqw, 4.5rem); margin: 0; padding: 0; list-style: none; font: 400 clamp(1.125rem, 2.4cqw, 1.625rem)/1.3 var(--display); }
-  .now .rebirth li { animation: rise .8s calc(1.4s + var(--at) * .5s) both; }
-
-  .beat.blue::before { content: ''; position: absolute; inset: 0; background: linear-gradient(#4a8fe6, #1c4f9c 55%, #0a1730); mix-blend-mode: multiply; }
-  .beat.blue::after { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(105deg, rgb(10 23 48 / .6), rgb(10 23 48 / .1) 70%); }
-  .beat.blue > * { z-index: 1; }
-  .now.blue::before { animation: appear 3s both; }
-  .now.blue::after { animation: appear 3s both; }
-  .kept-list { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: clamp(.75rem, 3.5cqh, 2.25rem) clamp(1.5rem, 6cqw, 6rem); margin: 0; }
-  .kept-list div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
-  .kept-list dt { font-size: 1.0625rem; line-height: 1.4; color: var(--quiet); }
-  .kept-list dd { margin: 0; font: 300 clamp(2rem, min(6cqw, 10cqh), 5rem)/1.05 var(--display); }
-  .now .kept-list div { animation: rise .8s calc(1.2s + var(--at) * .18s) both; }
-
-  .deck-home { position: absolute; z-index: 3; left: var(--gutter); top: 1.35rem; font: 400 1.0625rem/1.5 var(--display); text-decoration-color: transparent; }
-  .deck-home:hover { color: inherit; text-decoration-color: currentColor; }
-  .controls { position: absolute; z-index: 3; left: 0; right: 0; bottom: 1.5rem; display: flex; justify-content: center; gap: .5rem; }
-  .controls button { position: relative; overflow: hidden; min-width: 6rem; min-height: 2.75rem; padding: 0 1.1rem; border: 1px solid var(--line); background: var(--ground); color: var(--ink); font: 400 1.0625rem/1 var(--display); cursor: pointer; }
-  .controls button:hover { border-color: var(--accent); }
-  .controls i { position: absolute; inset: 0; background: var(--accent); opacity: .28; transform-origin: 0 0; animation: grow-across var(--time) linear both; }
-  .controls .held i { animation-play-state: paused; }
-
-  @keyframes wipe { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
-  @keyframes wipe-back { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-  @keyframes rise { from { opacity: 0; transform: translateY(1.25rem); } }
-  @keyframes drain { from { opacity: 1; } to { opacity: 0; } }
-  @keyframes grow { from { transform: scaleY(0); } }
-  @keyframes grow-across { from { transform: scaleX(0); } }
-  @keyframes draw { from { clip-path: inset(-1rem 100% -1rem 0); } to { clip-path: inset(-1rem -1rem -1rem 0); } }
-
-  @container (max-width: 44rem) {
-    .world { grid-template-columns: 1fr; gap: .15rem; font-size: 1rem; }
-    .weeks i { width: 1.5cqw; }
-    .worlds .months { margin-left: 0; }
-    .silence { bottom: 2.6rem; }
-    .year ol { grid-template: none / repeat(21, 1fr); grid-auto-flow: row; gap: 3px; }
-    .year li:first-child { grid-row: auto; }
-    .year .months { display: none; }
-    .plays { font-size: .875rem; }
-    .lines b.made { right: 22%; }
-    .kept-list { grid-template-columns: repeat(2, auto); }
-    .controls button { min-width: 5.25rem; }
+  @media (max-width: 40rem) {
+    .jump { bottom: 4rem; margin-right: 1rem; }
+    .jump a { min-width: 1.55rem; padding: 0 .15rem; }
+    .numbers, #year .numbers { grid-template-columns: 1fr 1fr; }
+    .day { padding: .35rem; font-size: 1rem; }
+    .hours span:not(.sixth) { visibility: hidden; }
   }
-  @media (prefers-reduced-motion: reduce) { .beat, .beat::before, .beat::after, .beat * { animation: none !important; } }
 </style>
 
-<div class="deck" role="group" aria-roledescription="carousel" aria-label="A recap of 2026">
-  <a class="deck-home" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-
-  <section class="beat haze">
-    <div class="say">
-      <h2>All year, a countdown ran to the end of 2026. Tonight it runs out.</h2>
+<div class="full">
+  {% for month in year.months %}
+  <section class="{{ month.place }}" id="{{ month.id }}" aria-labelledby="{{ month.id }}-name">
+    <div class="scene">
+      {% if forloop.first %}<h1 id="{{ month.id }}-name">{{ month.name }}</h1>{% else %}<h2 id="{{ month.id }}-name">{{ month.name }}</h2>{% endif %}
+      <p>{{ month.headline }}</p>
     </div>
-    <p class="count">0</p>
+    <div class="facts">
+      <div class="days">
+        <h3>The days</h3>
+        <div class="calendar">
+          {% for letter in letters %}<span class="letter" aria-hidden="true">{{ letter }}</span>{% endfor %}
+          {% for day in month.days %}
+          <div class="day l{{ day.learned }}{% if day.wrote %} wrote{% endif %}" style="--watched: {{ day.watched }}%{% if forloop.first %}; grid-column: {{ month.start }}{% endif %}" title="{{ day.videos }} videos and songs">{{ day.n }}</div>
+          {% endfor %}
+        </div>
+        <p class="note">Colour: progress in Japanese. Dot: I wrote. Line: how much I watched and heard.</p>
+      </div>
+      <div class="events">
+        <h3>What happened</h3>
+        <ol>
+          {% for event in month.events %}<li><b>{{ event.day }}</b><span>{{ event.text }}</span></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <dl class="numbers wide">
+        {% assign s = month.stats %}
+        <div><dt>videos and songs</dt><dd>{{ s.videos }}</dd></div>
+        <div><dt>of them after midnight</dt><dd>{{ s.late }}</dd></div>
+        <div><dt>songs, about</dt><dd>{{ s.songs }}</dd></div>
+        <div><dt>live chat messages</dt><dd>{{ s.messages }}</dd></div>
+        <div><dt>comments</dt><dd>{{ s.comments }}</dd></div>
+        <div><dt>entries on this site</dt><dd>{{ s.entries }}</dd></div>
+        <div><dt>words, written or spoken</dt><dd>{{ s.words }}</dd></div>
+        <div><dt>new kanji</dt><dd>{{ s.kanji }}</dd></div>
+        <div><dt>new Japanese words</dt><dd>{{ s.vocabulary }}</dd></div>
+        <div><dt>Japanese items learned for good</dt><dd>{{ s.burned }}</dd></div>
+        <div><dt>tasks finished</dt><dd>{{ s.tasks }}</dd></div>
+        <div><dt>of my busiest month of making</dt><dd>{{ s.making }}%</dd></div>
+      </dl>
+      <div>
+        <h3>Who I listened to</h3>
+        <ol class="rank">
+          {% for item in month.artists %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div>
+        <h3>On repeat</h3>
+        <ol class="rank">
+          {% for song in month.songs %}<li style="--part: {{ song.count | times: 100 | divided_by: month.songs.first.count }}%"><span>{{ song.name }}<small>{{ song.by }}</small></span><b>{{ song.count }}</b></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div>
+        <h3>Who I watched</h3>
+        <ol class="rank">
+          {% for item in month.channels %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div class="wide">
+        {% if month.kanji == "" %}
+        <h3>No new kanji</h3>
+        <p class="note">Not one. They come back in October.</p>
+        {% else %}
+        <h3>The {{ s.kanji }} kanji I learned</h3>
+        <p class="kanji" lang="ja">{{ month.kanji }}</p>
+        {% endif %}
+      </div>
+      {% if month.quote != "" %}
+      <blockquote class="wide">“{{ month.quote }}”<cite>{{ month.quoted }}</cite></blockquote>
+      {% endif %}
+    </div>
+  </section>
+  {% endfor %}
+
+  <section class="blue" id="year" aria-labelledby="year-name">
+    <div class="scene">
+      <h2 id="year-name">2026</h2>
+      <p>The whole year, from grey to blue.</p>
+    </div>
+    <div class="facts">
+      {% assign s = year.total %}
+      <dl class="numbers wide">
+        <div><dt>videos and songs</dt><dd>25,216</dd></div>
+        <div><dt>live chat messages</dt><dd>3,737</dd></div>
+        <div><dt>comments</dt><dd>2,062</dd></div>
+        <div><dt>entries</dt><dd>{{ s.entries }}</dd></div>
+        <div><dt>words, written or spoken</dt><dd>55,823</dd></div>
+        <div><dt>new kanji</dt><dd>{{ s.kanji }}</dd></div>
+        <div><dt>new Japanese words</dt><dd>2,507</dd></div>
+        <div><dt>levels of WaniKani</dt><dd>20</dd></div>
+        <div><dt>tasks finished</dt><dd>{{ s.tasks }}</dd></div>
+      </dl>
+      <div class="wide">
+        <h3>Month by month</h3>
+        <div class="table" tabindex="0" role="region" aria-label="Every number for each month">
+          <table>
+            <thead><tr><th scope="col"></th>{% for month in year.months %}<th scope="col">{{ month.name | slice: 0, 3 }}</th>{% endfor %}<th scope="col">Year</th></tr></thead>
+            <tbody>
+              {% for row in year.table %}<tr><th scope="row">{{ row.name }}</th>{% for cell in row.cells %}<td style="--part: {{ cell.part }}%">{{ cell.value }}</td>{% endfor %}<td>{{ row.total }}</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="wide">
+        <h3>The hours I watched and listened</h3>
+        <div class="hours">
+          {% for hour in year.hours %}{% assign sixth = hour.hour | modulo: 6 %}<div title="{{ hour.count }}"><i style="--part: {{ hour.part }}%"></i><span{% if sixth == 0 %} class="sixth"{% endif %}>{{ hour.hour }}</span></div>{% endfor %}
+        </div>
+        <p class="note">Most of it was at 7 in the evening. But 2,163 videos and songs were between midnight and 5.</p>
+      </div>
+      <div class="wide">
+        <h3>The records</h3>
+        <ul class="records">
+          <li><b>289</b> videos in one day, on 7 February.</li>
+          <li><b>112</b> songs by one composer in one day, on 3 December.</li>
+          <li><b>126</b> Japanese items learned for good in one day, on 4 October.</li>
+          <li><b>6,608</b> words in one entry, on 24 December, the day I was too tired to talk.</li>
+          <li><b>191</b> days without an entry, from May to November.</li>
+          <li><b>97</b> days on one level of WaniKani. The fastest took 10.</li>
+          <li><b>36</b> days in a row without progress in Japanese, and then I came back.</li>
+        </ul>
+      </div>
+      <div class="half">
+        <h3>The artists of the year</h3>
+        <ol class="rank">
+          {% for item in year.artists %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div class="half">
+        <h3>The channels of the year</h3>
+        <ol class="rank">
+          {% for item in year.channels %}<li style="--part: {{ item.part }}%"><span>{{ item.name }}</span><b>{{ item.count }}</b></li>
+          {% endfor %}
+        </ol>
+      </div>
+      <p class="wide"><a class="play" href="{{ '/2026/year/' | relative_url }}">Play the year in nine slides</a></p>
+    </div>
   </section>
 
-  <section class="beat neon">
-    <div class="say">
-      <h2>I spent much of it in other people’s worlds.</h2>
-      <p class="aside">Each light is a week. The brighter it is, the deeper I was in.</p>
-    </div>
-    <div class="figure worlds"></div>
-  </section>
-
-  <section class="beat snow fade" data-time="11">
-    <div class="say">
-      <h2>“I have stopped seeing the colors in life.”</h2>
-      <p class="aside">25 April. Two days later I opened a new project: an operating system of my own.</p>
-    </div>
-  </section>
-
-  <section class="beat sea" data-time="11">
-    <div class="rain" aria-hidden="true"></div>
-    <div class="say">
-      <h2>Then came a hard turn at home, and I stopped writing.</h2>
-      <p class="aside">Each line is a day I wrote. In the rainy season I sent strangers about 2,600 live chat messages instead.</p>
-    </div>
-    <div class="figure days">
-      <svg viewBox="0 0 365 100" preserveAspectRatio="none" aria-hidden="true"></svg>
-      <div class="silence">191 days</div>
-    </div>
-  </section>
-
-  <section class="beat gold">
-    <div class="say">
-      <h2>One band filled my September. I never wrote about them.</h2>
-      <p class="aside">Hitsujibungaku, about 660 plays. That is more than any other artist.</p>
-    </div>
-    <div class="figure band">
-      <p lang="ja">羊文学</p>
-      <div class="plays"></div>
-    </div>
-  </section>
-
-  <section class="beat farm" data-time="11">
-    <div class="say">
-      <h2>In Japanese, level&nbsp;11 became level&nbsp;31.</h2>
-      <p class="aside">Most levels took about two weeks. One took 97 days, marked here in rust. I came back and finished it.</p>
-    </div>
-    <div class="figure year"><ol aria-hidden="true"></ol></div>
-  </section>
-
-  <section class="beat neon">
-    <div class="say">
-      <h2>I watched less. I made more.</h2>
-      <p class="aside">From January to December, I watched about a third as many videos and made about five times as much on GitHub. Machines helped.</p>
-    </div>
-    <div class="figure lines">
-      <svg viewBox="0 0 120 100" preserveAspectRatio="none" aria-hidden="true"></svg>
-      <b class="watched">Watched</b><b class="made">Made</b>
-    </div>
-  </section>
-
-  <section class="beat haze" data-time="11">
-    <div class="say">
-      <h2>I let go of a story I loved, and gave the day a name: Rebirth Day.</h2>
-    </div>
-    <div class="figure rebirth">
-      <p>11.12</p>
-      <ul><li>Write it down.</li><li>Give it a day.</li><li>Let it change you.</li></ul>
-    </div>
-  </section>
-
-  <section class="beat blue">
-    <div class="say">
-      <h2>Grey to blue. This is what I kept.</h2>
-    </div>
-    <dl class="figure kept-list">
-      <div><dt>entries written</dt><dd>47</dd></div>
-      <div><dt>new kanji, nearly</dt><dd>700</dd></div>
-      <div><dt>levels of Japanese</dt><dd>20</dd></div>
-      <div><dt>band on repeat</dt><dd>1</dd></div>
-      <div><dt>degree, collected at last</dt><dd>1</dd></div>
-      <div><dt>days left</dt><dd>0</dd></div>
-    </dl>
-  </section>
-
-  <div class="controls">
-    <button type="button" data-step="-1">Back</button>
-    <button type="button" class="hold"><i></i><span>Pause</span></button>
-    <button type="button" data-step="1">Next</button>
-  </div>
+  <nav class="jump" aria-label="Months">
+    {% for month in year.months %}<a href="#{{ month.id }}" aria-label="{{ month.name }}">{{ month.name | slice: 0 }}</a>{% endfor %}<a href="#year">Year</a>
+  </nav>
 </div>
 
 <script>
+  // The bar shows the month on the screen, in the colours of its place
   (() => {
-    const deck = document.querySelector('.deck');
-    const find = (query) => deck.querySelector(query);
-    const months = `<div class="months" aria-hidden="true">${[...'JFMAMJJASOND'].map((name) => `<span>${name}</span>`).join('')}</div>`;
-
-    // One digit for each week, from 0 (nothing) to 4 (all of it)
-    const worlds = [
-      ['Signalis', '3232332242200132222422432120210033320112211221110103'],
-      ['Expedition 33', '0421000000000000000000000000000013111000000001000000'],
-      ['Shogun', '0000002200004300001000000000000000000000000000000000'],
-      ['NieR: Automata', '0000230000000000330300001223143323000000000320311022'],
-      ['A Scene at the Sea', '0000000000000000000000000000000000000003200000000001'],
-      ['Link Click', '0000000000000000000000000000000000000022200000000000'],
-      ['Dispatch', '2210010110000000000110001010011000000000031100000000'],
-      ['Alice in Borderland', '0000000000000000000000000000000000000000000000044211'],
-      ['Mare', '0000000000000000000000000000000000000000000000001233'],
-    ];
-    find('.worlds').innerHTML = worlds.map(([name, weeks]) => `<div class="world"><span>${name}</span><div class="weeks">${
-      [...weeks].map((level, at) => `<i class="l${level}" style="--at:${at}"></i>`).join('')}</div></div>`).join('') + months;
-
-    // The days of the year with a post
-    const written = [1, 64, 65, 68, 69, 70, 73, 76, 90, 91, 93, 94, 95, 96, 97, 99, 100, 101, 102, 103, 104, 105, 106, 108, 109, 115, 138, 330, 333, 334, 335, 337, 339, 342, 345, 347, 351, 353, 354, 356, 357, 358, 359, 361, 362];
-    find('.days svg').innerHTML = `<g class="kept">${written.map((day) => `<rect x="${day - 1}" width="1" height="100"/>`).join('')}</g>`;
-    find('.days').insertAdjacentHTML('beforeend', months);
-
-    const plays = [0, 26, 20, 171, 67, 13, 6, 0, 217, 140, 1, 0];
-    find('.plays').innerHTML = plays.map((count, at) => `<div>${count || ''}<i style="--n:${count / 217};--at:${at}"></i></div>`).join('');
-    find('.band').insertAdjacentHTML('beforeend', months);
-
-    // One digit for each day, from 0 (nothing new) to 4 (a lot). Days 194 to 291 are level 26.
-    const learned = '10222121032222222403223123230203142222024310131321022033220142422240243320320421304203042232243311442304331223113114224120423022223230422231322314214332332231242142222134321044221331112232233303022000000000000000000000000000300000000000000000000000000000000000021013323144341442212323232232202232221342022032223101222042101010121222222212321111234212322123212003320';
-    find('.year ol').innerHTML = [...learned].map((level, at) => `<li class="l${level}${at >= 193 && at <= 290 ? ' long' : ''}" style="--at:${at}"></li>`).join('');
-    find('.year').insertAdjacentHTML('beforeend', months);
-
-    // Each month as a part of the highest month
-    const line = (values) => values.map((value, at) => `${at ? 'L' : 'M'}${at * 10 + 5} ${100 - value}`).join('');
-    find('.lines svg').innerHTML = `<path class="watched" d="${line([100, 83, 58, 56, 57, 49, 45, 37, 38, 39, 27, 34])}"/><path class="made" d="${line([15, 10, 9, 10, 5, 9, 8, 11, 19, 29, 100, 80])}"/>`;
-    find('.lines').insertAdjacentHTML('beforeend', months);
-    deck.querySelectorAll('.rebirth li, .kept-list div').forEach((item) => item.style.setProperty('--at', [...item.parentElement.children].indexOf(item)));
-
-    const beats = [...deck.querySelectorAll('.beat')];
-    const [back, hold, next] = deck.querySelectorAll('.controls button');
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let at = -1;
-    let held = still;
-
-    const countDown = () => {
-      const number = find('.count');
-      const start = performance.now();
-      const tick = (now) => {
-        const part = Math.min(1, Math.max(0, now - start - 500) / 3200);
-        number.textContent = Math.round(365 * (1 - part) ** 3);
-        if (part < 1 && at === 0) requestAnimationFrame(tick);
-        else number.textContent = 0;
-      };
-      requestAnimationFrame(tick);
-    };
-    const showHold = () => {
-      hold.classList.toggle('held', held);
-      hold.lastElementChild.textContent = at === beats.length - 1 ? 'Replay' : held ? 'Play' : 'Pause';
-    };
-    const go = (to) => {
-      if (to < 0 || to >= beats.length || to === at) return;
-      deck.classList.toggle('back', to < at);
-      const before = at;
-      at = to;
-      beats.forEach((beat, index) => {
-        beat.classList.toggle('now', index === at);
-        beat.classList.toggle('was', index === before);
-        beat.inert = index !== at;
-      });
-      // The controls and the link take the colours of the slide
-      const colours = ['haze', 'neon', 'snow', 'sea', 'gold', 'farm', 'blue'].find((name) => beats[at].classList.contains(name));
-      find('.controls').className = `controls ${colours}`;
-      find('.deck-home').className = `deck-home ${colours}`;
-      find('.deck-home').style.color = 'var(--title)';
-      back.disabled = at === 0;
-      next.disabled = at === beats.length - 1;
-      const bar = document.createElement('i'); // A new bar starts from zero
-      bar.hidden = next.disabled || still;
-      hold.style.setProperty('--time', `${beats[at].dataset.time ?? 9}s`);
-      bar.addEventListener('animationend', () => go(at + 1));
-      hold.firstElementChild.replaceWith(bar);
-      showHold();
-      if (at === 0 && !still) countDown();
-    };
-    const toggle = () => {
-      if (at === beats.length - 1) { held = still; go(0); } else { held = !held; showHold(); }
-    };
-
-    back.addEventListener('click', () => go(at - 1));
-    next.addEventListener('click', () => go(at + 1));
-    hold.addEventListener('click', toggle);
-    const onKey = (event) => {
-      if (!deck.isConnected) { removeEventListener('keydown', onKey); return; } // The site replaced this page
-      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
-      if (event.key === 'ArrowRight') go(at + 1);
-      else if (event.key === 'ArrowLeft') go(at - 1);
-      else if (event.key === ' ' && !event.target.closest('button, a')) toggle();
-      else return;
-      event.preventDefault();
-    };
-    addEventListener('keydown', onKey);
-    let from;
-    deck.addEventListener('pointerdown', ({ clientX }) => { from = clientX; });
-    deck.addEventListener('pointerup', ({ clientX }) => {
-      if (Math.abs(clientX - from) > 44) go(at + (clientX < from ? 1 : -1));
-    });
-    go(0);
+    const jump = document.querySelector('.jump');
+    const seen = new IntersectionObserver((entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!isIntersecting) continue;
+        jump.className = `jump ${target.className}`;
+        for (const link of jump.children) link.toggleAttribute('aria-current', link.hash === `#${target.id}`);
+      }
+    }, { rootMargin: '-50% 0px' });
+    document.querySelectorAll('.full > section').forEach((section) => seen.observe(section));
   })();
 </script>
