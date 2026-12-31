@@ -36,7 +36,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .day.l1 { --level: 13%; } .day.l2 { --level: 26%; } .day.l3 { --level: 40%; } .day.l4 { --level: 56%; }
 
   .events ol { columns: 2; column-gap: clamp(2rem, 4vw, 4rem); }
-  .events li { break-inside: avoid; display: grid; grid-template-columns: 3.5rem 1fr; align-items: baseline; padding: .5rem 0; font-size: 1.1875rem; line-height: 1.5; }
+  .events li { break-inside: avoid; display: grid; grid-template-columns: 3.75rem 1fr; align-items: baseline; padding: .5rem 0; font-size: 1.1875rem; line-height: 1.5; }
   .events b { font: 300 1.75rem/1 var(--display); color: var(--accent); font-variant-numeric: tabular-nums; }
 
   .numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 2.25rem 2rem; }
@@ -129,12 +129,12 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
           {% for day in month.days %}<span class="day l{{ day.played }}"{% if forloop.first %} style="grid-column: {{ month.start }}"{% endif %}>{{ day.n }}</span>
           {% endfor %}
         </div>
-        <p class="note">The most was {{ month.busiest.videos }}, on the {{ month.busiest.day }}{% case month.busiest.day %}{% when 1, 21, 31 %}st{% when 2, 22 %}nd{% when 3, 23 %}rd{% else %}th{% endcase %}. A stronger colour is more.</p>
+        <p class="note">The most was {{ month.busiest.videos }}, on the {{ month.busiest.day }}{% case month.busiest.day %}{% when 1, 21, 31 %}st{% when 2, 22 %}nd{% when 3, 23 %}rd{% else %}th{% endcase %}. A stronger colour is more. Shorts are not in here.</p>
       </div>
       <dl class="numbers wide">
         {% assign s = month.stats %}
-        <div><dt>videos and songs</dt><dd>{{ s.videos }}</dd></div>
-        <div><dt>of them after midnight</dt><dd>{{ s.late }}</dd></div>
+        <div><dt>videos</dt><dd>{{ s.videos }}</dd></div>
+        <div><dt>Shorts</dt><dd>{{ s.shorts }}</dd></div>
         <div><dt>songs, about</dt><dd>{{ s.songs }}</dd></div>
         <div><dt>live chat messages</dt><dd>{{ s.messages }}</dd></div>
         <div><dt>comments</dt><dd>{{ s.comments }}</dd></div>
@@ -145,6 +145,12 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         <div><dt>Japanese items learned for good</dt><dd>{{ s.burned }}</dd></div>
         <div><dt>tasks finished</dt><dd>{{ s.tasks }}</dd></div>
         <div><dt>of my busiest month of making</dt><dd>{{ s.making }}%</dd></div>
+        <div><dt>steps, with my phone</dt><dd>{{ s.steps }}</dd></div>
+        <div><dt>walks, runs and rides</dt><dd>{{ s.workouts }}</dd></div>
+        <div><dt>Google searches</dt><dd>{{ s.searches }}</dd></div>
+        <div><dt>of them for Japanese words</dt><dd>{{ s.lookups }}</dd></div>
+        <div><dt>videos I liked</dt><dd>{{ s.likes }}</dd></div>
+        <div><dt>opened after midnight</dt><dd>{{ s.late }}</dd></div>
       </dl>
       <div>
         <h3>Who I listened to</h3>
@@ -191,8 +197,9 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
     <div class="facts">
       {% assign s = year.total %}
       <dl class="numbers wide">
-        <div><dt>videos and songs</dt><dd>25,216</dd></div>
-        <div><dt>of them songs, about</dt><dd>4,436</dd></div>
+        <div><dt>videos</dt><dd>10,771</dd></div>
+        <div><dt>Shorts</dt><dd>9,676</dd></div>
+        <div><dt>songs, about</dt><dd>4,769</dd></div>
         <div><dt>live chat messages</dt><dd>3,737</dd></div>
         <div><dt>comments</dt><dd>2,062</dd></div>
         <div><dt>entries</dt><dd>{{ s.entries }}</dd></div>
@@ -200,7 +207,6 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         <div><dt>new kanji</dt><dd>{{ s.kanji }}</dd></div>
         <div><dt>new Japanese words</dt><dd>2,507</dd></div>
         <div><dt>levels of WaniKani</dt><dd>20</dd></div>
-        <div><dt>tasks finished</dt><dd>{{ s.tasks }}</dd></div>
       </dl>
       <div class="wide">
         <h3>Month by month</h3>
@@ -215,21 +221,30 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
         </div>
       </div>
       <div class="wide">
-        <h3>The hours I watched and listened</h3>
+        <h3>The time of day I opened them</h3>
         <div class="hours">
           {% for hour in year.hours %}{% assign sixth = hour.hour | modulo: 6 %}<div title="{{ hour.count }}"><i style="--part: {{ hour.part }}%"></i><span{% if sixth == 0 %} class="sixth"{% endif %}>{{ hour.hour }}</span></div>{% endfor %}
         </div>
-        <p class="note">Most of it was at 7 in the evening. But 2,163 videos and songs were between midnight and 5.</p>
+        <p class="note">Most of it was at 7 in the evening. But 2,163 were between midnight and 5.</p>
+      </div>
+      <div class="events wide">
+        <h3>What I made</h3>
+        <ol>
+          {% for thing in year.made %}<li><b>{{ thing.month }}</b><span>{{ thing.text }}</span></li>
+          {% endfor %}
+        </ol>
       </div>
       <div class="wide">
         <h3>The records</h3>
         <ul class="records">
-          <li><b>289</b> videos in one day, on <a href="#{{ year.months[1].id }}">7 February</a>.</li>
-          <li><b>48</b> plays of the song of the year: <a href="{{ year.songs[0].url }}" target="_blank" rel="noopener">Goodbye</a> by <a href="https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw" target="_blank" rel="noopener">toe</a>, in all its versions.</li>
+          <li><b>261</b> Shorts in one day, on <a href="#{{ year.months[1].id }}">7 February</a>.</li>
+          <li><b>86</b> videos in one day, on <a href="#{{ year.months[11].id }}">1 December</a>.</li>
+          <li><b>47</b> plays of the song of the year: <a href="{{ year.songs[0].url }}" target="_blank" rel="noopener">Goodbye</a> by <a href="https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw" target="_blank" rel="noopener">toe</a>, in all its versions.</li>
           <li><b>117</b> songs by <a href="{{ year.artists[1].url }}" target="_blank" rel="noopener">Yutaka Yamada</a> in one day, on 3 December.</li>
           <li><b>126</b> Japanese items learned for good in one day, on <a href="#{{ year.months[9].id }}">4 October</a>.</li>
           <li><b>6,608</b> words in one entry, on <a href="{{ '/blog/daily-2026-12-24/' | relative_url }}">24 December</a>, the day I was too tired to talk.</li>
           <li><b>191</b> days without an entry, from <a href="{{ '/blog/daily-2026-05-18/' | relative_url }}">May</a> to <a href="{{ '/blog/daily-2026-11-26/' | relative_url }}">November</a>.</li>
+          <li><b>10,739</b> steps in one day, on <a href="#{{ year.months[0].id }}">5 January</a>.</li>
           <li><b>97</b> days on <a href="https://www.wanikani.com/level/26" target="_blank" rel="noopener">one level of WaniKani</a>. The fastest took 10.</li>
           <li><b>36</b> days in a row without progress in Japanese, and then I came back.</li>
         </ul>
@@ -240,7 +255,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
           {% for item in year.artists %}<li style="--part: {{ item.part }}%"><span><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></span><b>{{ item.count }}</b></li>
           {% endfor %}
         </ol>
-        <p class="note">About 3,300 of my 4,436 songs were on YouTube, not on YouTube Music.</p>
+        <p class="note">About 3,600 of my 4,769 songs were on YouTube, not on YouTube Music.</p>
       </div>
       <div>
         <h3>The songs of the year</h3>

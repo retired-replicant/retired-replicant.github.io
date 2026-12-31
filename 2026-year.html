@@ -179,7 +179,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   <section class="beat gold">
     <div class="say">
       <h2>One band filled my September. I never wrote about them.</h2>
-      <p class="aside"><a href="https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg" target="_blank" rel="noopener">Hitsujibungaku</a>, about 670 plays. That is more than any other artist.</p>
+      <p class="aside"><a href="https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg" target="_blank" rel="noopener">Hitsujibungaku</a>, about 660 plays. That is more than any other artist.</p>
     </div>
     <div class="figure band">
       <p lang="ja"><a href="https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg" target="_blank" rel="noopener">羊文学</a></p>
@@ -197,12 +197,12 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 
   <section class="beat neon">
     <div class="say">
-      <h2>I watched less. I made more.</h2>
-      <p class="aside">From January to December, I watched about a third as many videos and made about five times as much on GitHub. Machines helped.</p>
+      <h2>I let go of Shorts. I made more.</h2>
+      <p class="aside">From January to December, I went from 3,142 Shorts a month to 51, and made about five times as much on GitHub. Machines helped.</p>
     </div>
     <div class="figure lines">
       <svg viewBox="0 0 120 100" preserveAspectRatio="none" aria-hidden="true"></svg>
-      <b class="watched">Watched</b><b class="made">Made</b>
+      <b class="watched">Shorts</b><b class="made">Made</b>
     </div>
   </section>
 
@@ -263,8 +263,8 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
     find('.days svg').innerHTML = `<g class="kept">${written.map((day) => `<rect x="${day - 1}" width="1" height="100"/>`).join('')}</g>`;
     find('.days').insertAdjacentHTML('beforeend', months);
 
-    const plays = [0, 26, 20, 171, 67, 13, 6, 0, 221, 144, 1, 0];
-    find('.plays').innerHTML = plays.map((count, at) => `<div>${count || ''}<i style="--n:${count / 221};--at:${at}"></i></div>`).join('');
+    const plays = [0, 22, 19, 171, 66, 13, 6, 0, 222, 144, 1, 0];
+    find('.plays').innerHTML = plays.map((count, at) => `<div>${count || ''}<i style="--n:${count / 222};--at:${at}"></i></div>`).join('');
     find('.band').insertAdjacentHTML('beforeend', months);
 
     // One digit for each day, from 0 (nothing new) to 4 (a lot). Days 194 to 291 are level 26.
@@ -274,7 +274,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
 
     // Each month as a part of the highest month
     const line = (values) => values.map((value, at) => `${at ? 'L' : 'M'}${at * 10 + 5} ${100 - value}`).join('');
-    find('.lines svg').innerHTML = `<path class="watched" d="${line([100, 83, 58, 56, 57, 49, 45, 37, 38, 39, 27, 34])}"/><path class="made" d="${line([15, 10, 9, 10, 5, 9, 8, 11, 19, 29, 100, 80])}"/>`;
+    find('.lines svg').innerHTML = `<path class="watched" d="${line([100, 82, 39, 26, 20, 9, 12, 7, 5, 4, 2, 2])}"/><path class="made" d="${line([15, 10, 9, 10, 5, 9, 8, 11, 19, 29, 100, 80])}"/>`;
     find('.lines').insertAdjacentHTML('beforeend', months);
     deck.querySelectorAll('.rebirth li, .kept-list div').forEach((item) => item.style.setProperty('--at', [...item.parentElement.children].indexOf(item)));
 

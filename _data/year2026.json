@@ -12,52 +12,52 @@
     {
      "n": 1,
      "learned": 1,
-     "videos": 205,
+     "videos": 44,
      "wrote": true,
-     "played": 4,
+     "played": 3,
      "entry": "/blog/daily-2026-01-01/"
     },
     {
      "n": 2,
      "learned": 0,
-     "videos": 73,
+     "videos": 28,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 3,
      "learned": 2,
-     "videos": 83,
+     "videos": 31,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 4,
      "learned": 2,
-     "videos": 187,
+     "videos": 36,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 5,
      "learned": 2,
-     "videos": 162,
+     "videos": 38,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 6,
      "learned": 1,
-     "videos": 80,
+     "videos": 12,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 7,
      "learned": 2,
-     "videos": 130,
+     "videos": 45,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 8,
@@ -69,79 +69,79 @@
     {
      "n": 9,
      "learned": 0,
-     "videos": 7,
+     "videos": 5,
      "wrote": false,
      "played": 1
     },
     {
      "n": 10,
      "learned": 3,
-     "videos": 149,
+     "videos": 35,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 11,
      "learned": 2,
-     "videos": 188,
+     "videos": 26,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 12,
      "learned": 2,
-     "videos": 284,
+     "videos": 46,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 13,
      "learned": 2,
-     "videos": 197,
+     "videos": 22,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 14,
      "learned": 2,
-     "videos": 196,
+     "videos": 20,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 15,
      "learned": 2,
-     "videos": 153,
+     "videos": 30,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 16,
      "learned": 2,
-     "videos": 182,
+     "videos": 14,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 17,
      "learned": 2,
-     "videos": 146,
+     "videos": 41,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 18,
      "learned": 4,
-     "videos": 123,
+     "videos": 33,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 19,
      "learned": 0,
-     "videos": 78,
+     "videos": 17,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 20,
@@ -153,77 +153,77 @@
     {
      "n": 21,
      "learned": 2,
-     "videos": 138,
+     "videos": 15,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 22,
      "learned": 2,
-     "videos": 37,
+     "videos": 7,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 23,
      "learned": 3,
-     "videos": 24,
+     "videos": 6,
      "wrote": false,
      "played": 1
     },
     {
      "n": 24,
      "learned": 1,
-     "videos": 284,
+     "videos": 43,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 25,
      "learned": 2,
-     "videos": 159,
+     "videos": 42,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 26,
      "learned": 3,
-     "videos": 232,
+     "videos": 50,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 27,
      "learned": 2,
-     "videos": 63,
+     "videos": 18,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 28,
      "learned": 3,
-     "videos": 95,
+     "videos": 37,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 29,
      "learned": 0,
-     "videos": 81,
+     "videos": 32,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 30,
      "learned": 2,
-     "videos": 148,
+     "videos": 58,
      "wrote": false,
      "played": 4
     },
     {
      "n": 31,
      "learned": 0,
-     "videos": 161,
+     "videos": 72,
      "wrote": false,
      "played": 4
     }
@@ -240,6 +240,10 @@
      "entry": "/blog/daily-2026-01-01/"
     },
     {
+     "day": "3",
+     "text": "A bike ride of 68 minutes, the longest of the year."
+    },
+    {
      "day": "4",
      "text": "<a href=\"https://www.wanikani.com/level/12\" target=\"_blank\" rel=\"noopener\">WaniKani level 12</a>."
     },
@@ -248,8 +252,12 @@
      "text": "First listen to <a href=\"https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A\" target=\"_blank\" rel=\"noopener\">tiny yawn</a>. They became one of the bands of the year."
     },
     {
+     "day": "5",
+     "text": "10,739 steps, the most of the year."
+    },
+    {
      "day": "10",
-     "text": "Back into <a href=\"https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33\" target=\"_blank\" rel=\"noopener\">Expedition 33</a>. Two days later I watched 36 videos about it in one day."
+     "text": "Back into <a href=\"https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33\" target=\"_blank\" rel=\"noopener\">Expedition 33</a>. Two days later I opened 17 videos and 19 Shorts about it in one day."
     },
     {
      "day": "20",
@@ -257,8 +265,8 @@
     }
    ],
    "stats": {
-    "videos": 4049,
-    "songs": 321,
+    "videos": 583,
+    "songs": 324,
     "messages": 6,
     "comments": 94,
     "tasks": 30,
@@ -269,12 +277,18 @@
     "burned": 80,
     "late": 413,
     "japanese": 26,
-    "making": 15
+    "making": 15,
+    "steps": 68736,
+    "workouts": 22,
+    "searches": 316,
+    "lookups": 2,
+    "likes": 7,
+    "shorts": 3142
    },
    "artists": [
     {
      "name": "tiny yawn",
-     "count": 80,
+     "count": 81,
      "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
      "part": 100
     },
@@ -286,27 +300,21 @@
     },
     {
      "name": "haruka nakamura",
-     "count": 20,
+     "count": 19,
      "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
-     "part": 25
+     "part": 23
     },
     {
      "name": "Mariya Takeuchi",
      "count": 19,
      "url": "https://www.youtube.com/channel/UCFCHKsT1ZY2aLUAbWW1lJGA",
-     "part": 24
+     "part": 23
     },
     {
      "name": "nectry",
      "count": 17,
      "url": "https://www.youtube.com/channel/UC_bX7MPfG4O0QpL2D91B25w",
      "part": 21
-    },
-    {
-     "name": "Lofi and ambient mixes",
-     "count": 12,
-     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 15
     },
     {
      "name": "YeYe",
@@ -319,6 +327,12 @@
      "count": 9,
      "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
      "part": 11
+    },
+    {
+     "name": "雪国",
+     "count": 8,
+     "url": "https://www.youtube.com/channel/UChaJgmvmEGlZmuEZNLIo5Vw",
+     "part": 10
     }
    ],
    "songs": [
@@ -341,10 +355,10 @@
     {
      "name": "how i got home",
      "by": "nectry & dvw logic",
-     "count": 13,
+     "count": 12,
      "url": "https://www.youtube.com/watch?v=1_C0tNxX6Zk",
      "home": "https://www.youtube.com/channel/UC_bX7MPfG4O0QpL2D91B25w",
-     "part": 68
+     "part": 63
     },
     {
      "name": "ゆらゆら",
@@ -389,58 +403,58 @@
    ],
    "channels": [
     {
-     "name": "Tokyo Sims",
-     "count": 82,
-     "url": "https://www.youtube.com/channel/UC1OladBAODagynp3m5gYRLw",
+     "name": "Ludwig",
+     "count": 43,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 100
     },
     {
+     "name": "Asmongold TV",
+     "count": 28,
+     "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
+     "part": 65
+    },
+    {
      "name": "The PrimeTime",
-     "count": 67,
+     "count": 25,
      "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 82
+     "part": 58
     },
     {
-     "name": "Ludwig",
-     "count": 62,
-     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 76
+     "name": "Squeex Daily",
+     "count": 22,
+     "url": "https://www.youtube.com/channel/UCwQpaGXSUfF7dRVyH1VdBkQ",
+     "part": 51
     },
     {
-     "name": "TraxNYC Diamond Jewelry",
-     "count": 60,
-     "url": "https://www.youtube.com/channel/UC4P8ylz0_93VaFDtO8CXRNQ",
-     "part": 73
+     "name": "ScoopCast",
+     "count": 16,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
+     "part": 37
     },
     {
-     "name": "Sambucha",
-     "count": 53,
-     "url": "https://www.youtube.com/channel/UCWBWgCD4oAqT3hUeq40SCUw",
-     "part": 65
+     "name": "Theo - t3․gg",
+     "count": 15,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+     "part": 35
     },
     {
-     "name": "ImGoochy",
-     "count": 53,
-     "url": "https://www.youtube.com/channel/UChXI8QSzITrct1rN38ifRLQ",
-     "part": 65
+     "name": "Ludwin",
+     "count": 11,
+     "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
+     "part": 26
     },
     {
-     "name": "MrBeast",
-     "count": 52,
-     "url": "https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA",
-     "part": 63
-    },
-    {
-     "name": "IShowSpeed",
-     "count": 51,
-     "url": "https://www.youtube.com/channel/UCWsDFcIhY2DBi3GB5uykGXA",
-     "part": 62
+     "name": "Tanuki",
+     "count": 11,
+     "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
+     "part": 26
     }
    ],
    "kanji": "拾波神追共秒育昔良戦流待意彼島消倍息根動商疲階寒族員深童都章暑第庭湯歯温登植着期悪港祭泉短僕合野勉旅球俺暗整様問想橋士標緑詩練銀館題鏡然選賞皆殺疑料",
    "busiest": {
-    "day": 12,
-    "videos": 284
+    "videos": 72,
+    "day": 31
    },
    "written": 1,
    "source": "/blog/daily-2026-01-01/"
@@ -457,198 +471,198 @@
     {
      "n": 1,
      "learned": 3,
-     "videos": 271,
+     "videos": 54,
      "wrote": false,
      "played": 4
     },
     {
      "n": 2,
      "learned": 1,
-     "videos": 134,
+     "videos": 47,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 3,
      "learned": 4,
-     "videos": 157,
+     "videos": 21,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 4,
      "learned": 2,
-     "videos": 150,
+     "videos": 21,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 5,
      "learned": 2,
-     "videos": 134,
+     "videos": 20,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 6,
      "learned": 2,
-     "videos": 188,
+     "videos": 48,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 7,
      "learned": 2,
-     "videos": 289,
+     "videos": 28,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 8,
      "learned": 0,
-     "videos": 191,
+     "videos": 53,
      "wrote": false,
      "played": 4
     },
     {
      "n": 9,
      "learned": 2,
-     "videos": 179,
+     "videos": 43,
      "wrote": false,
-     "played": 4
+     "played": 3
     },
     {
      "n": 10,
      "learned": 4,
-     "videos": 177,
-     "wrote": false,
-     "played": 4
-    },
-    {
-     "n": 11,
-     "learned": 3,
-     "videos": 81,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 12,
-     "learned": 1,
-     "videos": 204,
-     "wrote": false,
-     "played": 4
-    },
-    {
-     "n": 13,
-     "learned": 0,
-     "videos": 53,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 14,
-     "learned": 1,
-     "videos": 148,
-     "wrote": false,
-     "played": 4
-    },
-    {
-     "n": 15,
-     "learned": 3,
-     "videos": 49,
+     "videos": 35,
      "wrote": false,
      "played": 2
     },
     {
+     "n": 11,
+     "learned": 3,
+     "videos": 29,
+     "wrote": false,
+     "played": 2
+    },
+    {
+     "n": 12,
+     "learned": 1,
+     "videos": 40,
+     "wrote": false,
+     "played": 2
+    },
+    {
+     "n": 13,
+     "learned": 0,
+     "videos": 20,
+     "wrote": false,
+     "played": 1
+    },
+    {
+     "n": 14,
+     "learned": 1,
+     "videos": 12,
+     "wrote": false,
+     "played": 1
+    },
+    {
+     "n": 15,
+     "learned": 3,
+     "videos": 20,
+     "wrote": false,
+     "played": 1
+    },
+    {
      "n": 16,
      "learned": 1,
-     "videos": 115,
+     "videos": 23,
      "wrote": false,
-     "played": 4
+     "played": 1
     },
     {
      "n": 17,
      "learned": 3,
-     "videos": 5,
+     "videos": 3,
      "wrote": false,
      "played": 1
     },
     {
      "n": 18,
      "learned": 2,
-     "videos": 31,
+     "videos": 10,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 19,
      "learned": 1,
-     "videos": 17,
+     "videos": 9,
      "wrote": false,
      "played": 1
     },
     {
      "n": 20,
      "learned": 0,
-     "videos": 16,
+     "videos": 8,
      "wrote": false,
      "played": 1
     },
     {
      "n": 21,
      "learned": 2,
-     "videos": 66,
+     "videos": 8,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 22,
      "learned": 2,
-     "videos": 67,
+     "videos": 6,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 23,
      "learned": 0,
-     "videos": 89,
+     "videos": 22,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 24,
      "learned": 3,
-     "videos": 55,
+     "videos": 27,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 25,
      "learned": 3,
-     "videos": 113,
+     "videos": 33,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 26,
      "learned": 2,
-     "videos": 115,
+     "videos": 28,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 27,
      "learned": 2,
-     "videos": 169,
+     "videos": 62,
      "wrote": false,
      "played": 4
     },
     {
      "n": 28,
      "learned": 0,
-     "videos": 81,
+     "videos": 38,
      "wrote": false,
-     "played": 3
+     "played": 2
     }
    ],
    "events": [
@@ -666,7 +680,7 @@
     },
     {
      "day": "7",
-     "text": "289 videos in one day, the most of the year."
+     "text": "261 Shorts in one day, the most of the year."
     },
     {
      "day": "11",
@@ -682,8 +696,8 @@
     }
    ],
    "stats": {
-    "videos": 3344,
-    "songs": 235,
+    "videos": 537,
+    "songs": 231,
     "messages": 9,
     "comments": 102,
     "tasks": 55,
@@ -694,7 +708,13 @@
     "burned": 222,
     "late": 290,
     "japanese": 23,
-    "making": 10
+    "making": 10,
+    "steps": 73330,
+    "workouts": 26,
+    "searches": 344,
+    "lookups": 0,
+    "likes": 9,
+    "shorts": 2576
    },
    "artists": [
     {
@@ -710,22 +730,22 @@
      "part": 84
     },
     {
-     "name": "Hitsujibungaku",
-     "count": 26,
-     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 60
-    },
-    {
      "name": "Signalis soundtrack",
      "count": 25,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 58
     },
     {
+     "name": "Hitsujibungaku",
+     "count": 22,
+     "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
+     "part": 51
+    },
+    {
      "name": "Laura day romance",
-     "count": 16,
+     "count": 17,
      "url": "https://www.youtube.com/channel/UCgtN9p51MAssq80tlCpvitQ",
-     "part": 37
+     "part": 40
     },
     {
      "name": "cephalo",
@@ -734,16 +754,16 @@
      "part": 21
     },
     {
-     "name": "Lofi and ambient mixes",
-     "count": 8,
-     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 19
+     "name": "NieR soundtrack",
+     "count": 7,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
+     "part": 16
     },
     {
-     "name": "nectry",
-     "count": 7,
-     "url": "https://www.youtube.com/channel/UC_bX7MPfG4O0QpL2D91B25w",
-     "part": 16
+     "name": "Nils Frahm",
+     "count": 5,
+     "url": "https://www.youtube.com/channel/UCHUlZT-VoVWIID4xcJZ5s6g",
+     "part": 12
     }
    ],
    "songs": [
@@ -815,57 +835,57 @@
    "channels": [
     {
      "name": "Ludwig",
-     "count": 90,
+     "count": 58,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 100
-    },
-    {
-     "name": "Matt Shoe Vlogs",
-     "count": 71,
-     "url": "https://www.youtube.com/channel/UCJ40ZhZik3muD4axLVyMaKQ",
-     "part": 79
-    },
-    {
-     "name": "The PrimeTime",
-     "count": 70,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 78
-    },
-    {
-     "name": "AsamaPOV",
-     "count": 54,
-     "url": "https://www.youtube.com/channel/UCZrg1XMMLV37VmewnlzvsLQ",
-     "part": 60
-    },
-    {
-     "name": "Tokyo Sims",
-     "count": 52,
-     "url": "https://www.youtube.com/channel/UC1OladBAODagynp3m5gYRLw",
-     "part": 58
-    },
-    {
-     "name": "Tanuki",
-     "count": 49,
-     "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
-     "part": 54
-    },
-    {
-     "name": "Big A",
-     "count": 31,
-     "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
-     "part": 34
     },
     {
      "name": "Asmongold TV",
      "count": 21,
      "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
-     "part": 23
+     "part": 36
+    },
+    {
+     "name": "Big A",
+     "count": 20,
+     "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
+     "part": 34
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 17,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
+     "part": 29
+    },
+    {
+     "name": "ScoopCast",
+     "count": 15,
+     "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
+     "part": 26
+    },
+    {
+     "name": "Tanuki",
+     "count": 12,
+     "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
+     "part": 21
+    },
+    {
+     "name": "Squeex Daily",
+     "count": 10,
+     "url": "https://www.youtube.com/channel/UCwQpaGXSUfF7dRVyH1VdBkQ",
+     "part": 17
+    },
+    {
+     "name": "Ludwig VODs",
+     "count": 10,
+     "url": "https://www.youtube.com/channel/UCmbSGFM9OU8FwjxZCevr6zw",
+     "part": 17
     }
    ],
    "kanji": "熱輪感缶駅器億養謝課情宿協卒参苺例束望周希念季折固芸完基願性格能頑妥狼約的骨残囲雰松井閉材寺春晴昼岩秋式匹信列舐",
    "busiest": {
-    "day": 7,
-    "videos": 289
+    "videos": 62,
+    "day": 27
    },
    "written": 0
   },
@@ -881,35 +901,35 @@
     {
      "n": 1,
      "learned": 1,
-     "videos": 98,
+     "videos": 47,
      "wrote": false,
      "played": 3
     },
     {
      "n": 2,
      "learned": 4,
-     "videos": 115,
+     "videos": 82,
      "wrote": false,
      "played": 4
     },
     {
      "n": 3,
      "learned": 2,
-     "videos": 58,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 4,
-     "learned": 4,
-     "videos": 47,
+     "videos": 29,
      "wrote": false,
      "played": 2
     },
     {
+     "n": 4,
+     "learned": 4,
+     "videos": 18,
+     "wrote": false,
+     "played": 1
+    },
+    {
      "n": 5,
      "learned": 2,
-     "videos": 251,
+     "videos": 151,
      "wrote": true,
      "played": 4,
      "entry": "/blog/daily-2026-03-05/"
@@ -917,67 +937,67 @@
     {
      "n": 6,
      "learned": 2,
-     "videos": 78,
+     "videos": 38,
      "wrote": true,
-     "played": 3,
+     "played": 2,
      "entry": "/blog/daily-2026-03-06/"
     },
     {
      "n": 7,
      "learned": 2,
-     "videos": 74,
+     "videos": 25,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 8,
      "learned": 4,
-     "videos": 77,
+     "videos": 28,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 9,
      "learned": 0,
-     "videos": 93,
+     "videos": 25,
      "wrote": true,
-     "played": 3,
+     "played": 1,
      "entry": "/blog/daily-2026-03-09/"
     },
     {
      "n": 10,
      "learned": 2,
-     "videos": 84,
+     "videos": 14,
      "wrote": true,
-     "played": 3,
+     "played": 1,
      "entry": "/blog/daily-2026-03-10/"
     },
     {
      "n": 11,
      "learned": 4,
-     "videos": 33,
+     "videos": 12,
      "wrote": true,
-     "played": 2,
+     "played": 1,
      "entry": "/blog/daily-2026-03-11/"
     },
     {
      "n": 12,
      "learned": 3,
-     "videos": 62,
+     "videos": 13,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 13,
      "learned": 3,
-     "videos": 48,
+     "videos": 23,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 14,
      "learned": 2,
-     "videos": 95,
+     "videos": 50,
      "wrote": true,
      "played": 3,
      "entry": "/blog/daily-2026-03-14/"
@@ -985,122 +1005,122 @@
     {
      "n": 15,
      "learned": 0,
-     "videos": 34,
+     "videos": 16,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 16,
      "learned": 3,
-     "videos": 53,
+     "videos": 28,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 17,
      "learned": 2,
-     "videos": 56,
+     "videos": 34,
      "wrote": true,
-     "played": 3,
+     "played": 2,
      "entry": "/blog/daily-2026-03-17/"
     },
     {
      "n": 18,
      "learned": 0,
-     "videos": 52,
+     "videos": 26,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 19,
      "learned": 4,
-     "videos": 55,
+     "videos": 26,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 20,
      "learned": 2,
-     "videos": 95,
+     "videos": 27,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 21,
      "learned": 1,
-     "videos": 41,
+     "videos": 11,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 22,
      "learned": 3,
-     "videos": 92,
+     "videos": 26,
      "wrote": false,
-     "played": 3
+     "played": 1
     },
     {
      "n": 23,
-     "learned": 0,
-     "videos": 73,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 24,
-     "learned": 4,
-     "videos": 60,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 25,
-     "learned": 2,
-     "videos": 99,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 26,
-     "learned": 0,
-     "videos": 111,
-     "wrote": false,
-     "played": 4
-    },
-    {
-     "n": 27,
-     "learned": 3,
-     "videos": 92,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 28,
      "learned": 0,
      "videos": 33,
      "wrote": false,
      "played": 2
     },
     {
+     "n": 24,
+     "learned": 4,
+     "videos": 28,
+     "wrote": false,
+     "played": 2
+    },
+    {
+     "n": 25,
+     "learned": 2,
+     "videos": 45,
+     "wrote": false,
+     "played": 3
+    },
+    {
+     "n": 26,
+     "learned": 0,
+     "videos": 60,
+     "wrote": false,
+     "played": 4
+    },
+    {
+     "n": 27,
+     "learned": 3,
+     "videos": 39,
+     "wrote": false,
+     "played": 2
+    },
+    {
+     "n": 28,
+     "learned": 0,
+     "videos": 24,
+     "wrote": false,
+     "played": 1
+    },
+    {
      "n": 29,
      "learned": 4,
-     "videos": 113,
+     "videos": 84,
      "wrote": false,
      "played": 4
     },
     {
      "n": 30,
      "learned": 2,
-     "videos": 7,
+     "videos": 3,
      "wrote": false,
      "played": 1
     },
     {
      "n": 31,
      "learned": 2,
-     "videos": 88,
+     "videos": 63,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-03-31/"
     }
    ],
@@ -1134,18 +1154,22 @@
      "entry": "/blog/daily-2026-03-17/"
     },
     {
+     "day": "20",
+     "text": "A run of 29 minutes, the longest of the year."
+    },
+    {
      "day": "30",
      "text": "Finished <a href=\"https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)\" target=\"_blank\" rel=\"noopener\">Shogun</a>, sick with a cold."
     },
     {
      "day": "31",
-     "text": "1,142 words about it. Watched 61 videos about it on the same day.",
+     "text": "1,142 words about it. Opened 40 videos and 21 Shorts about it on the same day.",
      "entry": "/blog/daily-2026-03-31/"
     }
    ],
    "stats": {
-    "videos": 2367,
-    "songs": 398,
+    "videos": 702,
+    "songs": 426,
     "messages": 114,
     "comments": 170,
     "tasks": 53,
@@ -1156,12 +1180,18 @@
     "burned": 401,
     "late": 279,
     "japanese": 25,
-    "making": 9
+    "making": 9,
+    "steps": 71052,
+    "workouts": 21,
+    "searches": 619,
+    "lookups": 1,
+    "likes": 12,
+    "shorts": 1239
    },
    "artists": [
     {
      "name": "Lofi and ambient mixes",
-     "count": 91,
+     "count": 93,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
      "part": 100
     },
@@ -1169,19 +1199,19 @@
      "name": "Signalis soundtrack",
      "count": 26,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 29
+     "part": 28
     },
     {
      "name": "katawara",
-     "count": 24,
+     "count": 19,
      "url": "https://www.youtube.com/channel/UCsU6REJiZJGgYkx5mZkFZgw",
-     "part": 26
+     "part": 20
     },
     {
      "name": "Hitsujibungaku",
-     "count": 20,
+     "count": 19,
      "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 22
+     "part": 20
     },
     {
      "name": "haruka nakamura",
@@ -1205,7 +1235,7 @@
      "name": "Greenred Productions",
      "count": 6,
      "url": "https://www.youtube.com/channel/UCm2QTmTeJXhyBGAgOLoWyAg",
-     "part": 7
+     "part": 6
     }
    ],
    "songs": [
@@ -1276,58 +1306,58 @@
    ],
    "channels": [
     {
-     "name": "The PrimeTime",
-     "count": 87,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 100
-    },
-    {
-     "name": "Ludwig",
-     "count": 58,
-     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 67
-    },
-    {
-     "name": "The Fisher-Zhangs in China",
-     "count": 52,
-     "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
-     "part": 60
-    },
-    {
      "name": "ScoopCast",
      "count": 39,
      "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
-     "part": 45
+     "part": 100
     },
     {
-     "name": "ImGoochy",
-     "count": 39,
-     "url": "https://www.youtube.com/channel/UChXI8QSzITrct1rN38ifRLQ",
-     "part": 45
+     "name": "The PrimeTime",
+     "count": 35,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
+     "part": 90
+    },
+    {
+     "name": "Ludwig",
+     "count": 31,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
+     "part": 79
     },
     {
      "name": "Tanuki",
-     "count": 39,
+     "count": 31,
      "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
-     "part": 45
+     "part": 79
     },
     {
      "name": "The Rest Is Science",
-     "count": 34,
+     "count": 26,
      "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
-     "part": 39
+     "part": 67
     },
     {
      "name": "ThePrimeagenHighlights",
      "count": 22,
      "url": "https://www.youtube.com/channel/UChk6TQce1EJMn6_liKdHDog",
-     "part": 25
+     "part": 56
+    },
+    {
+     "name": "WanderDa",
+     "count": 21,
+     "url": "https://www.youtube.com/channel/UCKH0DuBnfp2Ox7QF8ICsZHQ",
+     "part": 54
+    },
+    {
+     "name": "Theo - t3․gg",
+     "count": 18,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+     "part": 46
     }
    ],
    "kanji": "計夫術泣単昨変司坂英区技帰毒晩飯払浅猫陽仏紀軍勇法丈福幸曜品書門真係治箱守急典険専笑関荷危存辞弁政証留阪企冒冗面浴府園遠鼻側原識塩堂兵渉底梅常敗細恋愛因干果席喜署覚詳是薬官悲無幻非",
    "busiest": {
-    "day": 5,
-    "videos": 251
+    "videos": 151,
+    "day": 5
    },
    "written": 8,
    "source": "/blog/daily-2026-03-31/"
@@ -1344,7 +1374,7 @@
     {
      "n": 1,
      "learned": 3,
-     "videos": 106,
+     "videos": 55,
      "wrote": true,
      "played": 4,
      "entry": "/blog/daily-2026-04-01/"
@@ -1352,14 +1382,14 @@
     {
      "n": 2,
      "learned": 2,
-     "videos": 111,
+     "videos": 62,
      "wrote": false,
      "played": 4
     },
     {
      "n": 3,
      "learned": 2,
-     "videos": 82,
+     "videos": 44,
      "wrote": true,
      "played": 3,
      "entry": "/blog/daily-2026-04-03/"
@@ -1367,15 +1397,15 @@
     {
      "n": 4,
      "learned": 4,
-     "videos": 58,
+     "videos": 36,
      "wrote": true,
-     "played": 3,
+     "played": 2,
      "entry": "/blog/daily-2026-04-04/"
     },
     {
      "n": 5,
      "learned": 3,
-     "videos": 74,
+     "videos": 52,
      "wrote": true,
      "played": 3,
      "entry": "/blog/daily-2026-04-05/"
@@ -1383,38 +1413,38 @@
     {
      "n": 6,
      "learned": 3,
-     "videos": 77,
+     "videos": 26,
      "wrote": true,
-     "played": 3,
+     "played": 1,
      "entry": "/blog/daily-2026-04-06/"
     },
     {
      "n": 7,
      "learned": 1,
-     "videos": 93,
+     "videos": 22,
      "wrote": true,
-     "played": 3,
+     "played": 1,
      "entry": "/blog/daily-2026-04-07/"
     },
     {
      "n": 8,
      "learned": 1,
-     "videos": 122,
+     "videos": 59,
      "wrote": false,
      "played": 4
     },
     {
      "n": 9,
      "learned": 4,
-     "videos": 67,
+     "videos": 37,
      "wrote": true,
-     "played": 3,
+     "played": 2,
      "entry": "/blog/daily-2026-04-09/"
     },
     {
      "n": 10,
      "learned": 4,
-     "videos": 115,
+     "videos": 65,
      "wrote": true,
      "played": 4,
      "entry": "/blog/daily-2026-04-10/"
@@ -1422,31 +1452,31 @@
     {
      "n": 11,
      "learned": 2,
-     "videos": 89,
+     "videos": 60,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-04-11/"
     },
     {
      "n": 12,
      "learned": 3,
-     "videos": 126,
+     "videos": 51,
      "wrote": true,
-     "played": 4,
+     "played": 3,
      "entry": "/blog/daily-2026-04-12/"
     },
     {
      "n": 13,
      "learned": 0,
-     "videos": 121,
+     "videos": 39,
      "wrote": true,
-     "played": 4,
+     "played": 2,
      "entry": "/blog/daily-2026-04-13/"
     },
     {
      "n": 14,
      "learned": 4,
-     "videos": 83,
+     "videos": 46,
      "wrote": true,
      "played": 3,
      "entry": "/blog/daily-2026-04-14/"
@@ -1454,30 +1484,30 @@
     {
      "n": 15,
      "learned": 3,
-     "videos": 73,
+     "videos": 37,
      "wrote": true,
-     "played": 3,
+     "played": 2,
      "entry": "/blog/daily-2026-04-15/"
     },
     {
      "n": 16,
      "learned": 3,
-     "videos": 60,
+     "videos": 54,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-04-16/"
     },
     {
      "n": 17,
      "learned": 1,
-     "videos": 56,
+     "videos": 53,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 18,
      "learned": 2,
-     "videos": 47,
+     "videos": 31,
      "wrote": true,
      "played": 2,
      "entry": "/blog/daily-2026-04-18/"
@@ -1485,7 +1515,7 @@
     {
      "n": 19,
      "learned": 2,
-     "videos": 43,
+     "videos": 30,
      "wrote": true,
      "played": 2,
      "entry": "/blog/daily-2026-04-19/"
@@ -1500,73 +1530,73 @@
     {
      "n": 21,
      "learned": 1,
-     "videos": 60,
+     "videos": 59,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 22,
      "learned": 1,
-     "videos": 62,
+     "videos": 53,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 23,
      "learned": 3,
-     "videos": 71,
+     "videos": 70,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 24,
      "learned": 1,
-     "videos": 77,
+     "videos": 72,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 25,
      "learned": 1,
-     "videos": 82,
+     "videos": 70,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-04-25/"
     },
     {
      "n": 26,
      "learned": 4,
-     "videos": 33,
+     "videos": 24,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 27,
      "learned": 2,
-     "videos": 58,
+     "videos": 45,
      "wrote": false,
      "played": 3
     },
     {
      "n": 28,
      "learned": 2,
-     "videos": 75,
+     "videos": 68,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 29,
      "learned": 4,
-     "videos": 63,
+     "videos": 58,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 30,
      "learned": 1,
-     "videos": 77,
+     "videos": 67,
      "wrote": false,
-     "played": 3
+     "played": 4
     }
    ],
    "events": [
@@ -1620,8 +1650,8 @@
     }
    ],
    "stats": {
-    "videos": 2273,
-    "songs": 450,
+    "videos": 970,
+    "songs": 487,
     "messages": 17,
     "comments": 219,
     "tasks": 1,
@@ -1632,7 +1662,13 @@
     "burned": 369,
     "late": 169,
     "japanese": 29,
-    "making": 10
+    "making": 10,
+    "steps": 79702,
+    "workouts": 24,
+    "searches": 574,
+    "lookups": 9,
+    "likes": 18,
+    "shorts": 816
    },
    "artists": [
     {
@@ -1643,9 +1679,15 @@
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 33,
+     "count": 34,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 19
+     "part": 20
+    },
+    {
+     "name": "NieR soundtrack",
+     "count": 26,
+     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
+     "part": 15
     },
     {
      "name": "Signalis soundtrack",
@@ -1654,16 +1696,10 @@
      "part": 15
     },
     {
-     "name": "NieR soundtrack",
-     "count": 23,
-     "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
-     "part": 13
-    },
-    {
      "name": "MASS OF THE FERMENTING DREGS",
-     "count": 23,
+     "count": 25,
      "url": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
-     "part": 13
+     "part": 15
     },
     {
      "name": "Yuragi",
@@ -1688,7 +1724,7 @@
     {
      "name": "青い、濃い、橙色の日",
      "by": "MASS OF THE FERMENTING DREGS",
-     "count": 11,
+     "count": 14,
      "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
      "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
      "part": 100
@@ -1699,7 +1735,7 @@
      "count": 7,
      "url": "https://www.youtube.com/watch?v=v-BY4UMD_Bs",
      "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 64
+     "part": 50
     },
     {
      "name": "Step",
@@ -1707,7 +1743,7 @@
      "count": 6,
      "url": "https://www.youtube.com/watch?v=Vo5RnZszs_g",
      "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 55
+     "part": 43
     },
     {
      "name": "a playlist for a quiet morning",
@@ -1715,7 +1751,7 @@
      "count": 6,
      "url": "https://www.youtube.com/watch?v=zutRuZtXa2I",
      "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 55
+     "part": 43
     },
     {
      "name": "ミルク",
@@ -1723,7 +1759,7 @@
      "count": 6,
      "url": "https://www.youtube.com/watch?v=I9UorohkqXc",
      "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 55
+     "part": 43
     },
     {
      "name": "Hi No Ataru Basyo Ni Kiteyo",
@@ -1731,7 +1767,7 @@
      "count": 6,
      "url": "https://www.youtube.com/watch?v=ybZGww-xnjI",
      "home": "https://www.youtube.com/channel/UC-NIZ7gKLKIw-gX4eiafNWQ",
-     "part": 55
+     "part": 43
     },
     {
      "name": "night is young",
@@ -1739,7 +1775,7 @@
      "count": 5,
      "url": "https://www.youtube.com/watch?v=izTncUmqdis",
      "home": "https://www.youtube.com/channel/UCi5VfZRt2MW2j0WmDkx9r7g",
-     "part": 45
+     "part": 36
     },
     {
      "name": "春",
@@ -1747,7 +1783,7 @@
      "count": 4,
      "url": "https://www.youtube.com/watch?v=llYA5e9ciEw",
      "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 36
+     "part": 29
     }
    ],
    "channels": [
@@ -1759,15 +1795,9 @@
     },
     {
      "name": "Ludwig",
-     "count": 61,
+     "count": 42,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 97
-    },
-    {
-     "name": "The PrimeTime",
-     "count": 59,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 94
+     "part": 67
     },
     {
      "name": "Asmongold TV",
@@ -1782,28 +1812,34 @@
      "part": 49
     },
     {
+     "name": "The PrimeTime",
+     "count": 30,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
+     "part": 48
+    },
+    {
      "name": "Ina Yu",
-     "count": 28,
+     "count": 27,
      "url": "https://www.youtube.com/channel/UCIzGv8Jk0j3AcNDgOoc8bjw",
-     "part": 44
+     "part": 43
     },
     {
      "name": "StarTalk",
-     "count": 28,
+     "count": 27,
      "url": "https://www.youtube.com/channel/UCqoAEDirJPjEUFcF2FklnBA",
-     "part": 44
+     "part": 43
     },
     {
      "name": "The Rest Is Science",
-     "count": 24,
+     "count": 22,
      "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
-     "part": 38
+     "part": 35
     }
    ],
    "kanji": "結警察説劇忘繋汽可禅種告枚等達喫弓苛禁訓座類煙句飴叩喉報借焼脳胸洗許僧静芋加冊昆忙布節宇財歴易減順容舌団得改絡暴連善埋徒閥続史混乱詞履若宙笛",
    "busiest": {
-    "day": 12,
-    "videos": 126
+    "videos": 72,
+    "day": 24
    },
    "written": 17,
    "source": "/blog/daily-2026-04-01/"
@@ -1820,220 +1856,220 @@
     {
      "n": 1,
      "learned": 2,
-     "videos": 48,
-     "wrote": false,
-     "played": 2
-    },
-    {
-     "n": 2,
-     "learned": 0,
-     "videos": 157,
-     "wrote": false,
-     "played": 4
-    },
-    {
-     "n": 3,
-     "learned": 4,
-     "videos": 77,
+     "videos": 41,
      "wrote": false,
      "played": 3
     },
     {
+     "n": 2,
+     "learned": 0,
+     "videos": 38,
+     "wrote": false,
+     "played": 2
+    },
+    {
+     "n": 3,
+     "learned": 4,
+     "videos": 72,
+     "wrote": false,
+     "played": 4
+    },
+    {
      "n": 4,
      "learned": 2,
-     "videos": 52,
+     "videos": 46,
      "wrote": false,
      "played": 3
     },
     {
      "n": 5,
      "learned": 3,
-     "videos": 51,
+     "videos": 47,
      "wrote": false,
      "played": 3
     },
     {
      "n": 6,
      "learned": 0,
-     "videos": 121,
+     "videos": 103,
      "wrote": false,
      "played": 4
     },
     {
      "n": 7,
      "learned": 2,
-     "videos": 56,
+     "videos": 51,
      "wrote": false,
      "played": 3
     },
     {
      "n": 8,
      "learned": 2,
-     "videos": 56,
+     "videos": 52,
      "wrote": false,
      "played": 3
     },
     {
      "n": 9,
      "learned": 2,
-     "videos": 28,
+     "videos": 22,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 10,
      "learned": 2,
-     "videos": 73,
+     "videos": 45,
      "wrote": false,
      "played": 3
     },
     {
      "n": 11,
      "learned": 3,
-     "videos": 50,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 12,
-     "learned": 2,
-     "videos": 68,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 13,
-     "learned": 3,
-     "videos": 25,
+     "videos": 38,
      "wrote": false,
      "played": 2
     },
     {
-     "n": 14,
-     "learned": 0,
-     "videos": 60,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 15,
-     "learned": 4,
-     "videos": 142,
+     "n": 12,
+     "learned": 2,
+     "videos": 53,
      "wrote": false,
      "played": 4
     },
     {
+     "n": 13,
+     "learned": 3,
+     "videos": 21,
+     "wrote": false,
+     "played": 1
+    },
+    {
+     "n": 14,
+     "learned": 0,
+     "videos": 56,
+     "wrote": false,
+     "played": 4
+    },
+    {
+     "n": 15,
+     "learned": 4,
+     "videos": 42,
+     "wrote": false,
+     "played": 3
+    },
+    {
      "n": 16,
      "learned": 2,
-     "videos": 51,
+     "videos": 44,
      "wrote": false,
      "played": 3
     },
     {
      "n": 17,
      "learned": 2,
-     "videos": 44,
+     "videos": 37,
      "wrote": false,
      "played": 2
     },
     {
      "n": 18,
      "learned": 2,
-     "videos": 49,
+     "videos": 45,
      "wrote": true,
-     "played": 2,
+     "played": 3,
      "entry": "/blog/daily-2026-05-18/"
     },
     {
      "n": 19,
      "learned": 3,
-     "videos": 92,
+     "videos": 85,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 20,
      "learned": 1,
-     "videos": 70,
+     "videos": 56,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 21,
      "learned": 3,
-     "videos": 49,
+     "videos": 48,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 22,
      "learned": 2,
      "videos": 67,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 23,
      "learned": 2,
-     "videos": 49,
+     "videos": 47,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 24,
      "learned": 3,
-     "videos": 75,
+     "videos": 73,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 25,
      "learned": 1,
      "videos": 42,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 26,
      "learned": 4,
-     "videos": 285,
+     "videos": 89,
      "wrote": false,
      "played": 4
     },
     {
      "n": 27,
      "learned": 2,
-     "videos": 77,
+     "videos": 70,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 28,
      "learned": 1,
-     "videos": 73,
+     "videos": 48,
      "wrote": false,
      "played": 3
     },
     {
      "n": 29,
      "learned": 4,
-     "videos": 102,
+     "videos": 89,
      "wrote": false,
      "played": 4
     },
     {
      "n": 30,
      "learned": 3,
-     "videos": 41,
+     "videos": 38,
      "wrote": false,
      "played": 2
     },
     {
      "n": 31,
      "learned": 3,
-     "videos": 83,
+     "videos": 66,
      "wrote": false,
-     "played": 3
+     "played": 4
     }
    ],
    "events": [
@@ -2042,8 +2078,16 @@
      "text": "The bootloader works."
     },
     {
+     "day": "7",
+     "text": "The last morning run I recorded."
+    },
+    {
      "day": "9",
      "text": "<a href=\"https://www.wanikani.com/level/21\" target=\"_blank\" rel=\"noopener\">WaniKani level 21</a>."
+    },
+    {
+     "day": "15",
+     "text": "Started to look for a new job. 81 applications by August."
     },
     {
      "day": "18",
@@ -2055,13 +2099,17 @@
      "text": "<a href=\"https://www.wanikani.com/level/22\" target=\"_blank\" rel=\"noopener\">WaniKani level 22</a>."
     },
     {
+     "day": "22",
+     "text": "Searched how to strum a guitar."
+    },
+    {
      "day": "26",
-     "text": "285 videos in one day, with 21 songs by <a href=\"https://www.youtube.com/channel/UCyp_JApwUNqb9v595vPRvhg\" target=\"_blank\" rel=\"noopener\">Kensuke Ushio</a>."
+     "text": "196 Shorts in one day, and 21 songs by <a href=\"https://www.youtube.com/channel/UCyp_JApwUNqb9v595vPRvhg\" target=\"_blank\" rel=\"noopener\">Kensuke Ushio</a>."
     }
    ],
    "stats": {
-    "videos": 2313,
-    "songs": 437,
+    "videos": 1200,
+    "songs": 471,
     "messages": 140,
     "comments": 157,
     "tasks": 4,
@@ -2072,26 +2120,38 @@
     "burned": 362,
     "late": 234,
     "japanese": 28,
-    "making": 5
+    "making": 5,
+    "steps": 43030,
+    "workouts": 11,
+    "searches": 895,
+    "lookups": 3,
+    "likes": 13,
+    "shorts": 642
    },
    "artists": [
     {
      "name": "Hitsujibungaku",
-     "count": 67,
+     "count": 66,
      "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 100
     },
     {
      "name": "toe",
-     "count": 38,
+     "count": 39,
      "url": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
-     "part": 57
+     "part": 59
     },
     {
      "name": "Signalis soundtrack",
-     "count": 36,
+     "count": 37,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 54
+     "part": 56
+    },
+    {
+     "name": "harachan",
+     "count": 29,
+     "url": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
+     "part": 44
     },
     {
      "name": "Kensuke Ushio",
@@ -2101,15 +2161,9 @@
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 24,
-     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 36
-    },
-    {
-     "name": "harachan",
      "count": 23,
-     "url": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
-     "part": 34
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
+     "part": 35
     },
     {
      "name": "Ginger Root",
@@ -2119,16 +2173,16 @@
     },
     {
      "name": "Sonny Boy soundtrack",
-     "count": 12,
+     "count": 13,
      "url": "https://www.youtube.com/channel/UC4D2MB3DKN1YG4JYYyzYMmA",
-     "part": 18
+     "part": 20
     }
    ],
    "songs": [
     {
      "name": "Goodbye",
      "by": "toe",
-     "count": 26,
+     "count": 25,
      "url": "https://www.youtube.com/watch?v=e1pZIfretEs",
      "home": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 100
@@ -2139,15 +2193,15 @@
      "count": 13,
      "url": "https://www.youtube.com/watch?v=srWzq-Xc-Wg",
      "home": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
-     "part": 50
+     "part": 52
     },
     {
      "name": "Sonny Boy Rhapsody",
      "by": "Sonny Boy",
-     "count": 9,
+     "count": 10,
      "url": "https://www.youtube.com/watch?v=HSDdRxAEdcs",
      "home": "https://www.youtube.com/channel/UC4D2MB3DKN1YG4JYYyzYMmA",
-     "part": 35
+     "part": 40
     },
     {
      "name": "Paradise",
@@ -2155,7 +2209,15 @@
      "count": 9,
      "url": "https://www.youtube.com/watch?v=Y1-XSZwpXU8",
      "home": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
-     "part": 35
+     "part": 36
+    },
+    {
+     "name": "Going to Japan",
+     "by": "harachan & Dōgen",
+     "count": 7,
+     "url": "https://www.youtube.com/watch?v=8qhWhU5xuMw",
+     "home": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
+     "part": 28
     },
     {
      "name": "Train Ride",
@@ -2163,7 +2225,7 @@
      "count": 6,
      "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
      "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 23
+     "part": 24
     },
     {
      "name": "3000 Cycles",
@@ -2171,7 +2233,7 @@
      "count": 5,
      "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
      "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 19
+     "part": 20
     },
     {
      "name": "青い、濃い、橙色の日",
@@ -2179,71 +2241,63 @@
      "count": 4,
      "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
      "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
-     "part": 15
-    },
-    {
-     "name": "YOUTH",
-     "by": "tiny yawn",
-     "count": 4,
-     "url": "https://www.youtube.com/watch?v=g3NXFtx8cig",
-     "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
-     "part": 15
+     "part": 16
     }
    ],
    "channels": [
     {
      "name": "The PrimeTime",
-     "count": 85,
+     "count": 54,
      "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
      "part": 100
     },
     {
      "name": "Ludwig",
-     "count": 73,
+     "count": 46,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 86
+     "part": 85
     },
     {
      "name": "Asmongold TV",
      "count": 26,
      "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
-     "part": 31
+     "part": 48
     },
     {
      "name": "Flying Beast",
      "count": 26,
      "url": "https://www.youtube.com/channel/UCNSdjX4ry9fICqeObdZPAZQ",
-     "part": 31
+     "part": 48
     },
     {
      "name": "Big A",
      "count": 24,
      "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
-     "part": 28
-    },
-    {
-     "name": "HealthyGamerGG",
-     "count": 24,
-     "url": "https://www.youtube.com/channel/UClHVl2N3jPEbkNJVx-ItQIQ",
-     "part": 28
+     "part": 44
     },
     {
      "name": "QTCinderella",
-     "count": 23,
+     "count": 22,
      "url": "https://www.youtube.com/channel/UCAaCnaGdVpNzylKpou646vw",
-     "part": 27
+     "part": 41
     },
     {
-     "name": "Monkey Magic",
-     "count": 22,
-     "url": "https://www.youtube.com/channel/UCbuj4kbjP05NLiWUbpSuBPw",
-     "part": 26
+     "name": "Theo - t3․gg",
+     "count": 21,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+     "part": 39
+    },
+    {
+     "name": "SociallyIneptWeeb",
+     "count": 15,
+     "url": "https://www.youtube.com/channel/UClmvD1_KN-33_fGafj_pXFA",
+     "part": 28
     }
    ],
    "kanji": "機難困害余個圧裕確在刺産論尾被尻械夢臭妻厚震防罪飛経嫌犯倒率災議貰餌査件権委制叶派挙総設祈任素批断省岡義際建増検済税敵責条羨務資判認価勢過脱誕置領罰降示各坊応藤観値吸策姿副提諦域更袖賀営案",
    "busiest": {
-    "day": 26,
-    "videos": 285
+    "videos": 103,
+    "day": 6
    },
    "written": 1,
    "source": "/blog/daily-2026-05-18/"
@@ -2262,208 +2316,208 @@
      "learned": 2,
      "videos": 54,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 2,
      "learned": 3,
-     "videos": 58,
+     "videos": 55,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 3,
      "learned": 3,
-     "videos": 65,
+     "videos": 57,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 4,
      "learned": 2,
-     "videos": 94,
+     "videos": 91,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 5,
      "learned": 2,
-     "videos": 66,
+     "videos": 58,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 6,
      "learned": 3,
-     "videos": 47,
+     "videos": 39,
      "wrote": false,
      "played": 2
     },
     {
      "n": 7,
      "learned": 1,
-     "videos": 57,
+     "videos": 36,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 8,
      "learned": 2,
-     "videos": 64,
+     "videos": 62,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 9,
      "learned": 4,
-     "videos": 67,
+     "videos": 60,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 10,
      "learned": 2,
-     "videos": 95,
+     "videos": 79,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 11,
      "learned": 1,
-     "videos": 56,
+     "videos": 53,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 12,
      "learned": 4,
-     "videos": 51,
+     "videos": 49,
      "wrote": false,
      "played": 3
     },
     {
      "n": 13,
      "learned": 2,
-     "videos": 66,
+     "videos": 51,
      "wrote": false,
      "played": 3
     },
     {
      "n": 14,
      "learned": 2,
-     "videos": 100,
+     "videos": 96,
      "wrote": false,
      "played": 4
     },
     {
      "n": 15,
      "learned": 2,
-     "videos": 86,
+     "videos": 79,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 16,
      "learned": 2,
      "videos": 48,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 17,
      "learned": 1,
-     "videos": 71,
+     "videos": 65,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 18,
      "learned": 3,
-     "videos": 49,
+     "videos": 45,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 19,
      "learned": 4,
-     "videos": 65,
+     "videos": 43,
      "wrote": false,
      "played": 3
     },
     {
      "n": 20,
      "learned": 3,
-     "videos": 114,
+     "videos": 81,
      "wrote": false,
      "played": 4
     },
     {
      "n": 21,
      "learned": 2,
-     "videos": 87,
+     "videos": 72,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 22,
      "learned": 1,
-     "videos": 68,
+     "videos": 63,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 23,
      "learned": 0,
-     "videos": 78,
+     "videos": 60,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 24,
      "learned": 4,
-     "videos": 57,
+     "videos": 53,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 25,
      "learned": 4,
-     "videos": 37,
+     "videos": 28,
      "wrote": false,
      "played": 2
     },
     {
      "n": 26,
      "learned": 2,
-     "videos": 52,
+     "videos": 41,
      "wrote": false,
      "played": 3
     },
     {
      "n": 27,
      "learned": 2,
-     "videos": 77,
+     "videos": 61,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 28,
      "learned": 1,
-     "videos": 31,
+     "videos": 29,
      "wrote": false,
      "played": 2
     },
     {
      "n": 29,
      "learned": 3,
-     "videos": 76,
+     "videos": 63,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 30,
      "learned": 3,
-     "videos": 66,
+     "videos": 45,
      "wrote": false,
      "played": 3
     }
@@ -2474,12 +2528,28 @@
      "text": "<a href=\"https://www.wanikani.com/level/23\" target=\"_blank\" rel=\"noopener\">WaniKani level 23</a>. It took 10 days, one of the two fastest of the year."
     },
     {
+     "day": "4",
+     "text": "Finished a backend service for subscriptions."
+    },
+    {
+     "day": "6",
+     "text": "Searched for a <a href=\"https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw\" target=\"_blank\" rel=\"noopener\">toe</a> concert near me."
+    },
+    {
      "day": "13",
      "text": "<a href=\"https://www.wanikani.com/level/24\" target=\"_blank\" rel=\"noopener\">WaniKani level 24</a>."
     },
     {
+     "day": "17",
+     "text": "Asked Google how long fingers hurt from a guitar."
+    },
+    {
      "day": "24",
      "text": "<a href=\"https://www.wanikani.com/level/25\" target=\"_blank\" rel=\"noopener\">WaniKani level 25</a>, and more than 200 chat messages in one live stream."
+    },
+    {
+     "day": "29",
+     "text": "Looked for the guitar tabs of <a href=\"https://www.youtube.com/watch?v=Y1K-ZD2bB8M\" target=\"_blank\" rel=\"noopener\">Silence</a> by <a href=\"https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA\" target=\"_blank\" rel=\"noopener\">n-buna</a>."
     },
     {
      "day": "30",
@@ -2491,8 +2561,8 @@
     }
    ],
    "stats": {
-    "videos": 2002,
-    "songs": 332,
+    "videos": 1342,
+    "songs": 374,
     "messages": 1565,
     "comments": 213,
     "tasks": 3,
@@ -2503,12 +2573,18 @@
     "burned": 243,
     "late": 111,
     "japanese": 29,
-    "making": 9
+    "making": 9,
+    "steps": 20983,
+    "workouts": 0,
+    "searches": 584,
+    "lookups": 29,
+    "likes": 17,
+    "shorts": 286
    },
    "artists": [
     {
      "name": "toe",
-     "count": 64,
+     "count": 67,
      "url": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
      "part": 100
     },
@@ -2516,43 +2592,43 @@
      "name": "Signalis soundtrack",
      "count": 47,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 73
+     "part": 70
     },
     {
      "name": "Daughter",
-     "count": 39,
+     "count": 41,
      "url": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
      "part": 61
     },
     {
      "name": "n-buna / Yorushika",
-     "count": 21,
+     "count": 19,
      "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
-     "part": 33
+     "part": 28
     },
     {
      "name": "Hitsujibungaku",
      "count": 13,
      "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-     "part": 20
+     "part": 19
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 13,
+     "count": 10,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 20
+     "part": 15
     },
     {
      "name": "backvergnuegen",
-     "count": 8,
+     "count": 10,
      "url": "https://www.youtube.com/channel/UCbjsrF32BXXNjHijc91VI1A",
-     "part": 12
+     "part": 15
     },
     {
      "name": "Ginger Root",
      "count": 7,
      "url": "https://www.youtube.com/channel/UCkel1hn6h7FEtlCQnfcLctg",
-     "part": 11
+     "part": 10
     }
    ],
    "songs": [
@@ -2575,10 +2651,10 @@
     {
      "name": "Silence",
      "by": "n-buna",
-     "count": 12,
+     "count": 10,
      "url": "https://www.youtube.com/watch?v=Y1K-ZD2bB8M",
      "home": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
-     "part": 67
+     "part": 56
     },
     {
      "name": "Ariane’s Theme",
@@ -2623,58 +2699,58 @@
    ],
    "channels": [
     {
-     "name": "The PrimeTime",
-     "count": 68,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 100
-    },
-    {
      "name": "Asmongold TV",
      "count": 59,
      "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
-     "part": 87
+     "part": 100
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 48,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
+     "part": 81
     },
     {
      "name": "Ludwig",
-     "count": 50,
+     "count": 41,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 74
+     "part": 69
     },
     {
      "name": "The Rest Is Science",
      "count": 41,
      "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
-     "part": 60
-    },
-    {
-     "name": "VISHisLive",
-     "count": 38,
-     "url": "https://www.youtube.com/channel/UCFX8baBMCv7FMICtHBg3TGg",
-     "part": 56
+     "part": 69
     },
     {
      "name": "Joshua Weissman",
      "count": 33,
      "url": "https://www.youtube.com/channel/UChBEbMKI1eCcejTtmI32UEw",
-     "part": 49
+     "part": 56
     },
     {
      "name": "Karl Rock",
      "count": 27,
      "url": "https://www.youtube.com/channel/UCtfXgNnA-QcxjHJjk5wXLFg",
-     "part": 40
+     "part": 46
     },
     {
      "name": "Big A Bonus",
      "count": 26,
      "url": "https://www.youtube.com/channel/UCESSdz7Vm_YqxLlOrl2Nojg",
-     "part": 38
+     "part": 44
+    },
+    {
+     "name": "VISHisLive",
+     "count": 24,
+     "url": "https://www.youtube.com/channel/UCFX8baBMCv7FMICtHBg3TGg",
+     "part": 41
     }
    ],
    "kanji": "費援寝統宮築衣評態状痒割崎紫裁職護師則演律準優沢看備張宅乳呼施現贅棚収城秀俳停導革鬼幹痛突肩届腹審管腰腕層狭規環型差触境庁祝載視質武供述株展販製額輸担燃違量渡訴況与含景票涼",
    "busiest": {
-    "day": 20,
-    "videos": 114
+    "videos": 96,
+    "day": 14
    },
    "written": 0
   },
@@ -2690,37 +2766,37 @@
     {
      "n": 1,
      "learned": 1,
-     "videos": 74,
+     "videos": 69,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 2,
      "learned": 1,
-     "videos": 35,
+     "videos": 33,
      "wrote": false,
      "played": 2
     },
     {
      "n": 3,
      "learned": 1,
-     "videos": 25,
+     "videos": 24,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 4,
      "learned": 2,
-     "videos": 57,
+     "videos": 55,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 5,
      "learned": 2,
-     "videos": 96,
+     "videos": 65,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 6,
@@ -2734,40 +2810,40 @@
      "learned": 2,
      "videos": 49,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 8,
      "learned": 2,
-     "videos": 37,
+     "videos": 34,
      "wrote": false,
      "played": 2
     },
     {
      "n": 9,
      "learned": 3,
-     "videos": 173,
+     "videos": 35,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 10,
      "learned": 3,
-     "videos": 69,
+     "videos": 63,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 11,
      "learned": 3,
-     "videos": 31,
+     "videos": 28,
      "wrote": false,
      "played": 2
     },
     {
      "n": 12,
      "learned": 0,
-     "videos": 50,
+     "videos": 44,
      "wrote": false,
      "played": 3
     },
@@ -2781,126 +2857,126 @@
     {
      "n": 14,
      "learned": 0,
-     "videos": 62,
+     "videos": 52,
      "wrote": false,
      "played": 3
     },
     {
      "n": 15,
      "learned": 2,
-     "videos": 71,
+     "videos": 51,
      "wrote": false,
      "played": 3
     },
     {
      "n": 16,
      "learned": 2,
-     "videos": 61,
+     "videos": 51,
      "wrote": false,
      "played": 3
     },
     {
      "n": 17,
      "learned": 0,
-     "videos": 49,
+     "videos": 35,
      "wrote": false,
      "played": 2
     },
     {
      "n": 18,
      "learned": 0,
-     "videos": 54,
+     "videos": 47,
      "wrote": false,
      "played": 3
     },
     {
      "n": 19,
      "learned": 0,
-     "videos": 55,
+     "videos": 54,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 20,
      "learned": 0,
-     "videos": 50,
+     "videos": 43,
      "wrote": false,
      "played": 3
     },
     {
      "n": 21,
      "learned": 0,
-     "videos": 54,
+     "videos": 49,
      "wrote": false,
      "played": 3
     },
     {
      "n": 22,
      "learned": 0,
-     "videos": 64,
+     "videos": 55,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 23,
      "learned": 0,
      "videos": 62,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 24,
      "learned": 0,
-     "videos": 63,
+     "videos": 57,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 25,
      "learned": 0,
-     "videos": 65,
+     "videos": 59,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 26,
      "learned": 0,
-     "videos": 45,
+     "videos": 41,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 27,
      "learned": 0,
-     "videos": 67,
+     "videos": 55,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 28,
      "learned": 0,
-     "videos": 50,
+     "videos": 39,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 29,
      "learned": 0,
-     "videos": 73,
+     "videos": 64,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 30,
      "learned": 0,
-     "videos": 91,
+     "videos": 32,
      "wrote": false,
-     "played": 3
+     "played": 2
     },
     {
      "n": 31,
      "learned": 0,
-     "videos": 39,
+     "videos": 34,
      "wrote": false,
      "played": 2
     }
@@ -2921,11 +2997,15 @@
     {
      "day": "31",
      "text": "Another 1,061 messages to strangers."
+    },
+    {
+     "day": "31",
+     "text": "The last work on my operating system. It could now handle interrupts."
     }
    ],
    "stats": {
-    "videos": 1836,
-    "songs": 244,
+    "videos": 1147,
+    "songs": 297,
     "messages": 1061,
     "comments": 211,
     "tasks": 1,
@@ -2936,63 +3016,69 @@
     "burned": 174,
     "late": 169,
     "japanese": 14,
-    "making": 8
+    "making": 8,
+    "steps": 20263,
+    "workouts": 1,
+    "searches": 936,
+    "lookups": 28,
+    "likes": 22,
+    "shorts": 392
    },
    "artists": [
     {
      "name": "NieR soundtrack",
-     "count": 47,
+     "count": 55,
      "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 32,
+     "count": 29,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 68
+     "part": 53
     },
     {
      "name": "Ichiko Aoba",
-     "count": 16,
+     "count": 23,
      "url": "https://www.youtube.com/channel/UCq6d6kGYcTD8To_MV5fuT4g",
-     "part": 34
+     "part": 42
     },
     {
      "name": "haruka nakamura",
      "count": 13,
      "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
-     "part": 28
+     "part": 24
     },
     {
      "name": "Daughter",
      "count": 11,
      "url": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
-     "part": 23
+     "part": 20
     },
     {
      "name": "Signalis soundtrack",
      "count": 9,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 19
+     "part": 16
     },
     {
-     "name": "Yutaka Yamada",
-     "count": 7,
-     "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
+     "name": "naki",
+     "count": 8,
+     "url": "https://www.youtube.com/channel/UCNsTsvl1Jx4bKC-IZzFDwRQ",
      "part": 15
     },
     {
-     "name": "n-buna / Yorushika",
-     "count": 6,
-     "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
-     "part": 13
+     "name": "Voiced Out",
+     "count": 8,
+     "url": "https://www.youtube.com/channel/UCsPOjxg79gnqBmpUY38t_3g",
+     "part": 15
     }
    ],
    "songs": [
     {
      "name": "Inori",
      "by": "NieR",
-     "count": 11,
+     "count": 14,
      "url": "https://www.youtube.com/watch?v=wuA_ReL_YlU",
      "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
@@ -3003,7 +3089,7 @@
      "count": 7,
      "url": "https://www.youtube.com/watch?v=X4VbdwhkE10",
      "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 64
+     "part": 50
     },
     {
      "name": "Yui no Ketsui",
@@ -3011,7 +3097,7 @@
      "count": 5,
      "url": "https://www.youtube.com/watch?v=AkeKfUHaCTY",
      "home": "https://www.youtube.com/channel/UCwRno2c6SSm6opi-Jh47JTQ",
-     "part": 45
+     "part": 36
     },
     {
      "name": "Forest Kingdom + Possessed By Disease",
@@ -3019,7 +3105,7 @@
      "count": 4,
      "url": "https://www.youtube.com/watch?v=cyX204lei8M",
      "home": "https://www.youtube.com/channel/UCXQl1mMEFj-gwGjdDzvXd7g",
-     "part": 36
+     "part": 29
     },
     {
      "name": "Silence",
@@ -3027,7 +3113,15 @@
      "count": 4,
      "url": "https://www.youtube.com/watch?v=Y1K-ZD2bB8M",
      "home": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
-     "part": 36
+     "part": 29
+    },
+    {
+     "name": "City Ruins",
+     "by": "NieR: Automata",
+     "count": 4,
+     "url": "https://www.youtube.com/watch?v=DJ4QkfKMXYw",
+     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
+     "part": 29
     },
     {
      "name": "Train Ride",
@@ -3035,7 +3129,7 @@
      "count": 4,
      "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
      "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 36
+     "part": 29
     },
     {
      "name": "Shallows (live)",
@@ -3043,21 +3137,13 @@
      "count": 3,
      "url": "https://www.youtube.com/watch?v=qPK67Px8sR8",
      "home": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
-     "part": 27
-    },
-    {
-     "name": "City Ruins",
-     "by": "NieR: Automata",
-     "count": 3,
-     "url": "https://www.youtube.com/watch?v=DJ4QkfKMXYw",
-     "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
-     "part": 27
+     "part": 21
     }
    ],
    "channels": [
     {
      "name": "Ludwig",
-     "count": 49,
+     "count": 38,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
      "part": 100
     },
@@ -3065,49 +3151,49 @@
      "name": "Asmongold TV",
      "count": 30,
      "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
-     "part": 61
+     "part": 79
     },
     {
      "name": "Chris Norlund",
      "count": 29,
      "url": "https://www.youtube.com/channel/UCahJ9IsvXnaQiuNyWQSkrkw",
-     "part": 59
-    },
-    {
-     "name": "The PrimeTime",
-     "count": 28,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 57
+     "part": 76
     },
     {
      "name": "Faye D'Souza",
      "count": 25,
      "url": "https://www.youtube.com/channel/UCzI8K9xO_5E-4iCP7Km6cRQ",
-     "part": 51
+     "part": 66
     },
     {
      "name": "Ludwin",
      "count": 23,
      "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
-     "part": 47
+     "part": 61
     },
     {
-     "name": "Janet A. Carr",
-     "count": 23,
-     "url": "https://www.youtube.com/channel/UCX81YJkX7znzXqKfJOjGNyA",
-     "part": 47
+     "name": "Mumbai Tak",
+     "count": 21,
+     "url": "https://www.youtube.com/channel/UCQ2W9GCHctD59vQpvLKVg3g",
+     "part": 55
     },
     {
      "name": "The Rest Is Science",
-     "count": 22,
+     "count": 21,
      "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
-     "part": 45
+     "part": 55
+    },
+    {
+     "name": "The PrimeTime",
+     "count": 20,
+     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
+     "part": 53
     }
    ],
    "kanji": "鮮響訟逮豊捜慣栄候抜影巻捕効絶構限補絞満肥隠輩給属莫模掛替",
    "busiest": {
-    "day": 9,
-    "videos": 173
+    "videos": 69,
+    "day": 1
    },
    "written": 0
   },
@@ -3123,77 +3209,77 @@
     {
      "n": 1,
      "learned": 0,
-     "videos": 43,
+     "videos": 42,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 2,
      "learned": 0,
-     "videos": 50,
+     "videos": 46,
      "wrote": false,
      "played": 3
     },
     {
      "n": 3,
      "learned": 0,
-     "videos": 36,
+     "videos": 35,
      "wrote": false,
      "played": 2
     },
     {
      "n": 4,
      "learned": 0,
-     "videos": 58,
+     "videos": 56,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 5,
      "learned": 0,
-     "videos": 28,
+     "videos": 27,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 6,
      "learned": 0,
-     "videos": 32,
+     "videos": 31,
      "wrote": false,
      "played": 2
     },
     {
      "n": 7,
      "learned": 0,
-     "videos": 49,
-     "wrote": false,
-     "played": 2
-    },
-    {
-     "n": 8,
-     "learned": 0,
-     "videos": 54,
+     "videos": 45,
      "wrote": false,
      "played": 3
     },
     {
+     "n": 8,
+     "learned": 0,
+     "videos": 53,
+     "wrote": false,
+     "played": 4
+    },
+    {
      "n": 9,
      "learned": 0,
-     "videos": 55,
+     "videos": 42,
      "wrote": false,
      "played": 3
     },
     {
      "n": 10,
      "learned": 0,
-     "videos": 48,
+     "videos": 41,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 11,
      "learned": 0,
-     "videos": 37,
+     "videos": 29,
      "wrote": false,
      "played": 2
     },
@@ -3202,7 +3288,7 @@
      "learned": 0,
      "videos": 26,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 13,
@@ -3214,86 +3300,86 @@
     {
      "n": 14,
      "learned": 0,
-     "videos": 31,
+     "videos": 24,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 15,
      "learned": 0,
-     "videos": 55,
+     "videos": 46,
      "wrote": false,
      "played": 3
     },
     {
      "n": 16,
      "learned": 0,
-     "videos": 33,
+     "videos": 31,
      "wrote": false,
      "played": 2
     },
     {
      "n": 17,
      "learned": 0,
-     "videos": 31,
+     "videos": 26,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 18,
-     "learned": 0,
-     "videos": 39,
-     "wrote": false,
-     "played": 2
-    },
-    {
-     "n": 19,
-     "learned": 0,
-     "videos": 76,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 20,
      "learned": 0,
      "videos": 37,
      "wrote": false,
      "played": 2
     },
     {
+     "n": 19,
+     "learned": 0,
+     "videos": 75,
+     "wrote": false,
+     "played": 4
+    },
+    {
+     "n": 20,
+     "learned": 0,
+     "videos": 36,
+     "wrote": false,
+     "played": 2
+    },
+    {
      "n": 21,
      "learned": 0,
-     "videos": 55,
+     "videos": 49,
      "wrote": false,
      "played": 3
     },
     {
      "n": 22,
      "learned": 0,
-     "videos": 47,
+     "videos": 46,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 23,
      "learned": 0,
-     "videos": 135,
+     "videos": 33,
      "wrote": false,
-     "played": 4
+     "played": 2
     },
     {
      "n": 24,
      "learned": 0,
-     "videos": 91,
+     "videos": 77,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 25,
      "learned": 0,
-     "videos": 70,
+     "videos": 62,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 26,
@@ -3305,23 +3391,23 @@
     {
      "n": 27,
      "learned": 0,
-     "videos": 59,
+     "videos": 46,
      "wrote": false,
      "played": 3
     },
     {
      "n": 28,
      "learned": 0,
-     "videos": 29,
+     "videos": 28,
      "wrote": false,
      "played": 2
     },
     {
      "n": 29,
      "learned": 0,
-     "videos": 43,
+     "videos": 41,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 30,
@@ -3333,7 +3419,7 @@
     {
      "n": 31,
      "learned": 0,
-     "videos": 51,
+     "videos": 47,
      "wrote": false,
      "played": 3
     }
@@ -3369,8 +3455,8 @@
     }
    ],
    "stats": {
-    "videos": 1480,
-    "songs": 224,
+    "videos": 1010,
+    "songs": 249,
     "messages": 410,
     "comments": 139,
     "tasks": 27,
@@ -3381,12 +3467,18 @@
     "burned": 53,
     "late": 108,
     "japanese": 1,
-    "making": 11
+    "making": 11,
+    "steps": 22865,
+    "workouts": 1,
+    "searches": 1036,
+    "lookups": 17,
+    "likes": 11,
+    "shorts": 221
    },
    "artists": [
     {
      "name": "NieR soundtrack",
-     "count": 53,
+     "count": 58,
      "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 100
     },
@@ -3394,43 +3486,43 @@
      "name": "Signalis soundtrack",
      "count": 51,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 96
+     "part": 88
     },
     {
      "name": "Yume 2kki soundtrack",
      "count": 37,
      "url": "https://www.youtube.com/channel/UCdY7cc_p2GZi1YxLvZ-F8jA",
-     "part": 70
+     "part": 64
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 30,
+     "count": 34,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 57
+     "part": 59
     },
     {
      "name": "Expedition 33 soundtrack",
      "count": 19,
      "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
-     "part": 36
+     "part": 33
     },
     {
      "name": "harachan",
      "count": 3,
      "url": "https://www.youtube.com/channel/UC7qxVNEq98EA6E6oTB6cWcw",
-     "part": 6
+     "part": 5
     },
     {
      "name": "Alesa Mileto",
      "count": 3,
      "url": "https://www.youtube.com/channel/UCn9Vf5gBcLMNGvAy37BPCaA",
-     "part": 6
+     "part": 5
     },
     {
-     "name": "Lies of P",
-     "count": 2,
-     "url": "https://www.youtube.com/channel/UCD7B-674Pcy0iZgsjDBWfBg",
-     "part": 4
+     "name": "Babo Park",
+     "count": 3,
+     "url": "https://www.youtube.com/channel/UCWxRu1qBjHP0AwH5wuS0lNg",
+     "part": 5
     }
    ],
    "songs": [
@@ -3502,7 +3594,7 @@
    "channels": [
     {
      "name": "Nomad Shubham",
-     "count": 62,
+     "count": 57,
      "url": "https://www.youtube.com/channel/UCNCl2n5YZfUXaxSVL3zqlLA",
      "part": 100
     },
@@ -3510,49 +3602,49 @@
      "name": "Ludwin",
      "count": 44,
      "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
-     "part": 71
-    },
-    {
-     "name": "Ludwig",
-     "count": 34,
-     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 55
+     "part": 77
     },
     {
      "name": "ScoopCast",
-     "count": 33,
+     "count": 31,
      "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
-     "part": 53
+     "part": 54
+    },
+    {
+     "name": "Ludwig",
+     "count": 25,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
+     "part": 44
     },
     {
      "name": "LikeDatOnly",
-     "count": 25,
+     "count": 24,
      "url": "https://www.youtube.com/channel/UC940Ld0-h0P5DJomvjaj2-g",
-     "part": 40
-    },
-    {
-     "name": "The PrimeTime",
-     "count": 20,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 32
+     "part": 42
     },
     {
      "name": "Theo - t3․gg",
      "count": 19,
      "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
-     "part": 31
+     "part": 33
     },
     {
      "name": "Yoshimyan",
      "count": 16,
      "url": "https://www.youtube.com/channel/UCtLJXD78uwzLyLFuTm4y7Cw",
-     "part": 26
+     "part": 28
+    },
+    {
+     "name": "Men of culture",
+     "count": 14,
+     "url": "https://www.youtube.com/channel/UC9CROGyC9hgIB1mnBuMpeoQ",
+     "part": 25
     }
    ],
    "kanji": "",
    "busiest": {
-    "day": 23,
-    "videos": 135
+    "videos": 77,
+    "day": 24
    },
    "written": 0
   },
@@ -3568,63 +3660,63 @@
     {
      "n": 1,
      "learned": 0,
-     "videos": 72,
+     "videos": 65,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 2,
      "learned": 0,
-     "videos": 35,
+     "videos": 34,
      "wrote": false,
      "played": 2
     },
     {
      "n": 3,
      "learned": 0,
-     "videos": 29,
+     "videos": 28,
      "wrote": false,
      "played": 2
     },
     {
      "n": 4,
      "learned": 0,
-     "videos": 55,
+     "videos": 52,
      "wrote": false,
      "played": 3
     },
     {
      "n": 5,
      "learned": 0,
-     "videos": 99,
+     "videos": 66,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 6,
      "learned": 0,
-     "videos": 57,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 7,
-     "learned": 0,
-     "videos": 79,
-     "wrote": false,
-     "played": 3
-    },
-    {
-     "n": 8,
-     "learned": 0,
-     "videos": 35,
+     "videos": 40,
      "wrote": false,
      "played": 2
     },
     {
+     "n": 7,
+     "learned": 0,
+     "videos": 78,
+     "wrote": false,
+     "played": 4
+    },
+    {
+     "n": 8,
+     "learned": 0,
+     "videos": 24,
+     "wrote": false,
+     "played": 1
+    },
+    {
      "n": 9,
      "learned": 0,
-     "videos": 41,
+     "videos": 39,
      "wrote": false,
      "played": 2
     },
@@ -3638,9 +3730,9 @@
     {
      "n": 11,
      "learned": 0,
-     "videos": 84,
+     "videos": 80,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 12,
@@ -3652,9 +3744,9 @@
     {
      "n": 13,
      "learned": 0,
-     "videos": 28,
+     "videos": 26,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 14,
@@ -3666,37 +3758,37 @@
     {
      "n": 15,
      "learned": 0,
-     "videos": 62,
+     "videos": 57,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 16,
      "learned": 0,
-     "videos": 36,
+     "videos": 33,
      "wrote": false,
      "played": 2
     },
     {
      "n": 17,
      "learned": 0,
-     "videos": 61,
+     "videos": 50,
      "wrote": false,
      "played": 3
     },
     {
      "n": 18,
      "learned": 0,
-     "videos": 27,
+     "videos": 26,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 19,
      "learned": 2,
-     "videos": 47,
+     "videos": 45,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 20,
@@ -3708,7 +3800,7 @@
     {
      "n": 21,
      "learned": 0,
-     "videos": 36,
+     "videos": 31,
      "wrote": false,
      "played": 2
     },
@@ -3722,56 +3814,56 @@
     {
      "n": 23,
      "learned": 3,
-     "videos": 68,
+     "videos": 54,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 24,
      "learned": 3,
-     "videos": 22,
+     "videos": 19,
      "wrote": false,
      "played": 1
     },
     {
      "n": 25,
      "learned": 2,
-     "videos": 46,
+     "videos": 45,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 26,
      "learned": 3,
-     "videos": 50,
+     "videos": 49,
      "wrote": false,
      "played": 3
     },
     {
      "n": 27,
      "learned": 1,
-     "videos": 47,
+     "videos": 38,
      "wrote": false,
      "played": 2
     },
     {
      "n": 28,
      "learned": 4,
-     "videos": 80,
+     "videos": 69,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 29,
      "learned": 4,
-     "videos": 48,
+     "videos": 45,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 30,
      "learned": 3,
-     "videos": 38,
+     "videos": 37,
      "wrote": false,
      "played": 2
     }
@@ -3790,6 +3882,10 @@
      "text": "75 plays of <a href=\"https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg\" target=\"_blank\" rel=\"noopener\">Hitsujibungaku</a> in one day."
     },
     {
+     "day": "17",
+     "text": "A walk of 70 minutes. I was walking again."
+    },
+    {
      "day": "19",
      "text": "Back to Japanese, after 36 days."
     },
@@ -3803,8 +3899,8 @@
     }
    ],
    "stats": {
-    "videos": 1543,
-    "songs": 370,
+    "videos": 988,
+    "songs": 403,
     "messages": 33,
     "comments": 108,
     "tasks": 34,
@@ -3815,20 +3911,26 @@
     "burned": 452,
     "late": 80,
     "japanese": 11,
-    "making": 19
+    "making": 19,
+    "steps": 48979,
+    "workouts": 16,
+    "searches": 750,
+    "lookups": 5,
+    "likes": 8,
+    "shorts": 152
    },
    "artists": [
     {
      "name": "Hitsujibungaku",
-     "count": 221,
+     "count": 222,
      "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
      "part": 100
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 56,
+     "count": 61,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 25
+     "part": 27
     },
     {
      "name": "hae.",
@@ -3837,8 +3939,14 @@
      "part": 5
     },
     {
+     "name": "Pidalso 피달소",
+     "count": 12,
+     "url": "https://www.youtube.com/channel/UC9jix3oeVaSgd1erExqTf9g",
+     "part": 5
+    },
+    {
      "name": "Signalis soundtrack",
-     "count": 10,
+     "count": 11,
      "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
      "part": 5
     },
@@ -3858,12 +3966,6 @@
      "name": "Highwind",
      "count": 3,
      "url": "https://www.youtube.com/channel/UChifEjLG4iQ-b-OszozSFkw",
-     "part": 1
-    },
-    {
-     "name": "Expedition 33 soundtrack",
-     "count": 3,
-     "url": "https://www.youtube.com/channel/UC4efSBpFrx_TTtgPjrsC5zQ",
      "part": 1
     }
    ],
@@ -3942,21 +4044,15 @@
     },
     {
      "name": "The Fisher-Zhangs in China",
-     "count": 55,
+     "count": 49,
      "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
-     "part": 30
+     "part": 27
     },
     {
      "name": "Farrell McGuire",
      "count": 34,
      "url": "https://www.youtube.com/channel/UCLD2ZkdEkAKhDETsK6QeDnA",
      "part": 19
-    },
-    {
-     "name": "Ludwig",
-     "count": 30,
-     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 17
     },
     {
      "name": "Joe Bart Philosophy",
@@ -3971,22 +4067,28 @@
      "part": 15
     },
     {
-     "name": "The PrimeTime",
-     "count": 25,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 14
-    },
-    {
      "name": "ScoopCast",
      "count": 25,
      "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
      "part": 14
+    },
+    {
+     "name": "Ludwig",
+     "count": 22,
+     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
+     "part": 12
+    },
+    {
+     "name": "Theo - t3․gg",
+     "count": 19,
+     "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
+     "part": 10
     }
    ],
    "kanji": "",
    "busiest": {
-    "day": 12,
-    "videos": 112
+    "videos": 112,
+    "day": 12
    },
    "written": 0
   },
@@ -4002,49 +4104,49 @@
     {
      "n": 1,
      "learned": 4,
-     "videos": 34,
+     "videos": 33,
      "wrote": false,
      "played": 2
     },
     {
      "n": 2,
      "learned": 1,
-     "videos": 42,
+     "videos": 40,
      "wrote": false,
      "played": 2
     },
     {
      "n": 3,
      "learned": 4,
-     "videos": 26,
+     "videos": 25,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 4,
      "learned": 4,
-     "videos": 38,
+     "videos": 34,
      "wrote": false,
      "played": 2
     },
     {
      "n": 5,
      "learned": 2,
-     "videos": 43,
+     "videos": 42,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 6,
      "learned": 2,
-     "videos": 39,
+     "videos": 38,
      "wrote": false,
      "played": 2
     },
     {
      "n": 7,
      "learned": 1,
-     "videos": 71,
+     "videos": 52,
      "wrote": false,
      "played": 3
     },
@@ -4058,70 +4160,70 @@
     {
      "n": 9,
      "learned": 3,
-     "videos": 54,
+     "videos": 51,
      "wrote": false,
      "played": 3
     },
     {
      "n": 10,
      "learned": 2,
-     "videos": 38,
+     "videos": 34,
      "wrote": false,
      "played": 2
     },
     {
      "n": 11,
      "learned": 3,
-     "videos": 17,
+     "videos": 16,
      "wrote": false,
      "played": 1
     },
     {
      "n": 12,
      "learned": 2,
-     "videos": 79,
+     "videos": 75,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 13,
      "learned": 3,
-     "videos": 37,
+     "videos": 32,
      "wrote": false,
      "played": 2
     },
     {
      "n": 14,
      "learned": 2,
-     "videos": 32,
+     "videos": 31,
      "wrote": false,
      "played": 2
     },
     {
      "n": 15,
      "learned": 2,
-     "videos": 62,
+     "videos": 57,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 16,
      "learned": 3,
-     "videos": 17,
+     "videos": 16,
      "wrote": false,
      "played": 1
     },
     {
      "n": 17,
      "learned": 2,
-     "videos": 51,
+     "videos": 44,
      "wrote": false,
      "played": 3
     },
     {
      "n": 18,
      "learned": 2,
-     "videos": 52,
+     "videos": 51,
      "wrote": false,
      "played": 3
     },
@@ -4135,84 +4237,84 @@
     {
      "n": 20,
      "learned": 2,
-     "videos": 58,
+     "videos": 56,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 21,
      "learned": 2,
-     "videos": 79,
+     "videos": 77,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 22,
      "learned": 3,
-     "videos": 58,
+     "videos": 52,
      "wrote": false,
      "played": 3
     },
     {
      "n": 23,
      "learned": 2,
-     "videos": 51,
+     "videos": 48,
      "wrote": false,
      "played": 3
     },
     {
      "n": 24,
      "learned": 2,
-     "videos": 46,
+     "videos": 44,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 25,
      "learned": 2,
-     "videos": 78,
+     "videos": 74,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 26,
      "learned": 1,
-     "videos": 74,
+     "videos": 70,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 27,
      "learned": 3,
-     "videos": 64,
+     "videos": 57,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 28,
      "learned": 4,
-     "videos": 43,
+     "videos": 40,
      "wrote": false,
      "played": 2
     },
     {
      "n": 29,
      "learned": 2,
-     "videos": 95,
+     "videos": 94,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 30,
      "learned": 0,
-     "videos": 65,
+     "videos": 52,
      "wrote": false,
      "played": 3
     },
     {
      "n": 31,
      "learned": 2,
-     "videos": 35,
+     "videos": 33,
      "wrote": false,
      "played": 2
     }
@@ -4227,6 +4329,10 @@
      "text": "<a href=\"https://en.wikipedia.org/wiki/A_Scene_at_the_Sea\" target=\"_blank\" rel=\"noopener\">A Scene at the Sea</a>, a silent film about a surfer. <a href=\"https://www.youtube.com/watch?v=Qd1VF4Nh02I\" target=\"_blank\" rel=\"noopener\">Its music</a> for days."
     },
     {
+     "day": "4",
+     "text": "Built a generator for ambient music."
+    },
+    {
      "day": "12",
      "text": "Started an app for reading Japanese. The <a href=\"https://en.wikipedia.org/wiki/Link_Click\" target=\"_blank\" rel=\"noopener\">Link Click</a> <a href=\"https://www.youtube.com/watch?v=ec385jpAhCo\" target=\"_blank\" rel=\"noopener\">soundtrack</a> played all day."
     },
@@ -4239,13 +4345,17 @@
      "text": "Finished <a href=\"https://www.wanikani.com/level/26\" target=\"_blank\" rel=\"noopener\">WaniKani level 26</a>, after 97 days. Found <a href=\"https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg\" target=\"_blank\" rel=\"noopener\">Catherine Moan</a> the same evening."
     },
     {
+     "day": "22",
+     "text": "Looked up how to say “consistency is important” in Japanese."
+    },
+    {
      "day": "31",
      "text": "596 Japanese items learned for good, the most of the year."
     }
    ],
    "stats": {
-    "videos": 1566,
-    "songs": 605,
+    "videos": 826,
+    "songs": 630,
     "messages": 198,
     "comments": 179,
     "tasks": 41,
@@ -4256,7 +4366,13 @@
     "burned": 596,
     "late": 125,
     "japanese": 29,
-    "making": 29
+    "making": 29,
+    "steps": 28446,
+    "workouts": 2,
+    "searches": 766,
+    "lookups": 14,
+    "likes": 13,
+    "shorts": 110
    },
    "artists": [
     {
@@ -4279,7 +4395,7 @@
     },
     {
      "name": "Joe Hisaishi",
-     "count": 24,
+     "count": 25,
      "url": "https://www.youtube.com/channel/UCxyzciBLt1Hyw06dlqwAIkw",
      "part": 17
     },
@@ -4291,28 +4407,28 @@
     },
     {
      "name": "Catherine Moan",
-     "count": 19,
+     "count": 20,
      "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
-     "part": 13
+     "part": 14
+    },
+    {
+     "name": "Lofi and ambient mixes",
+     "count": 15,
+     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
+     "part": 10
     },
     {
      "name": "Andrew Arcadi",
      "count": 14,
      "url": "https://www.youtube.com/channel/UCV3apt1_oHkBS5rtSLzW3Ow",
      "part": 10
-    },
-    {
-     "name": "Lofi and ambient mixes",
-     "count": 13,
-     "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 9
     }
    ],
    "songs": [
     {
      "name": "Feel the Way I Do",
      "by": "Primer",
-     "count": 13,
+     "count": 14,
      "url": "https://www.youtube.com/watch?v=BA7X1mZ_i24",
      "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
      "part": 100
@@ -4323,7 +4439,7 @@
      "count": 8,
      "url": "https://www.youtube.com/watch?v=5XXpZ8_lfoc",
      "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
-     "part": 62
+     "part": 57
     },
     {
      "name": "The Winner",
@@ -4331,7 +4447,7 @@
      "count": 7,
      "url": "https://www.youtube.com/watch?v=OsH04wGmeJ4",
      "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
-     "part": 54
+     "part": 50
     },
     {
      "name": "Just a Clown",
@@ -4339,7 +4455,7 @@
      "count": 7,
      "url": "https://www.youtube.com/watch?v=hN9FU748K9w",
      "home": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
-     "part": 54
+     "part": 50
     },
     {
      "name": "My Heart",
@@ -4347,7 +4463,7 @@
      "count": 7,
      "url": "https://www.youtube.com/watch?v=CiAc10ND_vQ",
      "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
-     "part": 54
+     "part": 50
     },
     {
      "name": "3000 Cycles",
@@ -4355,7 +4471,7 @@
      "count": 7,
      "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
      "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 54
+     "part": 50
     },
     {
      "name": "Pavement 2",
@@ -4363,7 +4479,7 @@
      "count": 6,
      "url": "https://www.youtube.com/watch?v=YnYBKPorVCA",
      "home": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
-     "part": 46
+     "part": 43
     },
     {
      "name": "Rituals",
@@ -4371,7 +4487,7 @@
      "count": 5,
      "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
      "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-     "part": 38
+     "part": 36
     }
    ],
    "channels": [
@@ -4383,9 +4499,9 @@
     },
     {
      "name": "The Fisher-Zhangs in China",
-     "count": 49,
+     "count": 45,
      "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
-     "part": 40
+     "part": 37
     },
     {
      "name": "ConnorClips",
@@ -4412,22 +4528,22 @@
      "part": 15
     },
     {
-     "name": "Ludwig",
-     "count": 16,
-     "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 13
+     "name": "Yoshimyan",
+     "count": 14,
+     "url": "https://www.youtube.com/channel/UCtLJXD78uwzLyLFuTm4y7Cw",
+     "part": 11
     },
     {
-     "name": "The PrimeTime",
-     "count": 15,
-     "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-     "part": 12
+     "name": "ayano-sama ch",
+     "count": 14,
+     "url": "https://www.youtube.com/channel/UCd8OdOm6XVnNFbm8M4wU5Ng",
+     "part": 11
     }
    ],
    "kanji": "捻往較居授挫拭復貯筆我針鉛造従故激討徴郵怪菓振河独汗靴再獣接系垂占励印創障織就退暇悩訪惑段誘睡怒症迷昇極迫郎締健憧",
    "busiest": {
-    "day": 29,
-    "videos": 95
+    "videos": 94,
+    "day": 29
    },
    "written": 0
   },
@@ -4450,14 +4566,14 @@
     {
      "n": 2,
      "learned": 0,
-     "videos": 30,
+     "videos": 28,
      "wrote": false,
      "played": 2
     },
     {
      "n": 3,
      "learned": 3,
-     "videos": 35,
+     "videos": 32,
      "wrote": false,
      "played": 2
     },
@@ -4466,35 +4582,35 @@
      "learned": 2,
      "videos": 46,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 5,
      "learned": 2,
-     "videos": 33,
+     "videos": 30,
      "wrote": false,
      "played": 2
     },
     {
      "n": 6,
      "learned": 2,
-     "videos": 50,
+     "videos": 49,
      "wrote": false,
      "played": 3
     },
     {
      "n": 7,
      "learned": 3,
-     "videos": 48,
+     "videos": 46,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 8,
      "learned": 1,
-     "videos": 61,
+     "videos": 60,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 9,
@@ -4506,28 +4622,28 @@
     {
      "n": 10,
      "learned": 1,
-     "videos": 25,
+     "videos": 23,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 11,
      "learned": 2,
-     "videos": 41,
+     "videos": 38,
      "wrote": false,
      "played": 2
     },
     {
      "n": 12,
      "learned": 2,
-     "videos": 32,
+     "videos": 30,
      "wrote": false,
      "played": 2
     },
     {
      "n": 13,
      "learned": 2,
-     "videos": 23,
+     "videos": 22,
      "wrote": false,
      "played": 1
     },
@@ -4536,61 +4652,61 @@
      "learned": 0,
      "videos": 26,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 15,
      "learned": 4,
-     "videos": 58,
+     "videos": 57,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 16,
      "learned": 2,
-     "videos": 42,
+     "videos": 41,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 17,
      "learned": 1,
-     "videos": 32,
+     "videos": 29,
      "wrote": false,
      "played": 2
     },
     {
      "n": 18,
      "learned": 0,
-     "videos": 33,
+     "videos": 32,
      "wrote": false,
      "played": 2
     },
     {
      "n": 19,
      "learned": 1,
-     "videos": 31,
+     "videos": 27,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 20,
      "learned": 0,
-     "videos": 28,
+     "videos": 27,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 21,
      "learned": 1,
-     "videos": 46,
+     "videos": 44,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 22,
      "learned": 0,
-     "videos": 37,
+     "videos": 36,
      "wrote": false,
      "played": 2
     },
@@ -4599,19 +4715,19 @@
      "learned": 1,
      "videos": 54,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 24,
      "learned": 2,
-     "videos": 52,
+     "videos": 44,
      "wrote": false,
      "played": 3
     },
     {
      "n": 25,
      "learned": 1,
-     "videos": 38,
+     "videos": 37,
      "wrote": false,
      "played": 2
     },
@@ -4633,7 +4749,7 @@
     {
      "n": 28,
      "learned": 2,
-     "videos": 15,
+     "videos": 10,
      "wrote": false,
      "played": 1
     },
@@ -4648,7 +4764,7 @@
     {
      "n": 30,
      "learned": 2,
-     "videos": 35,
+     "videos": 34,
      "wrote": true,
      "played": 2,
      "entry": "/blog/daily-2026-11-30/"
@@ -4662,6 +4778,10 @@
     {
      "day": "8",
      "text": "The app got its first onboarding."
+    },
+    {
+     "day": "10",
+     "text": "Started a tool that runs Android apps on a computer."
     },
     {
      "day": "15",
@@ -4678,6 +4798,11 @@
      "entry": "/blog/daily-2026-11-26/"
     },
     {
+     "day": "26",
+     "text": "Built a tool that turns voice logs into videos.",
+     "entry": "/blog/daily-2026-11-26/"
+    },
+    {
      "day": "29",
      "text": "Finished <a href=\"https://en.wikipedia.org/wiki/Alice_in_Borderland_(TV_series)\" target=\"_blank\" rel=\"noopener\">Alice in Borderland</a>, all three seasons in a few days.",
      "entry": "/blog/daily-2026-11-29/"
@@ -4689,8 +4814,8 @@
     }
    ],
    "stats": {
-    "videos": 1083,
-    "songs": 328,
+    "videos": 673,
+    "songs": 361,
     "messages": 177,
     "comments": 163,
     "tasks": 46,
@@ -4701,7 +4826,13 @@
     "burned": 162,
     "late": 71,
     "japanese": 24,
-    "making": 100
+    "making": 100,
+    "steps": 28129,
+    "workouts": 0,
+    "searches": 641,
+    "lookups": 7,
+    "likes": 16,
+    "shorts": 49
    },
    "artists": [
     {
@@ -4712,27 +4843,27 @@
     },
     {
      "name": "Catherine Moan",
-     "count": 40,
+     "count": 42,
      "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
-     "part": 62
+     "part": 65
     },
     {
      "name": "Lofi and ambient mixes",
-     "count": 32,
+     "count": 40,
      "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-     "part": 49
+     "part": 62
     },
     {
      "name": "NieR soundtrack",
-     "count": 26,
+     "count": 30,
      "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
-     "part": 40
+     "part": 46
     },
     {
      "name": "Primer",
-     "count": 24,
+     "count": 25,
      "url": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
-     "part": 37
+     "part": 38
     },
     {
      "name": "Yutaka Yamada",
@@ -4765,10 +4896,10 @@
     {
      "name": "Fortress of Lies",
      "by": "NieR: Automata",
-     "count": 10,
+     "count": 11,
      "url": "https://www.youtube.com/watch?v=xKrNDV4yG6Q",
      "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
-     "part": 71
+     "part": 79
     },
     {
      "name": "sparkler",
@@ -4834,9 +4965,9 @@
     },
     {
      "name": "Ludwig",
-     "count": 26,
+     "count": 23,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 55
+     "part": 49
     },
     {
      "name": "Joe Bart Philosophy",
@@ -4863,16 +4994,16 @@
      "part": 34
     },
     {
-     "name": "Tokyo Hacker Girls Ch.",
-     "count": 15,
-     "url": "https://www.youtube.com/channel/UCKVfWatRLEkjDQQl5XRrUlw",
-     "part": 32
+     "name": "Big A",
+     "count": 14,
+     "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
+     "part": 30
     }
    ],
    "kanji": "貸眠康端途招濃屈処清稚幼庫児修凍券潔移録隊精衆冷微沼傘婦益程並妙撃憲頬麗浜巨逆奇揃攻博綺",
    "busiest": {
-    "day": 8,
-    "videos": 61
+    "videos": 60,
+    "day": 8
    },
    "written": 3,
    "source": "/blog/daily-2026-11-26/"
@@ -4889,7 +5020,7 @@
     {
      "n": 1,
      "learned": 2,
-     "videos": 106,
+     "videos": 102,
      "wrote": true,
      "played": 4,
      "entry": "/blog/daily-2026-12-01/"
@@ -4899,12 +5030,12 @@
      "learned": 2,
      "videos": 41,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 3,
      "learned": 1,
-     "videos": 155,
+     "videos": 153,
      "wrote": true,
      "played": 4,
      "entry": "/blog/daily-2026-12-03/"
@@ -4912,7 +5043,7 @@
     {
      "n": 4,
      "learned": 2,
-     "videos": 113,
+     "videos": 110,
      "wrote": false,
      "played": 4
     },
@@ -4921,13 +5052,13 @@
      "learned": 3,
      "videos": 53,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-12-05/"
     },
     {
      "n": 6,
      "learned": 2,
-     "videos": 142,
+     "videos": 138,
      "wrote": false,
      "played": 4
     },
@@ -4941,9 +5072,9 @@
     {
      "n": 8,
      "learned": 1,
-     "videos": 80,
+     "videos": 76,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-12-08/"
     },
     {
@@ -4956,14 +5087,14 @@
     {
      "n": 10,
      "learned": 1,
-     "videos": 10,
+     "videos": 7,
      "wrote": false,
      "played": 1
     },
     {
      "n": 11,
      "learned": 2,
-     "videos": 39,
+     "videos": 38,
      "wrote": true,
      "played": 2,
      "entry": "/blog/daily-2026-12-11/"
@@ -4971,9 +5102,9 @@
     {
      "n": 12,
      "learned": 3,
-     "videos": 43,
+     "videos": 41,
      "wrote": false,
-     "played": 2
+     "played": 3
     },
     {
      "n": 13,
@@ -4993,21 +5124,21 @@
     {
      "n": 15,
      "learned": 1,
-     "videos": 28,
+     "videos": 27,
      "wrote": false,
-     "played": 2
+     "played": 1
     },
     {
      "n": 16,
      "learned": 2,
-     "videos": 57,
+     "videos": 54,
      "wrote": false,
-     "played": 3
+     "played": 4
     },
     {
      "n": 17,
      "learned": 3,
-     "videos": 23,
+     "videos": 21,
      "wrote": true,
      "played": 1,
      "entry": "/blog/daily-2026-12-17/"
@@ -5061,17 +5192,17 @@
     {
      "n": 24,
      "learned": 1,
-     "videos": 25,
+     "videos": 24,
      "wrote": true,
-     "played": 2,
+     "played": 1,
      "entry": "/blog/daily-2026-12-24/"
     },
     {
      "n": 25,
      "learned": 2,
-     "videos": 35,
+     "videos": 19,
      "wrote": true,
-     "played": 2,
+     "played": 1,
      "entry": "/blog/daily-2026-12-25/"
     },
     {
@@ -5086,15 +5217,15 @@
      "learned": 0,
      "videos": 42,
      "wrote": true,
-     "played": 2,
+     "played": 3,
      "entry": "/blog/daily-2026-12-27/"
     },
     {
      "n": 28,
      "learned": 3,
-     "videos": 58,
+     "videos": 54,
      "wrote": true,
-     "played": 3,
+     "played": 4,
      "entry": "/blog/daily-2026-12-28/"
     },
     {
@@ -5107,7 +5238,7 @@
     {
      "n": 30,
      "learned": 2,
-     "videos": 34,
+     "videos": 33,
      "wrote": false,
      "played": 2
     },
@@ -5140,6 +5271,16 @@
      "entry": "/blog/daily-2026-12-11/"
     },
     {
+     "day": "19",
+     "text": "Asked Google why nostalgia is called natsukashii.",
+     "entry": "/blog/daily-2026-12-19/"
+    },
+    {
+     "day": "19",
+     "text": "Built a tool that splits a song into its instruments.",
+     "entry": "/blog/daily-2026-12-19/"
+    },
+    {
      "day": "21",
      "text": "<a href=\"https://www.wanikani.com/level/31\" target=\"_blank\" rel=\"noopener\">WaniKani level 31</a>."
     },
@@ -5154,9 +5295,19 @@
      "entry": "/blog/daily-2026-12-24/"
     },
     {
+     "day": "24",
+     "text": "10,238 steps, the second most of the year.",
+     "entry": "/blog/daily-2026-12-24/"
+    },
+    {
      "day": "27",
      "text": "Rebuilt this site as the places of <a href=\"https://en.wikipedia.org/wiki/Blade_Runner_2049\" target=\"_blank\" rel=\"noopener\">Blade Runner 2049</a>.",
      "entry": "/blog/daily-2026-12-27/"
+    },
+    {
+     "day": "28",
+     "text": "Applied to a few more jobs.",
+     "entry": "/blog/daily-2026-12-28/"
     },
     {
      "day": "31",
@@ -5164,8 +5315,8 @@
     }
    ],
    "stats": {
-    "videos": 1360,
-    "songs": 492,
+    "videos": 793,
+    "songs": 516,
     "messages": 7,
     "comments": 307,
     "tasks": 25,
@@ -5176,20 +5327,26 @@
     "burned": 67,
     "late": 114,
     "japanese": 28,
-    "making": 80
+    "making": 80,
+    "steps": 84574,
+    "workouts": 0,
+    "searches": 466,
+    "lookups": 25,
+    "likes": 17,
+    "shorts": 51
    },
    "artists": [
     {
      "name": "Yutaka Yamada",
-     "count": 358,
+     "count": 359,
      "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 100
     },
     {
      "name": "Hiroyuki Sawano",
-     "count": 36,
+     "count": 39,
      "url": "https://www.youtube.com/channel/UCbJM_Y06iuUOl3hVPqYcvng",
-     "part": 10
+     "part": 11
     },
     {
      "name": "Signalis soundtrack",
@@ -5205,7 +5362,7 @@
     },
     {
      "name": "NieR soundtrack",
-     "count": 9,
+     "count": 10,
      "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
      "part": 3
     },
@@ -5238,6 +5395,14 @@
      "part": 100
     },
     {
+     "name": "Grey to Blue",
+     "by": "Mare",
+     "count": 9,
+     "url": "https://www.youtube.com/watch?v=Ki7g_P6TxKU",
+     "home": "https://en.wikipedia.org/wiki/Mare_(TV_series)",
+     "part": 90
+    },
+    {
      "name": "YOUR SMILE",
      "by": "Yutaka Yamada",
      "count": 8,
@@ -5260,14 +5425,6 @@
      "url": "https://www.youtube.com/watch?v=uGvHCg-uVmQ",
      "home": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
      "part": 80
-    },
-    {
-     "name": "Grey to Blue",
-     "by": "Mare",
-     "count": 7,
-     "url": "https://www.youtube.com/watch?v=Ki7g_P6TxKU",
-     "home": "https://en.wikipedia.org/wiki/Mare_(TV_series)",
-     "part": 70
     },
     {
      "name": "PF Yume",
@@ -5333,29 +5490,29 @@
     },
     {
      "name": "Ludwig",
-     "count": 16,
+     "count": 15,
      "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-     "part": 27
+     "part": 25
     },
     {
-     "name": "シネマトゥデイ",
+     "name": "oricon",
      "count": 15,
-     "url": "https://www.youtube.com/channel/UCRxDTCmIjgli-Xgh2KPE9dA",
+     "url": "https://www.youtube.com/channel/UCbZvkG2uAgr6Oiva4FytscQ",
      "part": 25
     }
    ],
    "kanji": "杯請閣韓雄江促積催診勧宗街娘宴略航板怖壊添烈索寄恐詰猛欧臣緊監乾玄僚督快魅渇柵婚遊適延翌懐浮預漏購符旗照灯貧飾覧越盗匂撮濡騒姪背版押乏枕帯妨巣華尋倉泥豪除鑑普棒径掃嘆似幾救均貨孫陸驚粉脈探菜富",
    "busiest": {
-    "day": 3,
-    "videos": 155
+    "videos": 153,
+    "day": 3
    },
    "written": 15,
    "source": "/blog/daily-2026-12-22/"
   }
  ],
  "total": {
-  "videos": 25216,
-  "songs": 4436,
+  "videos": 10771,
+  "songs": 4769,
   "messages": 3737,
   "comments": 2062,
   "tasks": 320,
@@ -5366,119 +5523,179 @@
   "burned": 3181,
   "late": 2163,
   "japanese": 267,
-  "making": 305
+  "making": 305,
+  "steps": 590089,
+  "workouts": 124,
+  "searches": 7927,
+  "lookups": 140,
+  "likes": 163,
+  "shorts": 9676
  },
  "table": [
   {
-   "name": "Videos and songs",
-   "total": 25216,
+   "name": "Videos",
+   "total": 10771,
    "cells": [
     {
-     "value": 4049,
+     "value": 583,
+     "part": 43
+    },
+    {
+     "value": 537,
+     "part": 40
+    },
+    {
+     "value": 702,
+     "part": 52
+    },
+    {
+     "value": 970,
+     "part": 72
+    },
+    {
+     "value": 1200,
+     "part": 89
+    },
+    {
+     "value": 1342,
      "part": 100
     },
     {
-     "value": 3344,
-     "part": 83
+     "value": 1147,
+     "part": 85
     },
     {
-     "value": 2367,
-     "part": 58
+     "value": 1010,
+     "part": 75
     },
     {
-     "value": 2273,
-     "part": 56
+     "value": 988,
+     "part": 74
     },
     {
-     "value": 2313,
-     "part": 57
+     "value": 826,
+     "part": 62
     },
     {
-     "value": 2002,
-     "part": 49
+     "value": 673,
+     "part": 50
     },
     {
-     "value": 1836,
-     "part": 45
+     "value": 793,
+     "part": 59
+    }
+   ]
+  },
+  {
+   "name": "Shorts",
+   "total": 9676,
+   "cells": [
+    {
+     "value": 3142,
+     "part": 100
     },
     {
-     "value": 1480,
-     "part": 37
+     "value": 2576,
+     "part": 82
     },
     {
-     "value": 1543,
-     "part": 38
-    },
-    {
-     "value": 1566,
+     "value": 1239,
      "part": 39
     },
     {
-     "value": 1083,
-     "part": 27
+     "value": 816,
+     "part": 26
     },
     {
-     "value": 1360,
-     "part": 34
+     "value": 642,
+     "part": 20
+    },
+    {
+     "value": 286,
+     "part": 9
+    },
+    {
+     "value": 392,
+     "part": 12
+    },
+    {
+     "value": 221,
+     "part": 7
+    },
+    {
+     "value": 152,
+     "part": 5
+    },
+    {
+     "value": 110,
+     "part": 4
+    },
+    {
+     "value": 49,
+     "part": 2
+    },
+    {
+     "value": 51,
+     "part": 2
     }
    ]
   },
   {
    "name": "Songs, about",
-   "total": 4436,
+   "total": 4769,
    "cells": [
     {
-     "value": 321,
-     "part": 53
+     "value": 324,
+     "part": 51
     },
     {
-     "value": 235,
-     "part": 39
-    },
-    {
-     "value": 398,
-     "part": 66
-    },
-    {
-     "value": 450,
-     "part": 74
-    },
-    {
-     "value": 437,
-     "part": 72
-    },
-    {
-     "value": 332,
-     "part": 55
-    },
-    {
-     "value": 244,
-     "part": 40
-    },
-    {
-     "value": 224,
+     "value": 231,
      "part": 37
     },
     {
-     "value": 370,
-     "part": 61
+     "value": 426,
+     "part": 68
     },
     {
-     "value": 605,
+     "value": 487,
+     "part": 77
+    },
+    {
+     "value": 471,
+     "part": 75
+    },
+    {
+     "value": 374,
+     "part": 59
+    },
+    {
+     "value": 297,
+     "part": 47
+    },
+    {
+     "value": 249,
+     "part": 40
+    },
+    {
+     "value": 403,
+     "part": 64
+    },
+    {
+     "value": 630,
      "part": 100
     },
     {
-     "value": 328,
-     "part": 54
+     "value": 361,
+     "part": 57
     },
     {
-     "value": 492,
-     "part": 81
+     "value": 516,
+     "part": 82
     }
    ]
   },
   {
-   "name": "Watched after midnight",
+   "name": "Opened after midnight",
    "total": 2163,
    "cells": [
     {
@@ -6016,6 +6233,276 @@
      "part": 45
     }
    ]
+  },
+  {
+   "name": "Steps, about",
+   "total": 590089,
+   "cells": [
+    {
+     "value": 68736,
+     "part": 81
+    },
+    {
+     "value": 73330,
+     "part": 87
+    },
+    {
+     "value": 71052,
+     "part": 84
+    },
+    {
+     "value": 79702,
+     "part": 94
+    },
+    {
+     "value": 43030,
+     "part": 51
+    },
+    {
+     "value": 20983,
+     "part": 25
+    },
+    {
+     "value": 20263,
+     "part": 24
+    },
+    {
+     "value": 22865,
+     "part": 27
+    },
+    {
+     "value": 48979,
+     "part": 58
+    },
+    {
+     "value": 28446,
+     "part": 34
+    },
+    {
+     "value": 28129,
+     "part": 33
+    },
+    {
+     "value": 84574,
+     "part": 100
+    }
+   ]
+  },
+  {
+   "name": "Walks, runs and rides",
+   "total": 124,
+   "cells": [
+    {
+     "value": 22,
+     "part": 85
+    },
+    {
+     "value": 26,
+     "part": 100
+    },
+    {
+     "value": 21,
+     "part": 81
+    },
+    {
+     "value": 24,
+     "part": 92
+    },
+    {
+     "value": 11,
+     "part": 42
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 1,
+     "part": 4
+    },
+    {
+     "value": 1,
+     "part": 4
+    },
+    {
+     "value": 16,
+     "part": 62
+    },
+    {
+     "value": 2,
+     "part": 8
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 0,
+     "part": 0
+    }
+   ]
+  },
+  {
+   "name": "Google searches",
+   "total": 7927,
+   "cells": [
+    {
+     "value": 316,
+     "part": 31
+    },
+    {
+     "value": 344,
+     "part": 33
+    },
+    {
+     "value": 619,
+     "part": 60
+    },
+    {
+     "value": 574,
+     "part": 55
+    },
+    {
+     "value": 895,
+     "part": 86
+    },
+    {
+     "value": 584,
+     "part": 56
+    },
+    {
+     "value": 936,
+     "part": 90
+    },
+    {
+     "value": 1036,
+     "part": 100
+    },
+    {
+     "value": 750,
+     "part": 72
+    },
+    {
+     "value": 766,
+     "part": 74
+    },
+    {
+     "value": 641,
+     "part": 62
+    },
+    {
+     "value": 466,
+     "part": 45
+    }
+   ]
+  },
+  {
+   "name": "Japanese words I searched",
+   "total": 140,
+   "cells": [
+    {
+     "value": 2,
+     "part": 7
+    },
+    {
+     "value": 0,
+     "part": 0
+    },
+    {
+     "value": 1,
+     "part": 3
+    },
+    {
+     "value": 9,
+     "part": 31
+    },
+    {
+     "value": 3,
+     "part": 10
+    },
+    {
+     "value": 29,
+     "part": 100
+    },
+    {
+     "value": 28,
+     "part": 97
+    },
+    {
+     "value": 17,
+     "part": 59
+    },
+    {
+     "value": 5,
+     "part": 17
+    },
+    {
+     "value": 14,
+     "part": 48
+    },
+    {
+     "value": 7,
+     "part": 24
+    },
+    {
+     "value": 25,
+     "part": 86
+    }
+   ]
+  },
+  {
+   "name": "Videos I liked",
+   "total": 163,
+   "cells": [
+    {
+     "value": 7,
+     "part": 32
+    },
+    {
+     "value": 9,
+     "part": 41
+    },
+    {
+     "value": 12,
+     "part": 55
+    },
+    {
+     "value": 18,
+     "part": 82
+    },
+    {
+     "value": 13,
+     "part": 59
+    },
+    {
+     "value": 17,
+     "part": 77
+    },
+    {
+     "value": 22,
+     "part": 100
+    },
+    {
+     "value": 11,
+     "part": 50
+    },
+    {
+     "value": 8,
+     "part": 36
+    },
+    {
+     "value": 13,
+     "part": 59
+    },
+    {
+     "value": 16,
+     "part": 73
+    },
+    {
+     "value": 17,
+     "part": 77
+    }
+   ]
   }
  ],
  "hours": [
@@ -6143,85 +6630,79 @@
  "artists": [
   {
    "name": "Hitsujibungaku",
-   "count": 669,
+   "count": 664,
    "url": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
    "part": 100
   },
   {
    "name": "Yutaka Yamada",
-   "count": 385,
+   "count": 386,
    "url": "https://www.youtube.com/channel/UCYeij3b2INXsbK9A4piXZ-w",
    "part": 58
   },
   {
    "name": "Lofi and ambient mixes",
-   "count": 347,
+   "count": 351,
    "url": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
-   "part": 52
+   "part": 53
   },
   {
    "name": "Signalis soundtrack",
-   "count": 324,
+   "count": 326,
    "url": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-   "part": 48
+   "part": 49
   },
   {
    "name": "tiny yawn",
-   "count": 219,
+   "count": 221,
    "url": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
    "part": 33
   },
   {
    "name": "NieR soundtrack",
-   "count": 183,
+   "count": 208,
    "url": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
-   "part": 27
+   "part": 31
   },
   {
    "name": "toe",
-   "count": 107,
+   "count": 111,
    "url": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
-   "part": 16
+   "part": 17
   },
   {
    "name": "Primer",
-   "count": 105,
+   "count": 106,
    "url": "https://www.youtube.com/channel/UCNR7f1S3My77MtW_blXiRAQ",
    "part": 16
   },
   {
    "name": "Catherine Moan",
-   "count": 70,
+   "count": 73,
    "url": "https://www.youtube.com/channel/UC4etBQKrgKUz7If8DgT5HEg",
-   "part": 10
+   "part": 11
   },
   {
    "name": "haruka nakamura",
-   "count": 64,
+   "count": 63,
    "url": "https://www.youtube.com/channel/UC19WaC2NQZ7C65SZ58sjtTA",
-   "part": 10
+   "part": 9
   },
   {
    "name": "Daughter",
-   "count": 58,
+   "count": 60,
    "url": "https://www.youtube.com/channel/UCHcgFneOU0qvJZB_Sh8wgFw",
    "part": 9
   },
   {
    "name": "Yume 2kki soundtrack",
-   "count": 53,
+   "count": 54,
    "url": "https://www.youtube.com/channel/UCdY7cc_p2GZi1YxLvZ-F8jA",
    "part": 8
   },
   {
-   "name": "n-buna / Yorushika",
-   "count": 41,
-   "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
-   "part": 6
-  },
-  {
    "name": "Hiroyuki Sawano",
-   "count": 40,
+   "count": 43,
    "url": "https://www.youtube.com/channel/UCbJM_Y06iuUOl3hVPqYcvng",
    "part": 6
   },
@@ -6230,105 +6711,111 @@
    "count": 40,
    "url": "https://www.youtube.com/channel/UCgCTsL9G4uTjzATNY2A0l0Q",
    "part": 6
+  },
+  {
+   "name": "n-buna / Yorushika",
+   "count": 39,
+   "url": "https://www.youtube.com/channel/UCRIgIJQWuBJ0Cv_VlU3USNA",
+   "part": 6
   }
  ],
  "channels": [
   {
-   "name": "Ludwig",
-   "count": 565,
-   "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
-   "part": 100
-  },
-  {
-   "name": "The PrimeTime",
-   "count": 538,
-   "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
-   "part": 95
-  },
-  {
    "name": "Joe Bartolozzi",
    "count": 412,
    "url": "https://www.youtube.com/channel/UCGRryxFxjXbVAtBPE9EbyMg",
-   "part": 73
+   "part": 100
   },
   {
-   "name": "The Fisher-Zhangs in China",
-   "count": 262,
-   "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
-   "part": 46
+   "name": "Ludwig",
+   "count": 395,
+   "url": "https://www.youtube.com/channel/UCrPseYLGpNygVi34QpGNqpA",
+   "part": 96
   },
   {
-   "name": "ScoopCast",
-   "count": 240,
-   "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
-   "part": 42
+   "name": "The PrimeTime",
+   "count": 284,
+   "url": "https://www.youtube.com/channel/UCUyeluBRhGPCW4rPe_UvBZQ",
+   "part": 69
   },
   {
    "name": "Asmongold TV",
    "count": 235,
    "url": "https://www.youtube.com/channel/UCQeRaTukNYft1_6AZPACnog",
-   "part": 42
+   "part": 57
+  },
+  {
+   "name": "ScoopCast",
+   "count": 232,
+   "url": "https://www.youtube.com/channel/UCgi-ChJ65n4TLMVAE5Izi_Q",
+   "part": 56
   },
   {
    "name": "Ludwin",
-   "count": 221,
+   "count": 217,
    "url": "https://www.youtube.com/channel/UCz6XquIbM5OcfK7r3hQQCXA",
-   "part": 39
+   "part": 53
   },
   {
    "name": "Theo - t3․gg",
-   "count": 199,
+   "count": 192,
    "url": "https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA",
-   "part": 35
-  },
-  {
-   "name": "Big A",
-   "count": 188,
-   "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
-   "part": 33
-  },
-  {
-   "name": "The Rest Is Science",
-   "count": 184,
-   "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
-   "part": 33
-  },
-  {
-   "name": "Tanuki",
-   "count": 181,
-   "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
-   "part": 32
+   "part": 47
   },
   {
    "name": "ConnorClips",
    "count": 179,
    "url": "https://www.youtube.com/channel/UCUc69bOG6m-ujSkI8KWSQoA",
-   "part": 32
+   "part": 43
   },
   {
-   "name": "Tokyo Sims",
-   "count": 165,
-   "url": "https://www.youtube.com/channel/UC1OladBAODagynp3m5gYRLw",
-   "part": 29
+   "name": "The Fisher-Zhangs in China",
+   "count": 175,
+   "url": "https://www.youtube.com/channel/UCSuelocmXItJsXvdgH_Xcsw",
+   "part": 42
   },
   {
-   "name": "Joey Bizinger",
-   "count": 121,
-   "url": "https://www.youtube.com/channel/UCxgJZxXviSbPbEMrsO6DpuQ",
-   "part": 21
+   "name": "Big A",
+   "count": 163,
+   "url": "https://www.youtube.com/channel/UCdBXOyqr8cDshsp7kcKDAkg",
+   "part": 40
   },
   {
-   "name": "HealthyGamerGG",
-   "count": 117,
-   "url": "https://www.youtube.com/channel/UClHVl2N3jPEbkNJVx-ItQIQ",
-   "part": 21
+   "name": "The Rest Is Science",
+   "count": 162,
+   "url": "https://www.youtube.com/channel/UCThg2IH7bNbIQF0hmXA9ECw",
+   "part": 39
+  },
+  {
+   "name": "Men of culture",
+   "count": 103,
+   "url": "https://www.youtube.com/channel/UC9CROGyC9hgIB1mnBuMpeoQ",
+   "part": 25
+  },
+  {
+   "name": "Squeex Daily",
+   "count": 102,
+   "url": "https://www.youtube.com/channel/UCwQpaGXSUfF7dRVyH1VdBkQ",
+   "part": 25
+  },
+  {
+   "name": "Tanuki",
+   "count": 101,
+   "url": "https://www.youtube.com/channel/UCVb7msdZ14xfur-M19nOOqg",
+   "part": 25
+  },
+  {
+   "name": "Lemonade Stand",
+   "count": 92,
+   "url": "https://www.youtube.com/channel/UCwVevVbti5Uuxj6Mkl5NHRA",
+   "part": 22
   }
  ],
  "songs": [
   {
    "name": "Goodbye",
    "by": "toe",
-   "count": 48,
+   "count": 47,
    "url": "https://www.youtube.com/watch?v=e1pZIfretEs",
    "home": "https://www.youtube.com/channel/UCWGlYBYNAJPKQJrG1pobxDw",
    "part": 100
@@ -6339,7 +6826,7 @@
    "count": 46,
    "url": "https://www.youtube.com/watch?v=xvF7ewTTKEY",
    "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-   "part": 96
+   "part": 98
   },
   {
    "name": "3000 Cycles",
@@ -6347,7 +6834,7 @@
    "count": 40,
    "url": "https://www.youtube.com/watch?v=OWAFmJiJhn8",
    "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-   "part": 83
+   "part": 85
   },
   {
    "name": "Train Ride",
@@ -6355,23 +6842,23 @@
    "count": 38,
    "url": "https://www.youtube.com/watch?v=q4nkcqObktk",
    "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-   "part": 79
+   "part": 81
   },
   {
    "name": "Fortress of Lies",
    "by": "NieR: Automata",
-   "count": 27,
+   "count": 28,
    "url": "https://www.youtube.com/watch?v=xKrNDV4yG6Q",
    "home": "https://www.youtube.com/channel/UCMx60HYcw1ieiPlZZagfqXQ",
-   "part": 56
+   "part": 60
   },
   {
    "name": "Die Toteninsel",
    "by": "Signalis",
-   "count": 26,
+   "count": 27,
    "url": "https://www.youtube.com/watch?v=zLQ6Qv393mw",
    "home": "https://www.youtube.com/channel/UCtSpefKHCP0bdDCAbV3X3nQ",
-   "part": 54
+   "part": 57
   },
   {
    "name": "Plastic Love",
@@ -6379,7 +6866,7 @@
    "count": 24,
    "url": "https://www.youtube.com/watch?v=WpQCCB0Lpik",
    "home": "https://www.youtube.com/channel/UCFCHKsT1ZY2aLUAbWW1lJGA",
-   "part": 50
+   "part": 51
   },
   {
    "name": "花筏",
@@ -6387,7 +6874,15 @@
    "count": 21,
    "url": "https://www.youtube.com/watch?v=hH7VWQRbyxo",
    "home": "https://www.youtube.com/channel/UCpMdV1dc2EazEf-TEvxxb1A",
-   "part": 44
+   "part": 45
+  },
+  {
+   "name": "青い、濃い、橙色の日",
+   "by": "MASS OF THE FERMENTING DREGS",
+   "count": 21,
+   "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
+   "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
+   "part": 45
   },
   {
    "name": "ルート225",
@@ -6395,7 +6890,7 @@
    "count": 20,
    "url": "https://www.youtube.com/watch?v=5HQoswdE6iU",
    "home": "https://www.youtube.com/channel/UC5FNz6ermSBVrz7k8ozeVSQ",
-   "part": 42
+   "part": 43
   },
   {
    "name": "Step",
@@ -6403,7 +6898,7 @@
    "count": 20,
    "url": "https://www.youtube.com/watch?v=Vo5RnZszs_g",
    "home": "https://www.youtube.com/channel/UCm0qsuAG6RN2FYKZ_r1nPyg",
-   "part": 42
+   "part": 43
   },
   {
    "name": "YOUTH",
@@ -6436,14 +6931,52 @@
    "url": "https://www.youtube.com/watch?v=X4VbdwhkE10",
    "home": "https://www.youtube.com/channel/UCReBxgLlq_Bim6hRmKn-gxA",
    "part": 38
+  }
+ ],
+ "made": [
+  {
+   "month": "Mar",
+   "text": "A bootloader, the first code a computer runs."
   },
   {
-   "name": "青い、濃い、橙色の日",
-   "by": "MASS OF THE FERMENTING DREGS",
-   "count": 18,
-   "url": "https://www.youtube.com/watch?v=JK_hBk2f01k",
-   "home": "https://www.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw",
-   "part": 38
+   "month": "Apr",
+   "text": "A small operating system, to learn how one works."
+  },
+  {
+   "month": "Jun",
+   "text": "A backend service for subscriptions."
+  },
+  {
+   "month": "Aug",
+   "text": "A portfolio site. I rebuilt it in December."
+  },
+  {
+   "month": "Oct",
+   "text": "A generator for ambient music."
+  },
+  {
+   "month": "Oct",
+   "text": "An Android app for reading Japanese."
+  },
+  {
+   "month": "Nov",
+   "text": "A tool that runs Android apps on a computer, for testing."
+  },
+  {
+   "month": "Nov",
+   "text": "A terminal tool to switch between AI accounts."
+  },
+  {
+   "month": "Nov",
+   "text": "A tool that turns voice logs into videos."
+  },
+  {
+   "month": "Dec",
+   "text": "A tool that splits a song into its instruments."
+  },
+  {
+   "month": "Dec",
+   "text": "A new design for this site."
   }
  ]
 }
