@@ -2,6 +2,7 @@
   The music of the page. YouTube plays it, so the site holds no copy. It starts by itself, unless the visitor turned it off before.
   A browser can refuse sound before the visitor does something. Then the first click, tap or key on the page starts it.
   While the music is on, a link changes only the text of the page. The player stays, so the browser does not block the next song.
+  A link to a YouTube video plays it here, in a larger player. The song of the page comes back when the visitor closes it.
   A post can choose its own song with `ost: "https://www.youtube.com/watch?v=..."` at the top.
   All other pages play The Sound of the End (Quiet) from NieR:Automata, but the home page plays Thank You by Dido in the neon city.
 {%- endcomment -%}
@@ -24,13 +25,16 @@
     let asked = false; // The player loads only once
     let wanted = false; // The visitor wants music
     let heard = false; // The music plays now
+    let picked = false; // The visitor chose a video from a link
+    let before = false; // The music was on when the visitor chose it
     let level = 0;
     let timer;
 
     const show = () => {
       button.setAttribute('aria-pressed', heard);
-      button.textContent = heard ? 'Sound on' : wanted ? 'Tap for sound' : 'Sound off';
-      link.hidden = cover.hidden = !wanted;
+      box.classList.toggle('picked', picked);
+      button.textContent = picked ? 'Close' : heard ? 'Sound on' : wanted ? 'Tap for sound' : 'Sound off';
+      link.hidden = cover.hidden = !wanted && !picked;
     };
     // YouTube knows the name of the song
     const name = () => {
@@ -85,7 +89,7 @@
         const made = new YT.Player(cover.firstElementChild, {
           host: 'https://www.youtube-nocookie.com',
           width: 200, height: 200, videoId: video,
-          playerVars: { controls: 0, playsinline: 1, rel: 0, start: Math.floor(lastSecond()) },
+          playerVars: { controls: 1, playsinline: 1, rel: 0, start: Math.floor(lastSecond()) },
           events: {
             onReady: () => {
               player = made;
@@ -95,7 +99,8 @@
             onStateChange: ({ data }) => {
               if (data === YT.PlayerState.PLAYING && !heard && loaded === video) { wanted = true; fadeIn(); }
               if (data === YT.PlayerState.PAUSED && heard) paused();
-              if (data === YT.PlayerState.ENDED && wanted) { player.seekTo(0); player.playVideo(); }
+              if (data === YT.PlayerState.ENDED && picked) close();
+              else if (data === YT.PlayerState.ENDED && wanted) { player.seekTo(0); player.playVideo(); }
             },
           },
         });
@@ -121,7 +126,32 @@
       player.pauseVideo();
     };
 
+    const pageSong = () => {
+      const { video: own, neon } = box.dataset;
+      return neon && document.body.classList.contains('neon') ? neon : own;
+    };
+    const change = async (next) => {
+      video = next;
+      name();
+      show();
+      if (heard) await fade(0, 400);
+      heard = false;
+      turnOn();
+    };
+    const pick = (next) => {
+      if (!picked) before = wanted;
+      picked = true;
+      change(next);
+    };
+    const close = async () => {
+      picked = false;
+      if (before) { change(pageSong()); return; }
+      await turnOff();
+      if (!picked) video = pageSong();
+    };
+
     button.addEventListener('click', () => {
+      if (picked) { close(); return; }
       const on = !heard;
       if (on) turnOn(); else turnOff();
       try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch { /* The choice lasts for this page */ }
@@ -133,9 +163,8 @@
 
     // The neon city has its own song on the home page. The place and the page can change at any time, and the song follows.
     const tune = async () => {
-      const { video: own, neon } = box.dataset;
-      const next = neon && document.body.classList.contains('neon') ? neon : own;
-      if (next === video) return;
+      const next = pageSong();
+      if (picked || next === video) return;
       video = next;
       if (!wanted) return;
       name();
@@ -188,7 +217,14 @@
     };
     document.addEventListener('click', (event) => {
       const to = event.target.closest('a[href]');
-      if (!wanted || !to || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      if (!to || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const [, chosen] = to.href.match(/(?:youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/)([\w-]{11})/) ?? [];
+      if (chosen && !box.contains(to)) {
+        event.preventDefault();
+        pick(chosen);
+        return;
+      }
+      if (!wanted) return;
       if (to.target || to.origin !== location.origin || (to.hash && to.pathname === location.pathname)) return;
       event.preventDefault();
       open(to.href);

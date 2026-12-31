@@ -8,6 +8,7 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   body:has(.deck) { overflow: hidden; }
   body:has(.deck) :is(.site-header, .site-footer) { display: none; }
   body:has(.deck) .sound { top: 1rem; bottom: auto; }
+  body:has(.deck) .sound.picked .sound-cover { top: 100%; bottom: auto; }
   .deck { position: fixed; inset: 0; z-index: 1; overflow: hidden; container-type: size; touch-action: pan-y; background: #170804; }
   .deck .blue { --ground: #0a1730; --ink: #e3edfb; --quiet: #a9c0e2; --accent: #7db4ff; --line: #2c4a78; --title: #eef5ff; }
 
