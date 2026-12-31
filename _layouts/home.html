@@ -20,6 +20,24 @@ layout: base
   </a>
 </section>
 
+<section class="list" id="recaps" aria-labelledby="recaps-title">
+  <h2 id="recaps-title">Recaps</h2>
+  <ol>
+    <li>
+      <a href="{{ '/2026/' | relative_url }}">
+        <span class="serial">2026</span>
+        <span class="title">The year, month by month</span>
+      </a>
+    </li>
+    <li>
+      <a href="{{ '/2026/year/' | relative_url }}">
+        <span class="serial">2026</span>
+        <span class="title">The year in nine slides</span>
+      </a>
+    </li>
+  </ol>
+</section>
+
 <section class="list" id="memories" aria-labelledby="memories-title">
   <h2 id="memories-title">Memories</h2>
   <ol>
@@ -33,6 +51,5 @@ layout: base
     </li>
     {% endfor %}
   </ol>
-  <p class="to-records"><a href="{{ '/2026/' | relative_url }}">Look back at 2026</a> Every month, from grey to blue.</p>
   <p class="to-records"><a href="{{ '/archive/' | relative_url }}">Open the records</a> {{ logs.size }} daily logs, from {{ logs.last.date | date: "%B %Y" }} to now.</p>
 </section>

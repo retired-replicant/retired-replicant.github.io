@@ -37,6 +37,7 @@
   <header class="site-header">
     <a class="site-name"{% if page.url == '/' %} hidden{% endif %} href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav aria-label="Site">
+      <a href="{{ '/#recaps' | relative_url }}">Recaps</a>
       <a href="{{ '/#memories' | relative_url }}">Memories</a>
       <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Records</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
