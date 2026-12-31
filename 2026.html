@@ -27,18 +27,16 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .facts { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3.5rem, 7vw, 6rem) clamp(2rem, 4vw, 4rem); max-width: 96rem; padding: clamp(3.5rem, 8vw, 7rem) var(--gutter); }
   .facts > * { grid-column: span 4; }
   .facts > .wide { grid-column: 1 / -1; } .facts > .half { grid-column: span 6; }
-  .facts > .days { grid-column: span 5; } .facts > .events { grid-column: span 7; }
   .facts h3 { margin-bottom: 1.25rem; font-size: 1.75rem; font-weight: 300; }
   .note { margin-top: 1rem !important; font-size: 1rem; line-height: 1.5; color: var(--quiet); }
 
   .calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; font: 400 1.0625rem/1 var(--display); font-variant-numeric: tabular-nums; }
   .calendar .letter { padding-bottom: .25rem; color: var(--quiet); }
-  .day { --level: 0%; position: relative; aspect-ratio: 1; padding: .5rem; background: color-mix(in srgb, var(--accent) var(--level), color-mix(in srgb, var(--ink) 7%, var(--ground))); }
+  .day { --level: 0%; aspect-ratio: 1; padding: .5rem; background: color-mix(in srgb, var(--accent) var(--level), color-mix(in srgb, var(--ink) 7%, var(--ground))); }
   .day.l1 { --level: 13%; } .day.l2 { --level: 26%; } .day.l3 { --level: 40%; } .day.l4 { --level: 56%; }
-  .day::after { content: ''; position: absolute; left: 0; bottom: 0; width: var(--watched); height: 3px; background: var(--ink); }
-  .day.wrote::before { content: ''; position: absolute; right: .5rem; top: .5rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--ink); }
 
-  .events li { display: grid; grid-template-columns: 3.5rem 1fr; align-items: baseline; padding: .5rem 0; font-size: 1.1875rem; line-height: 1.5; }
+  .events ol { columns: 2; column-gap: clamp(2rem, 4vw, 4rem); }
+  .events li { break-inside: avoid; display: grid; grid-template-columns: 3.5rem 1fr; align-items: baseline; padding: .5rem 0; font-size: 1.1875rem; line-height: 1.5; }
   .events b { font: 300 1.75rem/1 var(--display); color: var(--accent); font-variant-numeric: tabular-nums; }
 
   .numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 2.25rem 2rem; }
@@ -76,7 +74,9 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
   .jump a[aria-current] { background: var(--accent); color: var(--ground); }
 
   @media (max-width: 62rem) {
-    .facts > :is(*, .days, .events, .half) { grid-column: 1 / -1; }
+    .facts > :is(*, .half) { grid-column: 1 / -1; }
+    .events ol { columns: 1; }
+    .calendar { max-width: 28rem; }
   }
   @media (max-width: 40rem) {
     .jump { bottom: 4rem; margin-right: 1rem; }
@@ -95,22 +95,39 @@ ost: "https://www.youtube.com/watch?v=Ki7g_P6TxKU"
       <p>{{ month.headline }}</p>
     </div>
     <div class="facts">
-      <div class="days">
-        <h3>The days</h3>
-        <div class="calendar">
-          {% for letter in letters %}<span class="letter" aria-hidden="true">{{ letter }}</span>{% endfor %}
-          {% for day in month.days %}
-          <div class="day l{{ day.learned }}{% if day.wrote %} wrote{% endif %}" style="--watched: {{ day.watched }}%{% if forloop.first %}; grid-column: {{ month.start }}{% endif %}" title="{{ day.videos }} videos and songs">{{ day.n }}</div>
-          {% endfor %}
-        </div>
-        <p class="note">Colour: progress in Japanese. Dot: I wrote. Line: how much I watched and heard.</p>
-      </div>
-      <div class="events">
+      <div class="events wide">
         <h3>What happened</h3>
         <ol>
           {% for event in month.events %}<li><b>{{ event.day }}</b><span>{{ event.text }}</span></li>
           {% endfor %}
         </ol>
+      </div>
+      <div>
+        <h3>Days of Japanese</h3>
+        <div class="calendar">
+          {% for letter in letters %}<span class="letter" aria-hidden="true">{{ letter }}</span>{% endfor %}
+          {% for day in month.days %}<span class="day l{{ day.learned }}"{% if forloop.first %} style="grid-column: {{ month.start }}"{% endif %}>{{ day.n }}</span>
+          {% endfor %}
+        </div>
+        <p class="note">I made progress on {{ month.stats.japanese }} of {{ month.days.size }} days. A stronger colour is more progress.</p>
+      </div>
+      <div>
+        <h3>Days I wrote</h3>
+        <div class="calendar">
+          {% for letter in letters %}<span class="letter" aria-hidden="true">{{ letter }}</span>{% endfor %}
+          {% for day in month.days %}<span class="day l{% if day.wrote %}4{% else %}0{% endif %}"{% if forloop.first %} style="grid-column: {{ month.start }}"{% endif %}>{{ day.n }}</span>
+          {% endfor %}
+        </div>
+        <p class="note">{% if month.written == 0 %}I did not write.{% elsif month.written == 1 %}I wrote on one day.{% else %}I wrote on {{ month.written }} of {{ month.days.size }} days.{% endif %}</p>
+      </div>
+      <div>
+        <h3>Days of videos and songs</h3>
+        <div class="calendar">
+          {% for letter in letters %}<span class="letter" aria-hidden="true">{{ letter }}</span>{% endfor %}
+          {% for day in month.days %}<span class="day l{{ day.played }}"{% if forloop.first %} style="grid-column: {{ month.start }}"{% endif %}>{{ day.n }}</span>
+          {% endfor %}
+        </div>
+        <p class="note">The most was {{ month.busiest.videos }}, on the {{ month.busiest.day }}{% case month.busiest.day %}{% when 1, 21, 31 %}st{% when 2, 22 %}nd{% when 3, 23 %}rd{% else %}th{% endcase %}. A stronger colour is more.</p>
       </div>
       <dl class="numbers wide">
         {% assign s = month.stats %}

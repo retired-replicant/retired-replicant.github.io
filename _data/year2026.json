@@ -12,219 +12,219 @@
     {
      "n": 1,
      "learned": 1,
-     "watched": 71,
      "videos": 205,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 2,
      "learned": 0,
-     "watched": 25,
      "videos": 73,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 3,
      "learned": 2,
-     "watched": 29,
      "videos": 83,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 65,
      "videos": 187,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 56,
      "videos": 162,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 6,
      "learned": 1,
-     "watched": 28,
      "videos": 80,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 7,
      "learned": 2,
-     "watched": 45,
      "videos": 130,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 8,
      "learned": 1,
-     "watched": 1,
      "videos": 2,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 9,
      "learned": 0,
-     "watched": 2,
      "videos": 7,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 10,
      "learned": 3,
-     "watched": 52,
      "videos": 149,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 11,
      "learned": 2,
-     "watched": 65,
      "videos": 188,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 12,
      "learned": 2,
-     "watched": 98,
      "videos": 284,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 13,
      "learned": 2,
-     "watched": 68,
      "videos": 197,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 14,
      "learned": 2,
-     "watched": 68,
      "videos": 196,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 15,
      "learned": 2,
-     "watched": 53,
      "videos": 153,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 16,
      "learned": 2,
-     "watched": 63,
      "videos": 182,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 17,
      "learned": 2,
-     "watched": 51,
      "videos": 146,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 18,
      "learned": 4,
-     "watched": 43,
      "videos": 123,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 19,
      "learned": 0,
-     "watched": 27,
      "videos": 78,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 3,
-     "watched": 1,
      "videos": 2,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 21,
      "learned": 2,
-     "watched": 48,
      "videos": 138,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 22,
      "learned": 2,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 23,
      "learned": 3,
-     "watched": 8,
      "videos": 24,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 24,
      "learned": 1,
-     "watched": 98,
      "videos": 284,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 25,
      "learned": 2,
-     "watched": 55,
      "videos": 159,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 26,
      "learned": 3,
-     "watched": 80,
      "videos": 232,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 27,
      "learned": 2,
-     "watched": 22,
      "videos": 63,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 3,
-     "watched": 33,
      "videos": 95,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 29,
      "learned": 0,
-     "watched": 28,
      "videos": 81,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 30,
      "learned": 2,
-     "watched": 51,
      "videos": 148,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 31,
      "learned": 0,
-     "watched": 56,
      "videos": 161,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     }
    ],
    "events": [
@@ -349,7 +349,12 @@
      "part": 65
     }
    ],
-   "kanji": "拾波神追共秒育昔良戦流待意彼島消倍息根動商疲階寒族員深童都章暑第庭湯歯温登植着期悪港祭泉短僕合野勉旅球俺暗整様問想橋士標緑詩練銀館題鏡然選賞皆殺疑料"
+   "kanji": "拾波神追共秒育昔良戦流待意彼島消倍息根動商疲階寒族員深童都章暑第庭湯歯温登植着期悪港祭泉短僕合野勉旅球俺暗整様問想橋士標緑詩練銀館題鏡然選賞皆殺疑料",
+   "busiest": {
+    "day": 12,
+    "videos": 284
+   },
+   "written": 1
   },
   {
    "id": "february",
@@ -363,198 +368,198 @@
     {
      "n": 1,
      "learned": 3,
-     "watched": 94,
      "videos": 271,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 2,
      "learned": 1,
-     "watched": 46,
      "videos": 134,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 3,
      "learned": 4,
-     "watched": 54,
      "videos": 157,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 52,
      "videos": 150,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 46,
      "videos": 134,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 6,
      "learned": 2,
-     "watched": 65,
      "videos": 188,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 7,
      "learned": 2,
-     "watched": 100,
      "videos": 289,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 8,
      "learned": 0,
-     "watched": 66,
      "videos": 191,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 9,
      "learned": 2,
-     "watched": 62,
      "videos": 179,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 10,
      "learned": 4,
-     "watched": 61,
      "videos": 177,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 11,
      "learned": 3,
-     "watched": 28,
      "videos": 81,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 12,
      "learned": 1,
-     "watched": 71,
      "videos": 204,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 13,
      "learned": 0,
-     "watched": 18,
      "videos": 53,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 14,
      "learned": 1,
-     "watched": 51,
      "videos": 148,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 15,
      "learned": 3,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 16,
      "learned": 1,
-     "watched": 40,
      "videos": 115,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 17,
      "learned": 3,
-     "watched": 2,
      "videos": 5,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 18,
      "learned": 2,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 1,
-     "watched": 6,
      "videos": 17,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 20,
      "learned": 0,
-     "watched": 6,
      "videos": 16,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 21,
      "learned": 2,
-     "watched": 23,
      "videos": 66,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 22,
      "learned": 2,
-     "watched": 23,
      "videos": 67,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 0,
-     "watched": 31,
      "videos": 89,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 3,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 3,
-     "watched": 39,
      "videos": 113,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 26,
      "learned": 2,
-     "watched": 40,
      "videos": 115,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 27,
      "learned": 2,
-     "watched": 58,
      "videos": 169,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 28,
      "learned": 0,
-     "watched": 28,
      "videos": 81,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     }
    ],
    "events": [
@@ -683,7 +688,12 @@
      "part": 58
     }
    ],
-   "kanji": "熱輪感缶駅器億養謝課情宿協卒参苺例束望周希念季折固芸完基願性格能頑妥狼約的骨残囲雰松井閉材寺春晴昼岩秋式匹信列舐"
+   "kanji": "熱輪感缶駅器億養謝課情宿協卒参苺例束望周希念季折固芸完基願性格能頑妥狼約的骨残囲雰松井閉材寺春晴昼岩秋式匹信列舐",
+   "busiest": {
+    "day": 7,
+    "videos": 289
+   },
+   "written": 0
   },
   {
    "id": "march",
@@ -697,219 +707,219 @@
     {
      "n": 1,
      "learned": 1,
-     "watched": 34,
      "videos": 98,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 2,
      "learned": 4,
-     "watched": 40,
      "videos": 115,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 3,
      "learned": 2,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 4,
      "learned": 4,
-     "watched": 16,
      "videos": 47,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 87,
      "videos": 251,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 6,
      "learned": 2,
-     "watched": 27,
      "videos": 78,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 7,
      "learned": 2,
-     "watched": 26,
      "videos": 74,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 8,
      "learned": 4,
-     "watched": 27,
      "videos": 77,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 9,
      "learned": 0,
-     "watched": 32,
      "videos": 93,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 10,
      "learned": 2,
-     "watched": 29,
      "videos": 84,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 11,
      "learned": 4,
-     "watched": 11,
      "videos": 33,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 12,
      "learned": 3,
-     "watched": 21,
      "videos": 62,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 13,
      "learned": 3,
-     "watched": 17,
      "videos": 48,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 14,
      "learned": 2,
-     "watched": 33,
      "videos": 95,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 15,
      "learned": 0,
-     "watched": 12,
      "videos": 34,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 16,
      "learned": 3,
-     "watched": 18,
      "videos": 53,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 17,
      "learned": 2,
-     "watched": 19,
      "videos": 56,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 18,
      "learned": 0,
-     "watched": 18,
      "videos": 52,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 19,
      "learned": 4,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 2,
-     "watched": 33,
      "videos": 95,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 21,
      "learned": 1,
-     "watched": 14,
      "videos": 41,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 22,
      "learned": 3,
-     "watched": 32,
      "videos": 92,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 0,
-     "watched": 25,
      "videos": 73,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 4,
-     "watched": 21,
      "videos": 60,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 2,
-     "watched": 34,
      "videos": 99,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 26,
      "learned": 0,
-     "watched": 38,
      "videos": 111,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 27,
      "learned": 3,
-     "watched": 32,
      "videos": 92,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 0,
-     "watched": 11,
      "videos": 33,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 29,
      "learned": 4,
-     "watched": 39,
      "videos": 113,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 30,
      "learned": 2,
-     "watched": 2,
      "videos": 7,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 31,
      "learned": 2,
-     "watched": 30,
      "videos": 88,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     }
    ],
    "events": [
@@ -1042,7 +1052,12 @@
      "part": 45
     }
    ],
-   "kanji": "計夫術泣単昨変司坂英区技帰毒晩飯払浅猫陽仏紀軍勇法丈福幸曜品書門真係治箱守急典険専笑関荷危存辞弁政証留阪企冒冗面浴府園遠鼻側原識塩堂兵渉底梅常敗細恋愛因干果席喜署覚詳是薬官悲無幻非"
+   "kanji": "計夫術泣単昨変司坂英区技帰毒晩飯払浅猫陽仏紀軍勇法丈福幸曜品書門真係治箱守急典険専笑関荷危存辞弁政証留阪企冒冗面浴府園遠鼻側原識塩堂兵渉底梅常敗細恋愛因干果席喜署覚詳是薬官悲無幻非",
+   "busiest": {
+    "day": 5,
+    "videos": 251
+   },
+   "written": 8
   },
   {
    "id": "april",
@@ -1056,212 +1071,212 @@
     {
      "n": 1,
      "learned": 3,
-     "watched": 37,
      "videos": 106,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 2,
      "learned": 2,
-     "watched": 38,
      "videos": 111,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 3,
      "learned": 2,
-     "watched": 28,
      "videos": 82,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 4,
      "learned": 4,
-     "watched": 20,
      "videos": 58,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 5,
      "learned": 3,
-     "watched": 26,
      "videos": 74,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 6,
      "learned": 3,
-     "watched": 27,
      "videos": 77,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 7,
      "learned": 1,
-     "watched": 32,
      "videos": 93,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 8,
      "learned": 1,
-     "watched": 42,
      "videos": 122,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 9,
      "learned": 4,
-     "watched": 23,
      "videos": 67,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 10,
      "learned": 4,
-     "watched": 40,
      "videos": 115,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 11,
      "learned": 2,
-     "watched": 31,
      "videos": 89,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 12,
      "learned": 3,
-     "watched": 44,
      "videos": 126,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 13,
      "learned": 0,
-     "watched": 42,
      "videos": 121,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 14,
      "learned": 4,
-     "watched": 29,
      "videos": 83,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 15,
      "learned": 3,
-     "watched": 25,
      "videos": 73,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 3,
-     "watched": 21,
      "videos": 60,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 17,
      "learned": 1,
-     "watched": 19,
      "videos": 56,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 18,
      "learned": 2,
-     "watched": 16,
      "videos": 47,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 2,
-     "watched": 15,
      "videos": 43,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 20,
      "learned": 3,
-     "watched": 4,
      "videos": 12,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 21,
      "learned": 1,
-     "watched": 21,
      "videos": 60,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 22,
      "learned": 1,
-     "watched": 21,
      "videos": 62,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 3,
-     "watched": 25,
      "videos": 71,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 1,
-     "watched": 27,
      "videos": 77,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 1,
-     "watched": 28,
      "videos": 82,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 26,
      "learned": 4,
-     "watched": 11,
      "videos": 33,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 27,
      "learned": 2,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 2,
-     "watched": 26,
      "videos": 75,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 29,
      "learned": 4,
-     "watched": 22,
      "videos": 63,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 30,
      "learned": 1,
-     "watched": 27,
      "videos": 77,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     }
    ],
    "events": [
@@ -1402,7 +1417,12 @@
      "part": 49
     }
    ],
-   "kanji": "結警察説劇忘繋汽可禅種告枚等達喫弓苛禁訓座類煙句飴叩喉報借焼脳胸洗許僧静芋加冊昆忙布節宇財歴易減順容舌団得改絡暴連善埋徒閥続史混乱詞履若宙笛"
+   "kanji": "結警察説劇忘繋汽可禅種告枚等達喫弓苛禁訓座類煙句飴叩喉報借焼脳胸洗許僧静芋加冊昆忙布節宇財歴易減順容舌団得改絡暴連善埋徒閥続史混乱詞履若宙笛",
+   "busiest": {
+    "day": 12,
+    "videos": 126
+   },
+   "written": 17
   },
   {
    "id": "may",
@@ -1416,219 +1436,219 @@
     {
      "n": 1,
      "learned": 2,
-     "watched": 17,
      "videos": 48,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 2,
      "learned": 0,
-     "watched": 54,
      "videos": 157,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 3,
      "learned": 4,
-     "watched": 27,
      "videos": 77,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 18,
      "videos": 52,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 5,
      "learned": 3,
-     "watched": 18,
      "videos": 51,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 6,
      "learned": 0,
-     "watched": 42,
      "videos": 121,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 7,
      "learned": 2,
-     "watched": 19,
      "videos": 56,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 8,
      "learned": 2,
-     "watched": 19,
      "videos": 56,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 9,
      "learned": 2,
-     "watched": 10,
      "videos": 28,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 10,
      "learned": 2,
-     "watched": 25,
      "videos": 73,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 11,
      "learned": 3,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 12,
      "learned": 2,
-     "watched": 24,
      "videos": 68,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 13,
      "learned": 3,
-     "watched": 9,
      "videos": 25,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 14,
      "learned": 0,
-     "watched": 21,
      "videos": 60,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 15,
      "learned": 4,
-     "watched": 49,
      "videos": 142,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 16,
      "learned": 2,
-     "watched": 18,
      "videos": 51,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 17,
      "learned": 2,
-     "watched": 15,
      "videos": 44,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 18,
      "learned": 2,
-     "watched": 17,
      "videos": 49,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 3,
-     "watched": 32,
      "videos": 92,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 1,
-     "watched": 24,
      "videos": 70,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 21,
      "learned": 3,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 22,
      "learned": 2,
-     "watched": 23,
      "videos": 67,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 2,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 24,
      "learned": 3,
-     "watched": 26,
      "videos": 75,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 1,
-     "watched": 15,
      "videos": 42,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 26,
      "learned": 4,
-     "watched": 99,
      "videos": 285,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 27,
      "learned": 2,
-     "watched": 27,
      "videos": 77,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 1,
-     "watched": 25,
      "videos": 73,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 29,
      "learned": 4,
-     "watched": 35,
      "videos": 102,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 30,
      "learned": 3,
-     "watched": 14,
      "videos": 41,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 31,
      "learned": 3,
-     "watched": 29,
      "videos": 83,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     }
    ],
    "events": [
@@ -1749,7 +1769,12 @@
      "part": 28
     }
    ],
-   "kanji": "機難困害余個圧裕確在刺産論尾被尻械夢臭妻厚震防罪飛経嫌犯倒率災議貰餌査件権委制叶派挙総設祈任素批断省岡義際建増検済税敵責条羨務資判認価勢過脱誕置領罰降示各坊応藤観値吸策姿副提諦域更袖賀営案"
+   "kanji": "機難困害余個圧裕確在刺産論尾被尻械夢臭妻厚震防罪飛経嫌犯倒率災議貰餌査件権委制叶派挙総設祈任素批断省岡義際建増検済税敵責条羨務資判認価勢過脱誕置領罰降示各坊応藤観値吸策姿副提諦域更袖賀営案",
+   "busiest": {
+    "day": 26,
+    "videos": 285
+   },
+   "written": 1
   },
   {
    "id": "june",
@@ -1763,212 +1788,212 @@
     {
      "n": 1,
      "learned": 2,
-     "watched": 19,
      "videos": 54,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 2,
      "learned": 3,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 3,
      "learned": 3,
-     "watched": 22,
      "videos": 65,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 33,
      "videos": 94,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 23,
      "videos": 66,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 6,
      "learned": 3,
-     "watched": 16,
      "videos": 47,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 7,
      "learned": 1,
-     "watched": 20,
      "videos": 57,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 8,
      "learned": 2,
-     "watched": 22,
      "videos": 64,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 9,
      "learned": 4,
-     "watched": 23,
      "videos": 67,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 10,
      "learned": 2,
-     "watched": 33,
      "videos": 95,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 11,
      "learned": 1,
-     "watched": 19,
      "videos": 56,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 12,
      "learned": 4,
-     "watched": 18,
      "videos": 51,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 13,
      "learned": 2,
-     "watched": 23,
      "videos": 66,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 14,
      "learned": 2,
-     "watched": 35,
      "videos": 100,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 15,
      "learned": 2,
-     "watched": 30,
      "videos": 86,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 2,
-     "watched": 17,
      "videos": 48,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 17,
      "learned": 1,
-     "watched": 25,
      "videos": 71,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 18,
      "learned": 3,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 4,
-     "watched": 22,
      "videos": 65,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 3,
-     "watched": 39,
      "videos": 114,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 21,
      "learned": 2,
-     "watched": 30,
      "videos": 87,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 22,
      "learned": 1,
-     "watched": 24,
      "videos": 68,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 0,
-     "watched": 27,
      "videos": 78,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 4,
-     "watched": 20,
      "videos": 57,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 4,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 26,
      "learned": 2,
-     "watched": 18,
      "videos": 52,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 27,
      "learned": 2,
-     "watched": 27,
      "videos": 77,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 1,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 29,
      "learned": 3,
-     "watched": 26,
      "videos": 76,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 30,
      "learned": 3,
-     "watched": 23,
      "videos": 66,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     }
    ],
    "events": [
@@ -2089,7 +2114,12 @@
      "part": 56
     }
    ],
-   "kanji": "費援寝統宮築衣評態状痒割崎紫裁職護師則演律準優沢看備張宅乳呼施現贅棚収城秀俳停導革鬼幹痛突肩届腹審管腰腕層狭規環型差触境庁祝載視質武供述株展販製額輸担燃違量渡訴況与含景票涼"
+   "kanji": "費援寝統宮築衣評態状痒割崎紫裁職護師則演律準優沢看備張宅乳呼施現贅棚収城秀俳停導革鬼幹痛突肩届腹審管腰腕層狭規環型差触境庁祝載視質武供述株展販製額輸担燃違量渡訴況与含景票涼",
+   "busiest": {
+    "day": 20,
+    "videos": 114
+   },
+   "written": 0
   },
   {
    "id": "july",
@@ -2103,219 +2133,219 @@
     {
      "n": 1,
      "learned": 1,
-     "watched": 26,
      "videos": 74,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 2,
      "learned": 1,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 3,
      "learned": 1,
-     "watched": 9,
      "videos": 25,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 20,
      "videos": 57,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 33,
      "videos": 96,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 6,
      "learned": 3,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 7,
      "learned": 2,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 8,
      "learned": 2,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 9,
      "learned": 3,
-     "watched": 60,
      "videos": 173,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 10,
      "learned": 3,
-     "watched": 24,
      "videos": 69,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 11,
      "learned": 3,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 12,
      "learned": 0,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 13,
      "learned": 3,
-     "watched": 10,
      "videos": 30,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 14,
      "learned": 0,
-     "watched": 21,
      "videos": 62,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 15,
      "learned": 2,
-     "watched": 25,
      "videos": 71,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 2,
-     "watched": 21,
      "videos": 61,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 17,
      "learned": 0,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 18,
      "learned": 0,
-     "watched": 19,
      "videos": 54,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 19,
      "learned": 0,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 0,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 21,
      "learned": 0,
-     "watched": 19,
      "videos": 54,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 22,
      "learned": 0,
-     "watched": 22,
      "videos": 64,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 0,
-     "watched": 21,
      "videos": 62,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 0,
-     "watched": 22,
      "videos": 63,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 0,
-     "watched": 22,
      "videos": 65,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 26,
      "learned": 0,
-     "watched": 16,
      "videos": 45,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 27,
      "learned": 0,
-     "watched": 23,
      "videos": 67,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 0,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 29,
      "learned": 0,
-     "watched": 25,
      "videos": 73,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 30,
      "learned": 0,
-     "watched": 31,
      "videos": 91,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 31,
      "learned": 0,
-     "watched": 13,
      "videos": 39,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     }
    ],
    "events": [
@@ -2432,7 +2462,12 @@
      "part": 51
     }
    ],
-   "kanji": "鮮響訟逮豊捜慣栄候抜影巻捕効絶構限補絞満肥隠輩給属莫模掛替"
+   "kanji": "鮮響訟逮豊捜慣栄候抜影巻捕効絶構限補絞満肥隠輩給属莫模掛替",
+   "busiest": {
+    "day": 9,
+    "videos": 173
+   },
+   "written": 0
   },
   {
    "id": "august",
@@ -2446,219 +2481,219 @@
     {
      "n": 1,
      "learned": 0,
-     "watched": 15,
      "videos": 43,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 2,
      "learned": 0,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 3,
      "learned": 0,
-     "watched": 12,
      "videos": 36,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 4,
      "learned": 0,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 5,
      "learned": 0,
-     "watched": 10,
      "videos": 28,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 6,
      "learned": 0,
-     "watched": 11,
      "videos": 32,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 7,
      "learned": 0,
-     "watched": 17,
      "videos": 49,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 8,
      "learned": 0,
-     "watched": 19,
      "videos": 54,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 9,
      "learned": 0,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 10,
      "learned": 0,
-     "watched": 17,
      "videos": 48,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 11,
      "learned": 0,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 12,
      "learned": 0,
-     "watched": 9,
      "videos": 26,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 13,
      "learned": 3,
-     "watched": 6,
      "videos": 16,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 14,
      "learned": 0,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 15,
      "learned": 0,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 0,
-     "watched": 11,
      "videos": 33,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 17,
      "learned": 0,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 18,
      "learned": 0,
-     "watched": 13,
      "videos": 39,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 0,
-     "watched": 26,
      "videos": 76,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 0,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 21,
      "learned": 0,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 22,
      "learned": 0,
-     "watched": 16,
      "videos": 47,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 23,
      "learned": 0,
-     "watched": 47,
      "videos": 135,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 24,
      "learned": 0,
-     "watched": 31,
      "videos": 91,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 0,
-     "watched": 24,
      "videos": 70,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 26,
      "learned": 0,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 27,
      "learned": 0,
-     "watched": 20,
      "videos": 59,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 0,
-     "watched": 10,
      "videos": 29,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 29,
      "learned": 0,
-     "watched": 15,
      "videos": 43,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 30,
      "learned": 0,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 31,
      "learned": 0,
-     "watched": 18,
      "videos": 51,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     }
    ],
    "events": [
@@ -2783,7 +2818,12 @@
      "part": 40
     }
    ],
-   "kanji": ""
+   "kanji": "",
+   "busiest": {
+    "day": 23,
+    "videos": 135
+   },
+   "written": 0
   },
   {
    "id": "september",
@@ -2797,212 +2837,212 @@
     {
      "n": 1,
      "learned": 0,
-     "watched": 25,
      "videos": 72,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 2,
      "learned": 0,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 3,
      "learned": 0,
-     "watched": 10,
      "videos": 29,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 4,
      "learned": 0,
-     "watched": 19,
      "videos": 55,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 5,
      "learned": 0,
-     "watched": 34,
      "videos": 99,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 6,
      "learned": 0,
-     "watched": 20,
      "videos": 57,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 7,
      "learned": 0,
-     "watched": 27,
      "videos": 79,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 8,
      "learned": 0,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 9,
      "learned": 0,
-     "watched": 14,
      "videos": 41,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 10,
      "learned": 0,
-     "watched": 5,
      "videos": 15,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 11,
      "learned": 0,
-     "watched": 29,
      "videos": 84,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 12,
      "learned": 0,
-     "watched": 39,
      "videos": 112,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 13,
      "learned": 0,
-     "watched": 10,
      "videos": 28,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 14,
      "learned": 0,
-     "watched": 18,
      "videos": 52,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 15,
      "learned": 0,
-     "watched": 21,
      "videos": 62,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 0,
-     "watched": 12,
      "videos": 36,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 17,
      "learned": 0,
-     "watched": 21,
      "videos": 61,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 18,
      "learned": 0,
-     "watched": 9,
      "videos": 27,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 2,
-     "watched": 16,
      "videos": 47,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 20,
      "learned": 1,
-     "watched": 11,
      "videos": 32,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 21,
      "learned": 0,
-     "watched": 12,
      "videos": 36,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 22,
      "learned": 1,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 3,
-     "watched": 24,
      "videos": 68,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 3,
-     "watched": 8,
      "videos": 22,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 25,
      "learned": 2,
-     "watched": 16,
      "videos": 46,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 26,
      "learned": 3,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 27,
      "learned": 1,
-     "watched": 16,
      "videos": 47,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 28,
      "learned": 4,
-     "watched": 28,
      "videos": 80,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 29,
      "learned": 4,
-     "watched": 17,
      "videos": 48,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 30,
      "learned": 3,
-     "watched": 13,
      "videos": 38,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     }
    ],
    "events": [
@@ -3127,7 +3167,12 @@
      "part": 15
     }
    ],
-   "kanji": ""
+   "kanji": "",
+   "busiest": {
+    "day": 12,
+    "videos": 112
+   },
+   "written": 0
   },
   {
    "id": "october",
@@ -3141,219 +3186,219 @@
     {
      "n": 1,
      "learned": 4,
-     "watched": 12,
      "videos": 34,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 2,
      "learned": 1,
-     "watched": 15,
      "videos": 42,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 3,
      "learned": 4,
-     "watched": 9,
      "videos": 26,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 4,
      "learned": 4,
-     "watched": 13,
      "videos": 38,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 15,
      "videos": 43,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 6,
      "learned": 2,
-     "watched": 13,
      "videos": 39,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 7,
      "learned": 1,
-     "watched": 25,
      "videos": 71,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 8,
      "learned": 2,
-     "watched": 13,
      "videos": 38,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 9,
      "learned": 3,
-     "watched": 19,
      "videos": 54,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 10,
      "learned": 2,
-     "watched": 13,
      "videos": 38,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 11,
      "learned": 3,
-     "watched": 6,
      "videos": 17,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 12,
      "learned": 2,
-     "watched": 27,
      "videos": 79,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 13,
      "learned": 3,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 14,
      "learned": 2,
-     "watched": 11,
      "videos": 32,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 15,
      "learned": 2,
-     "watched": 21,
      "videos": 62,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 3,
-     "watched": 6,
      "videos": 17,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 17,
      "learned": 2,
-     "watched": 18,
      "videos": 51,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 18,
      "learned": 2,
-     "watched": 18,
      "videos": 52,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 19,
      "learned": 0,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 20,
      "learned": 2,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 21,
      "learned": 2,
-     "watched": 27,
      "videos": 79,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 22,
      "learned": 3,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 23,
      "learned": 2,
-     "watched": 18,
      "videos": 51,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 2,
-     "watched": 16,
      "videos": 46,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 25,
      "learned": 2,
-     "watched": 27,
      "videos": 78,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 26,
      "learned": 1,
-     "watched": 26,
      "videos": 74,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 27,
      "learned": 3,
-     "watched": 22,
      "videos": 64,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 28,
      "learned": 4,
-     "watched": 15,
      "videos": 43,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 29,
      "learned": 2,
-     "watched": 33,
      "videos": 95,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 30,
      "learned": 0,
-     "watched": 22,
      "videos": 65,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 31,
      "learned": 2,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     }
    ],
    "events": [
@@ -3478,7 +3523,12 @@
      "part": 17
     }
    ],
-   "kanji": "捻往較居授挫拭復貯筆我針鉛造従故激討徴郵怪菓振河独汗靴再獣接系垂占励印創障織就退暇悩訪惑段誘睡怒症迷昇極迫郎締健憧"
+   "kanji": "捻往較居授挫拭復貯筆我針鉛造従故激討徴郵怪菓振河独汗靴再獣接系垂占励印創障織就退暇悩訪惑段誘睡怒症迷昇極迫郎締健憧",
+   "busiest": {
+    "day": 29,
+    "videos": 95
+   },
+   "written": 0
   },
   {
    "id": "november",
@@ -3492,212 +3542,212 @@
     {
      "n": 1,
      "learned": 2,
-     "watched": 11,
      "videos": 32,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 2,
      "learned": 0,
-     "watched": 10,
      "videos": 30,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 3,
      "learned": 3,
-     "watched": 12,
      "videos": 35,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 16,
      "videos": 46,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 5,
      "learned": 2,
-     "watched": 11,
      "videos": 33,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 6,
      "learned": 2,
-     "watched": 17,
      "videos": 50,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 7,
      "learned": 3,
-     "watched": 17,
      "videos": 48,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 8,
      "learned": 1,
-     "watched": 21,
      "videos": 61,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 9,
      "learned": 0,
-     "watched": 10,
      "videos": 30,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 10,
      "learned": 1,
-     "watched": 9,
      "videos": 25,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 11,
      "learned": 2,
-     "watched": 14,
      "videos": 41,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 12,
      "learned": 2,
-     "watched": 11,
      "videos": 32,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 13,
      "learned": 2,
-     "watched": 8,
      "videos": 23,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 14,
      "learned": 0,
-     "watched": 9,
      "videos": 26,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 15,
      "learned": 4,
-     "watched": 20,
      "videos": 58,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 16,
      "learned": 2,
-     "watched": 15,
      "videos": 42,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 17,
      "learned": 1,
-     "watched": 11,
      "videos": 32,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 18,
      "learned": 0,
-     "watched": 11,
      "videos": 33,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 1,
-     "watched": 11,
      "videos": 31,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 20,
      "learned": 0,
-     "watched": 10,
      "videos": 28,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 21,
      "learned": 1,
-     "watched": 16,
      "videos": 46,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 22,
      "learned": 0,
-     "watched": 13,
      "videos": 37,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 23,
      "learned": 1,
-     "watched": 19,
      "videos": 54,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 24,
      "learned": 2,
-     "watched": 18,
      "videos": 52,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 25,
      "learned": 1,
-     "watched": 13,
      "videos": 38,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 26,
      "learned": 2,
-     "watched": 7,
      "videos": 20,
-     "wrote": true
+     "wrote": true,
+     "played": 1
     },
     {
      "n": 27,
      "learned": 2,
-     "watched": 4,
      "videos": 13,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 28,
      "learned": 2,
-     "watched": 5,
      "videos": 15,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 29,
      "learned": 2,
-     "watched": 13,
      "videos": 37,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 30,
      "learned": 2,
-     "watched": 12,
      "videos": 35,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     }
    ],
    "events": [
@@ -3826,7 +3876,12 @@
      "part": 38
     }
    ],
-   "kanji": "貸眠康端途招濃屈処清稚幼庫児修凍券潔移録隊精衆冷微沼傘婦益程並妙撃憲頬麗浜巨逆奇揃攻博綺"
+   "kanji": "貸眠康端途招濃屈処清稚幼庫児修凍券潔移録隊精衆冷微沼傘婦益程並妙撃憲頬麗浜巨逆奇揃攻博綺",
+   "busiest": {
+    "day": 8,
+    "videos": 61
+   },
+   "written": 3
   },
   {
    "id": "december",
@@ -3840,219 +3895,219 @@
     {
      "n": 1,
      "learned": 2,
-     "watched": 37,
      "videos": 106,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 2,
      "learned": 2,
-     "watched": 14,
      "videos": 41,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 3,
      "learned": 1,
-     "watched": 54,
      "videos": 155,
-     "wrote": true
+     "wrote": true,
+     "played": 4
     },
     {
      "n": 4,
      "learned": 2,
-     "watched": 39,
      "videos": 113,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 5,
      "learned": 3,
-     "watched": 18,
      "videos": 53,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 6,
      "learned": 2,
-     "watched": 49,
      "videos": 142,
-     "wrote": false
+     "wrote": false,
+     "played": 4
     },
     {
      "n": 7,
      "learned": 1,
-     "watched": 12,
      "videos": 34,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 8,
      "learned": 1,
-     "watched": 28,
      "videos": 80,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 9,
      "learned": 1,
-     "watched": 7,
      "videos": 20,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 10,
      "learned": 1,
-     "watched": 3,
      "videos": 10,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 11,
      "learned": 2,
-     "watched": 13,
      "videos": 39,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 12,
      "learned": 3,
-     "watched": 15,
      "videos": 43,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 13,
      "learned": 4,
-     "watched": 4,
      "videos": 13,
-     "wrote": true
+     "wrote": true,
+     "played": 1
     },
     {
      "n": 14,
      "learned": 2,
-     "watched": 3,
      "videos": 9,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 15,
      "learned": 1,
-     "watched": 10,
      "videos": 28,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 16,
      "learned": 2,
-     "watched": 20,
      "videos": 57,
-     "wrote": false
+     "wrote": false,
+     "played": 3
     },
     {
      "n": 17,
      "learned": 3,
-     "watched": 8,
      "videos": 23,
-     "wrote": true
+     "wrote": true,
+     "played": 1
     },
     {
      "n": 18,
      "learned": 2,
-     "watched": 14,
      "videos": 40,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 19,
      "learned": 2,
-     "watched": 6,
      "videos": 17,
-     "wrote": true
+     "wrote": true,
+     "played": 1
     },
     {
      "n": 20,
      "learned": 1,
-     "watched": 5,
      "videos": 15,
-     "wrote": true
+     "wrote": true,
+     "played": 1
     },
     {
      "n": 21,
      "learned": 2,
-     "watched": 6,
      "videos": 17,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 22,
      "learned": 3,
-     "watched": 5,
      "videos": 14,
-     "wrote": true
+     "wrote": true,
+     "played": 1
     },
     {
      "n": 23,
      "learned": 2,
-     "watched": 13,
      "videos": 38,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 24,
      "learned": 1,
-     "watched": 9,
      "videos": 25,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 25,
      "learned": 2,
-     "watched": 12,
      "videos": 35,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 26,
      "learned": 0,
-     "watched": 7,
      "videos": 20,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     },
     {
      "n": 27,
      "learned": 0,
-     "watched": 15,
      "videos": 42,
-     "wrote": true
+     "wrote": true,
+     "played": 2
     },
     {
      "n": 28,
      "learned": 3,
-     "watched": 20,
      "videos": 58,
-     "wrote": true
+     "wrote": true,
+     "played": 3
     },
     {
      "n": 29,
      "learned": 3,
-     "watched": 13,
      "videos": 38,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 30,
      "learned": 2,
-     "watched": 12,
      "videos": 34,
-     "wrote": false
+     "wrote": false,
+     "played": 2
     },
     {
      "n": 31,
      "learned": 0,
-     "watched": 0,
      "videos": 1,
-     "wrote": false
+     "wrote": false,
+     "played": 1
     }
    ],
    "events": [
@@ -4189,7 +4244,12 @@
      "part": 33
     }
    ],
-   "kanji": "杯請閣韓雄江促積催診勧宗街娘宴略航板怖壊添烈索寄恐詰猛欧臣緊監乾玄僚督快魅渇柵婚遊適延翌懐浮預漏購符旗照灯貧飾覧越盗匂撮濡騒姪背版押乏枕帯妨巣華尋倉泥豪除鑑普棒径掃嘆似幾救均貨孫陸驚粉脈探菜富"
+   "kanji": "杯請閣韓雄江促積催診勧宗街娘宴略航板怖壊添烈索寄恐詰猛欧臣緊監乾玄僚督快魅渇柵婚遊適延翌懐浮預漏購符旗照灯貧飾覧越盗匂撮濡騒姪背版押乏枕帯妨巣華尋倉泥豪除鑑普棒径掃嘆似幾救均貨孫陸驚粉脈探菜富",
+   "busiest": {
+    "day": 3,
+    "videos": 155
+   },
+   "written": 15
   }
  ],
  "total": {
